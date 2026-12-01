@@ -1,0 +1,1904 @@
+{
+ "version": 1,
+ "headline": "Anthropic and OpenAI delay model releases amid safety and security concerns, while global tensions flare and GTA 6 dominates gaming.",
+ "top": [
+  {
+   "id": "1eabd89ef209",
+   "title": "Anthropic Delays Next Model Training and Release Over Safety and Encryption Concerns",
+   "summary": "Anthropic CEO Dario Amodei announced a delay of at least six weeks in pre-training and releasing its next frontier AI model to address safety risks, following research pointing to potential theoretical vulnerabilities in internet encryption methods.",
+   "importance": 5,
+   "label": "REPORTED",
+   "category": "AI",
+   "published": "2026-12-01T10:55:47Z",
+   "outlet_count": 19,
+   "sources": [
+    {
+     "outlet": "PBS NewsHour",
+     "title": "Anthropic delays the training of its latest AI model over safety concerns",
+     "url": "https://www.pbs.org/newshour/nation/anthropic-delays-the-training-of-its-latest-ai-model-over-safety-concerns",
+     "published": "2026-11-30T23:52:43Z",
+     "official": false
+    },
+    {
+     "outlet": "The Decoder",
+     "title": "OpenAI warns an AI encryption breakthrough could melt the internet as Anthropic's models find a theoretical weakness",
+     "url": "https://the-decoder.com/openai-warns-an-ai-encryption-breakthrough-could-melt-the-internet-as-anthropics-models-find-a-theoretical-weakness/",
+     "published": "2026-12-01T10:37:11Z",
+     "official": false,
+     "also": [
+      {
+       "title": "Anthropic pauses frontier model releases and shifts over 100 staff to safety as Amodei pushes for AI legislation",
+       "url": "https://the-decoder.com/anthropic-pauses-frontier-model-releases-and-shifts-over-100-staff-to-safety-as-amodei-pushes-for-ai-legislation/",
+       "published": "2026-11-30T14:55:18Z"
+      }
+     ]
+    },
+    {
+     "outlet": "The Verge AI",
+     "title": "Anthropic says its AI hasn’t broken current encryption standards",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1047388/a-mystery-cybersecurity-paper-is-sowing-panic-in-the-ai-world",
+     "published": "2026-11-30T23:06:28Z",
+     "official": false,
+     "also": [
+      {
+       "title": "Anthropic’s CEO is still calling for someone to put the brakes on AI",
+       "url": "https://www.theverge.com/ai-artificial-intelligence/1046511/anthropic-ceo-dario-amodei-ai-slowdown",
+       "published": "2026-11-30T15:10:04Z"
+      }
+     ]
+    },
+    {
+     "outlet": "TechCrunch",
+     "title": "Anthropic delays its next AI model as Amodei calls for laws to slow the frontier",
+     "url": "https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/",
+     "published": "2026-11-30T15:59:45Z",
+     "official": false
+    },
+    {
+     "outlet": "Ars Technica",
+     "title": "Anthropic delays AI model training to address safety, \"self improvement\" concerns",
+     "url": "https://arstechnica.com/ai/2026/11/anthropic-delays-ai-model-training-to-address-safety-self-improvement-concerns/",
+     "published": "2026-11-30T17:22:08Z",
+     "official": false
+    },
+    {
+     "outlet": "HN",
+     "title": "Anthropic is pausing the release of advanced AI models to improve safety",
+     "url": "https://www.cnn.com/2026/11/30/tech/anthropic-pause-ai-models-safety-concerns",
+     "published": "2026-11-30T17:23:22Z",
+     "official": false
+    },
+    {
+     "outlet": "AppleInsider",
+     "title": "Anthropic pauses advanced AI model release to enhance safety & security",
+     "url": "https://appleinsider.com/articles/26/11/30/anthropic-pauses-advanced-ai-model-release-to-enhance-safety-security?utm_source=rss",
+     "published": "2026-11-30T18:41:36Z",
+     "official": false
+    },
+    {
+     "outlet": "NPR Politics",
+     "title": "Anthropic has found a theoretical way to crack advanced encryption",
+     "url": "https://www.npr.org/2026/11/30/nx-s1-6058206/anthropic-ai-lattice-advanced-encryption",
+     "published": "2026-11-30T20:10:35Z",
+     "official": false
+    },
+    {
+     "outlet": "The Daily Caller",
+     "title": "‘Pace The Frontier, Part 2’: Anthropic CEO Says ‘No One Should Trust’ Big Tech In AI Slow-Down Sequel",
+     "url": "https://dailycaller.com/2026/11/30/dario-amodei-follow-up-essay-pace-artificial-intelligence",
+     "published": "2026-11-30T22:00:21Z",
+     "official": false
+    },
+    {
+     "outlet": "Semafor",
+     "title": "Anthropic CEO Dario Amodei calls for AI ‘speed limit’",
+     "url": "https://www.semafor.com/article/11/30/2026/anthropic-ceo-dario-amodei-calls-for-ai-speed-limit",
+     "published": "2026-11-30T22:25:36Z",
+     "official": false
+    },
+    {
+     "outlet": "MacRumors",
+     "title": "Anthropic Delays Next Claude Model, Wants Rivals to Follow",
+     "url": "https://www.macrumors.com/2026/11/30/anthropic-ai-development-delay/",
+     "published": "2026-11-30T23:53:14Z",
+     "official": false
+    },
+    {
+     "outlet": "CBS News",
+     "title": "Anthropic says it found theoretical way to crack internet encryption",
+     "url": "https://www.cbsnews.com/news/anthropic-claude-theoretical-encryption-crack-internet-security/",
+     "published": "2026-12-01T01:56:10Z",
+     "official": false
+    },
+    {
+     "outlet": "Deutsche Welle (Germany)",
+     "title": "Anthropic's models uncover potential cybersecurity weakness",
+     "url": "https://www.dw.com/en/anthropic-s-models-uncover-potential-cybersecurity-weakness/a-80102685?maca=en-rss-en-all-1573-rdf",
+     "published": "2026-12-01T04:15:00Z",
+     "official": false
+    },
+    {
+     "outlet": "Politico Europe",
+     "title": "Anthropic sends ‘warning shot’ of cracks in advanced encryption",
+     "url": "https://www.politico.com/news/2026/11/30/anthropic-post-quantum-encryption-01185734?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
+     "published": "2026-12-01T06:32:27Z",
+     "official": false,
+     "also": [
+      {
+       "title": "Anthropic delays release of its next models by at least 6 weeks",
+       "url": "https://www.politico.eu/article/anthropic-delays-release-of-its-next-models-by-at-least-6-weeks/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
+       "published": "2026-12-01T06:28:12Z"
+      }
+     ]
+    },
+    {
+     "outlet": "BBC News",
+     "title": "Anthropic says it has found potential flaws in encryption technology",
+     "url": "https://www.bbc.co.uk/news/articles/c6y80vl349zko?at_medium=RSS&at_campaign=rss",
+     "published": "2026-12-01T08:40:34Z",
+     "official": false
+    },
+    {
+     "outlet": "TheJournal.ie (Ireland)",
+     "title": "Anthropic says no immediate threat uncovered after it cracks maths problems used for secure encryption",
+     "url": "https://www.thejournal.ie/anthropic-no-immediate-threat-after-it-cracks-maths-problems-secure-encryption-7243512-Dec2026/",
+     "published": "2026-12-01T08:45:24Z",
+     "official": false
+    },
+    {
+     "outlet": "The Straits Times",
+     "title": "Anthropic says no immediate threat uncovered by encryption flaws",
+     "url": "https://www.straitstimes.com/world/united-states/anthropic-says-no-immediate-threat-uncovered-by-encryption-flaws",
+     "published": "2026-12-01T09:08:00Z",
+     "official": false
+    },
+    {
+     "outlet": "MIT Technology Review",
+     "title": "Anthropic’s bombshell cryptography breakthrough is kind of fine, actually",
+     "url": "https://www.technologyreview.com/2026/12/01/1150237/anthropics-bombshell-cryptography-breakthrough-is-kind-of-fine-actually/",
+     "published": "2026-12-01T10:25:16Z",
+     "official": false
+    },
+    {
+     "outlet": "Axios",
+     "title": "Anthropic CEO delays model training, urges AI guardrails",
+     "url": "https://www.axios.com/2026/11/30/new-essay-pacing-ai-delay",
+     "published": "2026-12-01T10:55:47Z",
+     "official": false
+    }
+   ]
+  },
+  {
+   "id": "cf59abe00c2a",
+   "title": "North Korean Leader Kim Jong Un Arrives in Beijing for State Visit and Summit with Xi Jinping",
+   "summary": "North Korean leader Kim Jong Un has arrived in Beijing on a state visit, meeting with Chinese President Xi Jinping for high-level bilateral discussions.",
+   "importance": 5,
+   "label": "REPORTED",
+   "category": "US",
+   "published": "2026-12-01T11:00:51Z",
+   "outlet_count": 17,
+   "sources": [
+    {
+     "outlet": "The Hindu",
+     "title": "North Korea's Kim Jong Un arrives in Beijing for his first state visit to China",
+     "url": "https://www.thehindu.com/news/international/north-korea-leader-kim-jong-un-china-visit-xi-jinping/article71763634.ece",
+     "published": "2026-12-01T07:16:32Z",
+     "official": false
+    },
+    {
+     "outlet": "NK News (North Korea)",
+     "title": "Kim Jong Un arrives in Beijing by train for state visit",
+     "url": "https://www.nknews.org/2026/12/kim-jong-un-departs-north-korea-by-train-for-state-visit-to-china/",
+     "published": "2026-11-30T21:59:11Z",
+     "official": false
+    },
+    {
+     "outlet": "Sky News",
+     "title": "Kim Jong Un meets Xi Jinping in Beijing on first state visit to China",
+     "url": "https://news.sky.com/story/kim-jong-un-arrives-in-china-for-first-state-visit-13618596",
+     "published": "2026-12-01T00:05:00Z",
+     "official": false
+    },
+    {
+     "outlet": "NPR News",
+     "title": "North Korean leader Kim Jong Un arrives in Beijing for his first state visit to China",
+     "url": "https://www.npr.org/2026/11/30/g-s1-156285/north-koreas-kim-jong-un-heads-to-china-for-first-state-visit",
+     "published": "2026-12-01T01:47:24Z",
+     "official": false
+    },
+    {
+     "outlet": "The Korea Herald",
+     "title": "Kim meets Xi in Beijing with stronger hand than in 2018",
+     "url": "https://www.koreaherald.com/article/10955517",
+     "published": "2026-12-01T06:16:55Z",
+     "official": false
+    },
+    {
+     "outlet": "NBC News",
+     "title": "Kim Jong Un arrives for first state visit to China, following close behind Trump",
+     "url": "https://www.nbcnews.com/world/asia/kim-jong-un-north-korea-state-visit-china-xi-jinping-trump-rcna611927",
+     "published": "2026-12-01T06:37:36Z",
+     "official": false
+    },
+    {
+     "outlet": "Deutsche Welle (Germany)",
+     "title": "North Korea's Kim Jong Un arrives in China",
+     "url": "https://www.dw.com/en/north-korea-s-kim-jong-un-arrives-in-china/a-80103010?maca=en-rss-en-all-1573-rdf",
+     "published": "2026-12-01T06:49:00Z",
+     "official": false
+    },
+    {
+     "outlet": "Yonhap News",
+     "title": "N. Korean leader in Beijing on 1st state visit for talks with Xi",
+     "url": "https://en.yna.co.kr/view/AEN20261201000357315",
+     "published": "2026-12-01T09:10:47Z",
+     "official": false,
+     "also": [
+      {
+       "title": "N. Korean leader in Beijing for talks with Xi on 1st state visit",
+       "url": "https://en.yna.co.kr/view/AEN20261201000356315",
+       "published": "2026-12-01T07:45:26Z"
+      }
+     ]
+    },
+    {
+     "outlet": "New York Post",
+     "title": "North Korea’s Kim Jong Un arrives in Beijing for historic first state visit to China",
+     "url": "https://nypost.com/2026/12/01/world-news/north-koreas-kim-jong-un-arrives-in-beijing-for-historic-first-state-visit-to-china/",
+     "published": "2026-12-01T08:10:37Z",
+     "official": false
+    },
+    {
+     "outlet": "The Japan Times",
+     "title": "North Korea’s Kim arrives in Beijing by armored train for state visit",
+     "url": "https://www.japantimes.co.jp/news/2026/12/01/asia-pacific/politics/kim-jong-un-china-xi-visit/",
+     "published": "2026-12-01T08:14:00Z",
+     "official": false
+    },
+    {
+     "outlet": "KBS World",
+     "title": "Kim Meets Xi in Beijing ahead of US-China Summit",
+     "url": "https://world.kbs.co.kr/service/news_view.htm?lang=e&Seq_Code=205954",
+     "published": "2026-12-01T09:32:21Z",
+     "official": false
+    },
+    {
+     "outlet": "Asahi Shimbun (Japanese)",
+     "title": "Kim Jong Un visits China, meets Xi Jinping with state guest treatment for the first time in 44 years",
+     "url": "http://www.asahi.com/articles/ASVD132RTVD1UHBI027M.html?ref=rss",
+     "published": "2026-12-01T10:00:00Z",
+     "translated_from": "ja",
+     "original_title": "訪中の金正恩氏、習近平主席と会談 44年ぶり国賓待遇",
+     "official": false
+    },
+    {
+     "outlet": "ABC News",
+     "title": "North Korean leader Kim Jong Un meets Xi as he begins his first state visit to China",
+     "url": "https://abcnews.com/Business/wireStory/north-korean-leader-kim-jong-meets-xi-begins-138556803",
+     "published": "2026-12-01T10:00:12Z",
+     "official": false
+    },
+    {
+     "outlet": "SRF News (Switzerland)",
+     "title": "State Visit to Beijing – North Korean Leader Kim Jong Un Received in Beijing",
+     "url": "https://www.srf.ch/news/international/staatsbesuch-in-peking-nordkoreas-machthaber-kim-jong-un-ist-in-peking-empfangen-worden",
+     "published": "2026-12-01T10:11:30Z",
+     "translated_from": "de",
+     "original_title": "Staatsbesuch in Peking – Nordkoreas Machthaber Kim Jong Un ist in Peking empfangen worden",
+     "official": false
+    },
+    {
+     "outlet": "NHK News (Japanese)",
+     "title": "North Korea's Kim Jong Un visits China as state guest, holds summit with President Xi",
+     "url": "https://news.web.nhk/newsweb/na/nd-20261201de84303",
+     "published": "2026-12-01T10:38:37Z",
+     "translated_from": "ja",
+     "original_title": "北朝鮮キム総書記 国賓として中国を訪問 習主席と首脳会談",
+     "official": false
+    },
+    {
+     "outlet": "CBS News",
+     "title": "China rolls out the red carpet for North Korea's Kim Jong Un",
+     "url": "https://www.cbsnews.com/news/china-kim-jong-un-state-visit-xi-jinping-north-korea-nuclear-power-status/",
+     "published": "2026-12-01T10:43:59Z",
+     "official": false
+    },
+    {
+     "outlet": "Nikkei Asia",
+     "title": "North Korea's Kim Jong Un arrives in Beijing on state visit",
+     "url": "https://asia.nikkei.com/politics/international-relations/north-korea-s-kim-jong-un-arrives-in-beijing-on-state-visit",
+     "published": "2026-12-01T11:00:51Z",
+     "official": false
+    }
+   ]
+  },
+  {
+   "id": "64aadf12aa37",
+   "title": "UN Report Finds Reasonable Grounds to Believe Israel Committed War Crimes in Lebanon",
+   "summary": "A published report from the United Nations Human Rights Office states there are reasonable grounds to conclude that Israel committed war crimes and crimes against humanity during the conflict in Lebanon.",
+   "importance": 5,
+   "label": "REPORTED",
+   "category": "World",
+   "published": "2026-12-01T10:59:35Z",
+   "outlet_count": 10,
+   "sources": [
+    {
+     "outlet": "Al Jazeera",
+     "title": "UN investigation says Israel likely committed war crimes in Lebanon",
+     "url": "https://www.aljazeera.com/news/2026/12/1/un-says-israel-may-have-committed-war-crimes-in-lebanon-since-march-2026?traffic_source=rss",
+     "published": "2026-12-01T09:17:30Z",
+     "official": false
+    },
+    {
+     "outlet": "NPR News",
+     "title": "U.N. says it believes Israel may have committed crimes against humanity in Lebanon",
+     "url": "https://www.npr.org/2026/12/01/g-s1-156302/un-report-israel-lebanon",
+     "published": "2026-12-01T10:38:36Z",
+     "official": false,
+     "also": [
+      {
+       "title": "Former Syrian general wanted for crimes against humanity arrested in Lebanon",
+       "url": "https://www.npr.org/2026/11/30/nx-s1-6058220/syria-general-hassan-arrest-austin-tice",
+       "published": "2026-11-30T20:46:16Z"
+      }
+     ]
+    },
+    {
+     "outlet": "New York Times",
+     "title": "Lebanon Arrests Former Syrian General Accused of Chemical Weapons Attacks",
+     "url": "https://www.nytimes.com/2026/11/30/world/middleeast/bassam-al-hassan-arrested-syria-lebanon.html",
+     "published": "2026-11-30T21:00:58Z",
+     "official": false
+    },
+    {
+     "outlet": "The Straits Times",
+     "title": "Israel committed war crimes of murder and forcible transfer in Lebanon, UN investigation says",
+     "url": "https://www.straitstimes.com/world/middle-east/israel-committed-war-crimes-of-murder-and-forcible-transfer-in-lebanon-un-investigation-says",
+     "published": "2026-12-01T09:07:57Z",
+     "official": false
+    },
+    {
+     "outlet": "RTÉ News (Ireland)",
+     "title": "UN says Israel likely behind 'war crimes' in Lebanon",
+     "url": "https://www.rte.ie/news/middle-east/2026/1201/1601260-israel-lebanon-un/",
+     "published": "2026-12-01T09:22:48Z",
+     "official": false
+    },
+    {
+     "outlet": "ORF News (Austria)",
+     "title": "UN accuses Israel of war crimes in Lebanon",
+     "url": "https://orf.at/stories/3449774/",
+     "published": "2026-12-01T10:00:32Z",
+     "translated_from": "de",
+     "original_title": "UNO wirft Israel im Libanon Kriegsverbrechen vor",
+     "official": false
+    },
+    {
+     "outlet": "Euronews",
+     "title": "UN accuses Israel of likely 'crimes against humanity' in Lebanon",
+     "url": "https://www.euronews.com/2026/12/01/un-accuses-israel-of-likely-crimes-against-humanity-in-lebanon",
+     "published": "2026-12-01T10:27:37Z",
+     "official": false
+    },
+    {
+     "outlet": "franceinfo (France)",
+     "title": "UN Denounces Likely Crimes Against Humanity by Israel in Lebanon, Calls for Action to End Impunity",
+     "url": "https://www.franceinfo.fr/monde/proche-orient/liban/l-onu-denonce-de-probables-crimes-contre-l-humanite-commis-par-israel-au-liban-et-appelle-a-une-action-internationale-pour-mettre-fin-a-l-impunite_8308272.html#xtor=RSS-3-[lestitres]",
+     "published": "2026-12-01T10:32:19Z",
+     "translated_from": "fr",
+     "original_title": "L'ONU dénonce de probables crimes contre l'humanité commis par Israël au Liban et appelle à une action internationale pour mettre fin à l'\"impunité\"",
+     "official": false
+    },
+    {
+     "outlet": "The Hindu",
+     "title": "UN says it believes Israel may have committed crimes against humanity in Lebanon",
+     "url": "https://www.thehindu.com/news/international/un-says-it-believes-israel-may-have-committed-crimes-against-humanity-in-lebanon/article71764813.ece",
+     "published": "2026-12-01T10:47:02Z",
+     "official": false
+    },
+    {
+     "outlet": "The Copenhagen Post (Denmark)",
+     "title": "UN report finds grounds to believe Israel committed war crimes in Lebanon",
+     "url": "https://cphpost.dk/2026-12-01/global/un-report-finds-grounds-to-believe-israel-committed-war-crimes-in-lebanon/",
+     "published": "2026-12-01T10:59:35Z",
+     "official": false
+    }
+   ]
+  },
+  {
+   "id": "ca8ab3a597f8",
+   "title": "Apple Escalates Legal Battle Against OpenAI, Alleging Hardware Trade Secret Theft",
+   "summary": "Apple filed an amended countersuit against OpenAI, claiming that its hardware chief Tang Tan cloned work documents and stole tens of thousands of trade secrets before leaving the company.",
+   "importance": 4,
+   "label": "REPORTED",
+   "category": "AI",
+   "published": "2026-12-01T10:37:21Z",
+   "outlet_count": 5,
+   "sources": [
+    {
+     "outlet": "Engadget",
+     "title": "Apple claims in court filing that OpenAI stole 481 trade secrets",
+     "url": "https://www.engadget.com/2331910/apple-claims-in-court-filing-that-openai-stole-481-trade-secrets/",
+     "published": "2026-12-01T10:37:21Z",
+     "official": false
+    },
+    {
+     "outlet": "The Verge AI",
+     "title": "OpenAI countersues Apple for allegedly stealing trade secrets",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1046922/openai-apple-trade-secrets-countersuit",
+     "published": "2026-11-30T19:14:07Z",
+     "official": false
+    },
+    {
+     "outlet": "MacRumors",
+     "title": "OpenAI Accuses Apple of Stealing Hardware Secrets and Pressuring Suppliers",
+     "url": "https://www.macrumors.com/2026/11/30/openai-apple-counterclaim/",
+     "published": "2026-11-30T20:31:46Z",
+     "official": false
+    },
+    {
+     "outlet": "9to5Mac",
+     "title": "Apple escalates OpenAI lawsuit, alleges ex-hardware VP cloned his work Mac before leaving",
+     "url": "https://9to5mac.com/2026/11/30/apple-escalates-openai-lawsuit-alleges-ex-hardware-vp-cloned-his-work-mac-before-leaving/",
+     "published": "2026-11-30T23:20:11Z",
+     "official": false
+    },
+    {
+     "outlet": "AppleInsider",
+     "title": "Blatant theft of Apple's trade secrets by OpenAI detailed in latest suit filing",
+     "url": "https://appleinsider.com/articles/26/11/30/blatant-theft-of-apples-trade-secrets-by-openai-detailed-in-latest-suit-filing?utm_source=rss",
+     "published": "2026-12-01T10:28:10Z",
+     "official": false
+    }
+   ]
+  },
+  {
+   "id": "5f0829007638",
+   "title": "Grand Theft Auto 6 Soundtrack Becomes First Video Game Album to Top Billboard 200",
+   "summary": "Breaking records across the entertainment industry, the Grand Theft Auto 6 soundtrack has become the first video game album to reach number one on the Billboard 200 chart.",
+   "importance": 4,
+   "label": "REPORTED",
+   "category": "Gaming",
+   "published": "2026-11-30T23:10:15Z",
+   "outlet_count": 4,
+   "sources": [
+    {
+     "outlet": "GamesIndustry.biz",
+     "title": "Grand Theft Auto 6 soundtrack becomes first game album to top the Billboard 200",
+     "url": "https://www.gamesindustry.biz/grand-theft-auto-6-soundtrack-becomes-first-game-album-to-top-the-billboard-200",
+     "published": "2026-11-30T17:26:40Z",
+     "official": false
+    },
+    {
+     "outlet": "VGC",
+     "title": "GTA 6 The Album tops the Billboard 200, becoming the first video game soundtrack to even reach the top 20",
+     "url": "https://www.videogameschronicle.com/news/gta-6-the-album-tops-the-billboard-200-becoming-the-first-video-game-soundtrack-to-even-reach-the-top-20/",
+     "published": "2026-11-30T16:24:41Z",
+     "official": false
+    },
+    {
+     "outlet": "Eurogamer",
+     "title": "Even GTA 6: The Album is breaking records after becoming the first video game soundtrack to ever top the Billboard charts",
+     "url": "https://www.eurogamer.net/gta6-album-breaking-records-billboard",
+     "published": "2026-11-30T21:02:40Z",
+     "official": false
+    },
+    {
+     "outlet": "PC Gamer",
+     "title": "Grand Theft Auto 6 becomes the first game soundtrack to hit number 1 on Billboard's Top 200 chart",
+     "url": "https://www.pcgamer.com/games/grand-theft-auto/grand-theft-auto-6-becomes-the-first-game-soundtrack-to-hit-number-1-on-billboards-top-200-chart/",
+     "published": "2026-11-30T23:10:15Z",
+     "official": false
+    }
+   ]
+  }
+ ],
+ "sections": [
+  {
+   "name": "AI",
+   "stories": [
+    {
+     "id": "95a91ec803a9",
+     "title": "OpenAI Echoes Calls to Pace AI Development and Proposes Capability Caps",
+     "summary": "OpenAI leaders Sam Altman and Greg Brockman voiced support for slowing down superintelligence development and implementing adjustable capability guardrails, though they stopped short of calling for specific government enforcement.",
+     "importance": 4,
+     "label": "REPORTED",
+     "category": "AI",
+     "published": "2026-11-30T21:17:40Z",
+     "outlet_count": 2,
+     "sources": [
+      {
+       "outlet": "TechCrunch",
+       "title": "OpenAI echoes Anthropic’s call to pace AI, minus the details",
+       "url": "https://techcrunch.com/2026/11/30/openai-echoes-anthropics-call-to-pace-ai-minus-the-details/",
+       "published": "2026-11-30T21:17:40Z",
+       "official": false
+      },
+      {
+       "outlet": "The Decoder",
+       "title": "OpenAI would rather have no superintelligence than one that takes control from humanity",
+       "url": "https://the-decoder.com/openai-would-rather-have-no-superintelligence-than-one-that-takes-control-from-humanity/",
+       "published": "2026-11-30T19:38:08Z",
+       "official": false
+      }
+     ]
+    },
+    {
+     "id": "bfa154fc8081",
+     "title": "OpenAI Struggles to Secure $20 Billion Funding Round at $1.25 Trillion Valuation",
+     "summary": "Reports indicate that OpenAI has faced difficulties completing its latest massive funding round, prompting the company to scale back its initial fundraising targets and extend investor deadlines.",
+     "importance": 4,
+     "label": "REPORTED",
+     "category": "AI",
+     "published": "2026-12-01T05:41:24Z",
+     "outlet_count": 1,
+     "sources": [
+      {
+       "outlet": "Financial Times via Techmeme",
+       "title": "Sources: OpenAI has been struggling to close a $20B round at a $1.25T valuation, having cut its $30B target at $1.4T+ and extended the deadline for investors",
+       "url": "https://www.ft.com/content/8426bab7-6a3a-474b-a900-e9cfc3a79b26",
+       "published": "2026-12-01T05:41:24Z",
+       "official": false
+      }
+     ]
+    },
+    {
+     "id": "2e38d8032914",
+     "title": "Google Adds Search History Opt-Out for Generative AI Training",
+     "summary": "Google announced that users can now maintain their Search Services History while opting out of having their activity used to train generative AI models.",
+     "importance": 3,
+     "label": "CONFIRMED",
+     "category": "AI",
+     "published": "2026-12-01T01:48:09Z",
+     "outlet_count": 3,
+     "sources": [
+      {
+       "outlet": "MacRumors",
+       "title": "Google Adding AI Training Opt-Out for Search History",
+       "url": "https://www.macrumors.com/2026/11/30/google-search-history-ai-opt-out/",
+       "published": "2026-12-01T01:48:09Z",
+       "official": false
+      },
+      {
+       "outlet": "Google AI",
+       "title": "We're rolling out a new model training control for Search Services History.",
+       "url": "https://blog.google/products-and-platforms/products/search/search-services-history-controls/",
+       "published": "2026-11-30T15:00:00Z",
+       "official": true
+      },
+      {
+       "outlet": "Engadget",
+       "title": "Google is adding a new way to opt out of its AI training programs",
+       "url": "https://www.engadget.com/2331512/google-is-adding-a-new-way-to-opt-out-of-its-ai-training-programs/",
+       "published": "2026-11-30T20:57:05Z",
+       "official": false
+      }
+     ]
+    },
+    {
+     "id": "7986fda5f2c4",
+     "title": "Malaysia Asks United States for Importers List to Enforce Nvidia Chip Restrictions",
+     "summary": "Malaysia has requested a detailed list of companies importing advanced Nvidia AI chips from the US, stating it lacks basic data to properly enforce Washington's export controls.",
+     "importance": 3,
+     "label": "REPORTED",
+     "category": "AI",
+     "published": "2026-12-01T10:45:02Z",
+     "outlet_count": 2,
+     "sources": [
+      {
+       "outlet": "CNA (Singapore)",
+       "title": "Malaysia asks US for names of firms importing advanced Nvidia chips",
+       "url": "https://www.channelnewsasia.com/asia/malaysia-asks-us-names-firms-import-nvidia-chips-6595596",
+       "published": "2026-12-01T09:34:00Z",
+       "official": false
+      },
+      {
+       "outlet": "Bloomberg via Techmeme",
+       "title": "Malaysia asks the US to list the companies importing Nvidia's AI chips, saying it lacks the basic information needed to enforce the US' tighter restrictions",
+       "url": "https://www.bloomberg.com/news/articles/2026-12-01/malaysia-asks-us-for-nvidia-chip-buyer-list-to-aid-enforcement",
+       "published": "2026-12-01T10:45:02Z",
+       "official": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Tech",
+   "stories": [
+    {
+     "id": "5d1aa6dbfefe",
+     "title": "Apple Signs Commercial Deals With News Publishers to Enhance Siri AI",
+     "summary": "Apple announced commercial partnerships with multiple news publishers to give Siri AI more accurate, up-to-date responses, following similar moves by other major tech companies.",
+     "importance": 4,
+     "label": "REPORTED",
+     "category": "Tech",
+     "published": "2026-11-30T15:15:41Z",
+     "outlet_count": 4,
+     "sources": [
+      {
+       "outlet": "MacRumors",
+       "title": "Apple Announces News Publisher Deals to Improve Siri AI Answers",
+       "url": "https://www.macrumors.com/2026/11/30/news-deals-to-improve-siri-ai/",
+       "published": "2026-11-30T14:12:47Z",
+       "official": false
+      },
+      {
+       "outlet": "9to5Mac",
+       "title": "Apple announces Siri AI upgrade to integrate news from many publishers",
+       "url": "https://9to5mac.com/2026/11/30/apple-announces-siri-ai-upgrade-to-integrate-news-from-many-publishers/",
+       "published": "2026-11-30T14:13:02Z",
+       "official": false
+      },
+      {
+       "outlet": "TechCrunch",
+       "title": "Apple strikes deals with news publishers to make Siri AI more useful",
+       "url": "https://techcrunch.com/2026/11/30/apple-strikes-deals-with-news-publishers-to-make-siri-ai-more-useful/",
+       "published": "2026-11-30T15:05:53Z",
+       "official": false
+      },
+      {
+       "outlet": "The Verge AI",
+       "title": "Apple’s improving Siri AI responses through licensing deals with several news publishers",
+       "url": "https://www.theverge.com/tech/1046453/apple-siri-ai-associated-press-cnn-bbc",
+       "published": "2026-11-30T15:15:41Z",
+       "official": false
+      }
+     ]
+    },
+    {
+     "id": "2906ebd8d1f8",
+     "title": "Malware Disguised as Network Diagnostics App Hid on App Store for Six Months",
+     "summary": "Security researchers uncovered a surveillance spyware application developed by an Italian vendor that remained disguised as a network test utility on the App Store for half a year.",
+     "importance": 4,
+     "label": "REPORTED",
+     "category": "Tech",
+     "published": "2026-11-30T23:24:56Z",
+     "outlet_count": 4,
+     "sources": [
+      {
+       "outlet": "Engadget",
+       "title": "A spyware app was reportedly on the App Store for six months",
+       "url": "https://www.engadget.com/2331602/a-government-spyware-app-was-reportedly-on-the-app-store-for-six-months/",
+       "published": "2026-11-30T21:42:31Z",
+       "official": false
+      },
+      {
+       "outlet": "AppleInsider",
+       "title": "Government malware app was on App Store for six months",
+       "url": "https://appleinsider.com/articles/26/11/30/government-malware-app-was-on-app-store-for-six-months?utm_source=rss",
+       "published": "2026-11-30T19:47:07Z",
+       "official": false
+      },
+      {
+       "outlet": "9to5Mac",
+       "title": "Report: Researchers uncover spyware disguised as a diagnostics app on the App Store",
+       "url": "https://9to5mac.com/2026/11/30/report-researchers-uncover-spyware-disguised-as-a-diagnostics-app-on-the-app-store/",
+       "published": "2026-11-30T20:45:27Z",
+       "official": false
+      },
+      {
+       "outlet": "MacRumors",
+       "title": "Spyware Disguised as Network Test App Hid in App Store for Months",
+       "url": "https://www.macrumors.com/2026/11/30/app-store-spyware-issue/",
+       "published": "2026-11-30T23:24:56Z",
+       "official": false
+      }
+     ]
+    },
+    {
+     "id": "16cce5f2ac5b",
+     "title": "Nvidia Tightens Chip Controls and Tracking Requirements to Prevent Unauthorized Resale",
+     "summary": "Nvidia introduced strict new verification requirements and tracking tools designed to monitor who obtains its hardware and prevent unauthorized smuggling or secondary market resale.",
+     "importance": 3,
+     "label": "REPORTED",
+     "category": "Tech",
+     "published": "2026-12-01T05:35:08Z",
+     "outlet_count": 2,
+     "sources": [
+      {
+       "outlet": "The Copenhagen Post (Denmark)",
+       "title": "Nvidia tightens controls to prevent chip smuggling and unauthorized resale",
+       "url": "https://cphpost.dk/2026-12-01/global/nvidia-tightens-controls-to-prevent-chip-smuggling-and-unauthorized-resale/",
+       "published": "2026-12-01T05:35:08Z",
+       "official": false
+      },
+      {
+       "outlet": "TechCrunch",
+       "title": "Nvidia tightens chip controls with new hires and tracking requirements",
+       "url": "https://techcrunch.com/2026/11/30/nvidia-tightens-chip-controls-with-new-hires-and-tracking-requirements/",
+       "published": "2026-11-30T16:15:45Z",
+       "official": false
+      }
+     ]
+    },
+    {
+     "id": "da1eb4476303",
+     "title": "Apple Releases Third Developer Betas for iOS 27.3 and macOS 27.3",
+     "summary": "Apple has pushed out the third round of developer test builds for iOS 27.3, macOS 27.3, and other upcoming software updates across its platform ecosystem.",
+     "importance": 3,
+     "label": "REPORTED",
+     "category": "Tech",
+     "published": "2026-11-30T21:51:12Z",
+     "outlet_count": 3,
+     "sources": [
+      {
+       "outlet": "MacRumors",
+       "title": "Apple Releases Third Betas of iOS 27.3 and iPadOS 27.3",
+       "url": "https://www.macrumors.com/2026/11/30/apple-releases-ios-27-3-beta-3/",
+       "published": "2026-11-30T21:36:48Z",
+       "official": false,
+       "also": [
+        {
+         "title": "macOS Golden Gate 27.3 Beta 3 Now Available for Developers",
+         "url": "https://www.macrumors.com/2026/11/30/apple-releases-macos-27-3-beta-3/",
+         "published": "2026-11-30T21:51:12Z"
+        },
+        {
+         "title": "Apple Releases Third watchOS 27.3, tvOS 27.3 and visionOS 27.3 Betas",
+         "url": "https://www.macrumors.com/2026/11/30/apple-releases-watchos-27-3-beta-3/",
+         "published": "2026-11-30T21:35:00Z"
+        }
+       ]
+      },
+      {
+       "outlet": "9to5Mac",
+       "title": "macOS 27.3 beta 3 now available, here’s what’s coming",
+       "url": "https://9to5mac.com/2026/11/30/macos-27-3-beta-3-now-available-heres-whats-coming/",
+       "published": "2026-11-30T21:51:10Z",
+       "official": false,
+       "also": [
+        {
+         "title": "Apple releases iOS 27.3 beta 3 for iPhone",
+         "url": "https://9to5mac.com/2026/11/30/apple-releases-ios-27-3-beta-3-for-iphone/",
+         "published": "2026-11-30T21:33:48Z"
+        },
+        {
+         "title": "Apple releases beta 3 for iPadOS 27.3, watchOS 27.3, and more",
+         "url": "https://9to5mac.com/2026/11/30/apple-releases-beta-3-for-ipados-27-3-watchos-27-3-and-more/",
+         "published": "2026-11-30T21:33:47Z"
+        }
+       ]
+      },
+      {
+       "outlet": "AppleInsider",
+       "title": "Third developer betas of iOS 27.3, macOS 27.3 are out now",
+       "url": "https://appleinsider.com/articles/26/11/30/third-developer-betas-of-ios-273-macos-273-are-out-now?utm_source=rss",
+       "published": "2026-11-30T21:43:51Z",
+       "official": false
+      }
+     ]
+    },
+    {
+     "id": "0a2fb3cb74ed",
+     "title": "SpaceX Plans Massive Texas Super-Compute Facility Powered by Natural Gas Fuel Cells",
+     "summary": "Filing documents reveal that SpaceX plans to utilize Bloom Energy's natural gas fuel cells to deploy roughly 4.3 gigawatts of capacity for a new super-computing center at Starbase.",
+     "importance": 3,
+     "label": "REPORTED",
+     "category": "Tech",
+     "published": "2026-12-01T04:25:00Z",
+     "outlet_count": 1,
+     "sources": [
+      {
+       "outlet": "Bloomberg via Techmeme",
+       "title": "Filing: SpaceX plans to use Bloom Energy's natural gas-powered fuel cells to deploy ~4.3GW of capacity to power a super-compute facility at Starbase, Texas",
+       "url": "https://www.bloomberg.com/news/articles/2026-11-30/spacex-to-use-bloom-energy-systems-at-massive-texas-data-center",
+       "published": "2026-12-01T04:25:00Z",
+       "official": false
+      }
+     ]
+    },
+    {
+     "id": "e7208322a693",
+     "title": "Apple Launches Year-End Music and Podcasts Replay Features",
+     "summary": "Apple has rolled out its annual personalized year-end recaps for both Apple Music and Apple Podcasts, allowing users to view highlight reels of their most-played audio.",
+     "importance": 2,
+     "label": "REPORTED",
+     "category": "Tech",
+     "published": "2026-11-30T16:55:52Z",
+     "outlet_count": 3,
+     "sources": [
+      {
+       "outlet": "AppleInsider",
+       "title": "Apple Podcasts Replay shows which podcasts you played most in 2026",
+       "url": "https://appleinsider.com/articles/26/11/30/apple-podcasts-replay-shows-which-podcasts-you-played-most-in-2026?utm_source=rss",
+       "published": "2026-11-30T16:55:52Z",
+       "official": false
+      },
+      {
+       "outlet": "MacRumors",
+       "title": "Apple Podcasts Now Has Its Own Year-End Replay",
+       "url": "https://www.macrumors.com/2026/11/30/apple-podcasts-replay/",
+       "published": "2026-11-30T16:32:23Z",
+       "official": false,
+       "also": [
+        {
+         "title": "Apple Music Replay 2026 Now Fully Available",
+         "url": "https://www.macrumors.com/2026/11/30/apple-music-replay-2026-now-fully-available/",
+         "published": "2026-11-30T15:39:22Z"
+        }
+       ]
+      },
+      {
+       "outlet": "9to5Mac",
+       "title": "Apple Music Replay 2026 now available: Highlight Reel, new data, more",
+       "url": "https://9to5mac.com/2026/11/30/apple-music-replay-2026-now-available-highlight-reel/",
+       "published": "2026-11-30T15:50:00Z",
+       "official": false
+      }
+     ]
+    },
+    {
+     "id": "2288d8b60518",
+     "title": "WhatsApp Drops Support for Older iOS and iPadOS Versions",
+     "summary": "WhatsApp has raised its minimum operating system requirements, officially dropping support for older versions of iOS and iPadOS due to security vulnerabilities.",
+     "importance": 2,
+     "label": "REPORTED",
+     "category": "Tech",
+     "published": "2026-12-01T01:11:41Z",
+     "outlet_count": 2,
+     "sources": [
+      {
+       "outlet": "9to5Mac",
+       "title": "WhatsApp drops support for older iOS and iPadOS versions starting today",
+       "url": "https://9to5mac.com/2026/11/30/whatsapp-drops-support-for-older-ios-and-ipados-versions-starting-today/",
+       "published": "2026-12-01T01:11:41Z",
+       "official": false
+      },
+      {
+       "outlet": "MacRumors",
+       "title": "WhatsApp Drops Support for Older iPhones, Warns About Security Vulnerabilities",
+       "url": "https://www.macrumors.com/2026/11/30/whatsapp-drops-support-older-iphones/",
+       "published": "2026-11-30T18:31:33Z",
+       "official": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Gaming",
+   "stories": [
+    {
+     "id": "94c6f3270f84",
+     "title": "Valve Cancels February 2027 Steam Next Fest Due to Submission Overload",
+     "summary": "Valve has called off the February 2027 Steam Next Fest, citing a massive surge in game and demo submissions that has severely bottlenecked its review and onboarding pipelines.",
+     "importance": 4,
+     "label": "REPORTED",
+     "category": "Gaming",
+     "published": "2026-12-01T09:20:40Z",
+     "outlet_count": 6,
+     "sources": [
+      {
+       "outlet": "Insider Gaming",
+       "title": "Steam Cancels Next Fest for February 2027",
+       "url": "https://insider-gaming.com/steam-cancels-next-fest-february-2027/",
+       "published": "2026-11-30T22:24:56Z",
+       "official": false
+      },
+      {
+       "outlet": "Kotaku",
+       "title": "Valve Is So Overwhelmed Right Now It’s Canceling The February 2027 Steam Next Fest",
+       "url": "https://kotaku.com/valve-is-so-overwhelmed-right-now-its-canceling-the-february-2027-steam-next-fest-2001001983",
+       "published": "2026-11-30T22:11:43Z",
+       "official": false
+      },
+      {
+       "outlet": "Ars Technica",
+       "title": "February's Steam Next Fest is canceled as Valve is swamped by AI slop",
+       "url": "https://arstechnica.com/gaming/2026/11/valve-cancels-its-next-steam-next-fest-amid-a-glut-of-ai-aided-demos/",
+       "published": "2026-11-30T22:19:21Z",
+       "official": false
+      },
+      {
+       "outlet": "PC Gamer",
+       "title": "Valve cancels Steam Next Fest planned for February because of 'substantial increase in games' on the platform, makes no mention of where they're all coming from",
+       "url": "https://www.pcgamer.com/software/ai/valve-cancels-steam-next-fest-planned-for-february-because-of-substantial-increase-in-games-on-the-platform-makes-no-mention-of-where-theyre-all-coming-from/",
+       "published": "2026-11-30T23:20:43Z",
+       "official": false
+      },
+      {
+       "outlet": "Eurogamer",
+       "title": "Valve cancels February 2027 Steam Next Fest because it can't handle the number of game and demo submissions, but stops short of mentioning AI slop",
+       "url": "https://www.eurogamer.net/steam-next-fest-february-2027-cancelled",
+       "published": "2026-12-01T09:04:20Z",
+       "official": false
+      },
+      {
+       "outlet": "GamesIndustry.biz",
+       "title": "Valve cancels February 2027's Steam Next Fest to address delays in review and onboarding processes",
+       "url": "https://www.gamesindustry.biz/valve-cancels-february-2027s-steam-next-fest-to-address-delays-in-review-and-onboarding-processes",
+       "published": "2026-12-01T09:20:40Z",
+       "official": false
+      }
+     ]
+    },
+    {
+     "id": "6927eaf71c2f",
+     "title": "Grand Theft Auto 6 Receives Major Patch Fixing Bugs and Performance Glitches",
+     "summary": "Rockstar Games has released a massive update for Grand Theft Auto 6 on PlayStation 5 and Xbox Series X/S addressing roughly 120 bugs, including specific Xbox framing issues.",
+     "importance": 4,
+     "label": "REPORTED",
+     "category": "Gaming",
+     "published": "2026-11-30T14:02:23Z",
+     "outlet_count": 4,
+     "sources": [
+      {
+       "outlet": "Eurogamer",
+       "title": "GTA 6 receives its biggest update yet, and here's what it fixes",
+       "url": "https://www.eurogamer.net/grand-theft-auto-6-30th-november-patch-notes-fixes",
+       "published": "2026-11-30T11:17:20Z",
+       "official": false
+      },
+      {
+       "outlet": "Pure Xbox",
+       "title": "GTA 6 Gets Its Biggest Update So Far, Includes Fix For Two Big Xbox Glitches",
+       "url": "https://www.purexbox.com/news/2026/11/gta-6-gets-its-biggest-update-so-far-includes-fix-for-two-big-xbox-glitches",
+       "published": "2026-11-30T11:03:00Z",
+       "official": false
+      },
+      {
+       "outlet": "VGC",
+       "title": "GTA 6 has a new update which fixes around 120 bugs and other issues",
+       "url": "https://www.videogameschronicle.com/news/gta-6-has-a-new-update-which-fixes-around-120-bugs-and-other-issues/",
+       "published": "2026-11-30T12:23:09Z",
+       "official": false
+      },
+      {
+       "outlet": "Tom Warren",
+       "title": "GTA 6 just got a gigantic update with all kinds of fixes. One of the fixes removed the Quick Resume bug on Xbox Series S/X that used to unlock frame rates",
+       "url": "https://www.theverge.com/entertainment/1046322/gta-6-update-november-30",
+       "published": "2026-11-30T14:02:23Z",
+       "official": false
+      }
+     ]
+    },
+    {
+     "id": "aba0e9b94747",
+     "title": "S-Game Confirms New Gameplay Content in Development for Phantom Blade Zero",
+     "summary": "Following strong first-month sales that exceeded expectations and a high approval rating on Steam, developers have confirmed that new gameplay content is officially in the works.",
+     "importance": 3,
+     "label": "REPORTED",
+     "category": "Gaming",
+     "published": "2026-11-30T20:18:15Z",
+     "outlet_count": 5,
+     "sources": [
+      {
+       "outlet": "Gematsu",
+       "title": "Phantom Blade Zero “new gameplay content” in development",
+       "url": "https://www.gematsu.com/2026/11/phantom-blade-zero-new-gameplay-content-in-development",
+       "published": "2026-11-30T19:21:11Z",
+       "official": false
+      },
+      {
+       "outlet": "Push Square",
+       "title": "New Phantom Blade Zero Content on the Way, Just the Start of a Series",
+       "url": "https://www.pushsquare.com/news/2026/11/new-phantom-blade-zero-content-on-the-way-just-the-start-of-a-series",
+       "published": "2026-11-30T19:15:00Z",
+       "official": false
+      },
+      {
+       "outlet": "Insider Gaming",
+       "title": "S-Game CEO Says New Phantom Blade Zero Content is in Development",
+       "url": "https://insider-gaming.com/s-game-ceo-says-new-phantom-blade-zero-content-is-in-development/",
+       "published": "2026-11-30T20:03:31Z",
+       "official": false
+      },
+      {
+       "outlet": "Eurogamer",
+       "title": "Phantom Blade Zero director confirms \"new gameplay content\" is on the way as studio celebrates first-month sales 'exceeding expectations'",
+       "url": "https://www.eurogamer.net/phantom-blade-zero-new-gameplay-content-stories",
+       "published": "2026-11-30T20:12:00Z",
+       "official": false
+      },
+      {
+       "outlet": "Kotaku",
+       "title": "Phantom Blade Zero Already Has ‘New Gameplay Content’ In Development: ‘The Stories Of Phantom Blade Will Continue To Unfold’",
+       "url": "https://kotaku.com/phantom-blade-zero-already-has-new-gameplay-content-in-development-the-stories-of-phantom-blade-will-continue-to-unfold-2001001970",
+       "published": "2026-11-30T20:18:15Z",
+       "official": false
+      }
+     ]
+    },
+    {
+     "id": "d409ec5d62e6",
+     "title": "Bethesda Exec Defends Restructuring Amid Studio Layoffs and Shelved Projects",
+     "summary": "Following heavy restructuring and layoffs across Xbox studios that saw Obsidian become part of Bethesda, a Bethesda executive defended the company's direction amid reported project changes.",
+     "importance": 3,
+     "label": "REPORTED",
+     "category": "Gaming",
+     "published": "2026-11-30T18:24:50Z",
+     "outlet_count": 2,
+     "sources": [
+      {
+       "outlet": "Eurogamer",
+       "title": "Bethesda boss insists \"Nobody's forcing anybody to build anything they don't want to build\" following mass layoffs and reported Avowed 2 shelving",
+       "url": "https://www.eurogamer.net/bethesda-president-nobodys-forcing-anybody-obsidian-avowed-fallout",
+       "published": "2026-11-30T18:24:50Z",
+       "official": false
+      },
+      {
+       "outlet": "Rock Paper Shotgun",
+       "title": "\"Nobody's forcing anybody to build anything they don't want to\", Bethesda exec says in latest attempt to suggest everything's hunky dory amid Xbox's layoff-heavy overhaul",
+       "url": "https://www.rockpapershotgun.com/nobodys-forcing-anybody-to-build-anything-they-dont-want-to-bethesda-exec-says-in-latest-attempt-to-suggest-everythings-hunky-dory-amid-xboxs-layoff-heavy-overhaul",
+       "published": "2026-11-30T13:30:00Z",
+       "official": false
+      }
+     ]
+    },
+    {
+     "id": "031ebd26d024",
+     "title": "Todd Howard Confirms Elder Scrolls 6 Progress Is On Track in Hammerfell",
+     "summary": "Bethesda's Todd Howard confirmed that development on The Elder Scrolls 6: Sentinel is progressing according to schedule and is officially set in the region of Hammerfell.",
+     "importance": 3,
+     "label": "REPORTED",
+     "category": "Gaming",
+     "published": "2026-11-30T13:27:47Z",
+     "outlet_count": 2,
+     "sources": [
+      {
+       "outlet": "VGC",
+       "title": "Todd Howard says The Elder Scrolls 6: Sentinel’s progress is ‘where we planned to be’, with most of the studio now on it",
+       "url": "https://www.videogameschronicle.com/news/todd-howard-says-the-elder-scrolls-6-sentinels-progress-is-where-we-planned-to-be-with-most-of-the-studio-now-on-it/",
+       "published": "2026-11-30T13:27:47Z",
+       "official": false
+      },
+      {
+       "outlet": "Eurogamer",
+       "title": "Todd Howard confirms The Elder Scrolls 6: Sentinel definitely takes place in Hammerfell, insists Bethesda's progress is \"where we planned to be\"",
+       "url": "https://www.eurogamer.net/bethesda-elder-scrolls-6-sentinel-region-map",
+       "published": "2026-11-30T12:53:20Z",
+       "official": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "US",
+   "stories": [
+    {
+     "id": "36a7a0ab96eb",
+     "title": "Senate Democrats Face Ideological Test in Majority Leader Race Between Schumer and Van Hollen",
+     "summary": "Senate Democrats are holding an internal leadership vote between Chuck Schumer and Chris Van Hollen, serving as a key indicator of ideological divides within the party.",
+     "importance": 4,
+     "label": "REPORTED",
+     "category": "US",
+     "published": "2026-12-01T10:22:52Z",
+     "outlet_count": 7,
+     "sources": [
+      {
+       "outlet": "NPR Politics",
+       "title": "Senate Democrats to pick between Schumer and Van Hollen for their majority leader",
+       "url": "https://www.npr.org/2026/12/01/nx-s1-6058069/democrats-majority-leader-vote-chuck-schumer-chris-van-hollen",
+       "published": "2026-12-01T10:00:00Z",
+       "official": false
+      },
+      {
+       "outlet": "The Guardian",
+       "title": "Van Hollen says he wants to reform ‘anti-democratic’ filibuster as Senate Democrats prepare to elect majority leader",
+       "url": "https://www.theguardian.com/us-news/live/2026/nov/30/donald-trump-nvidia-jensen-huang-republicans-democrats-senate-majority-leader-latest-news-updates",
+       "published": "2026-12-01T03:03:56Z",
+       "official": false
+      },
+      {
+       "outlet": "NBC News",
+       "title": "Schumer or Van Hollen? Democrats get ready to pick a Senate majority leader",
+       "url": "https://www.nbcnews.com/politics/congress/schumer-van-hollen-democrats-get-ready-pick-senate-majority-leader-rcna610891",
+       "published": "2026-12-01T10:00:00Z",
+       "official": false
+      },
+      {
+       "outlet": "The Washington Post",
+       "title": "Schumer and Van Hollen face off today with Senate leadership at stake",
+       "url": "https://www.washingtonpost.com/politics/2026/12/01/schumer-van-hollen-face-off-today-senate-majority-leader/",
+       "published": "2026-12-01T10:00:00Z",
+       "official": false
+      },
+      {
+       "outlet": "Washington Examiner",
+       "title": "Van Hollen denies Schumer a ‘coronation’ with Tuesday leadership vote",
+       "url": "https://www.washingtonexaminer.com/news/senate/4818338/van-hollen-denies-schumer-coronation-tuesday-leadership-vote/",
+       "published": "2026-12-01T10:00:00Z",
+       "official": false
+      },
+      {
+       "outlet": "New York Times",
+       "title": "Schumer Faces Van Hollen in Fight for Senate Majority Leader",
+       "url": "https://www.nytimes.com/2026/12/01/us/politics/schumer-van-hollen-senate-majority-leader-contest.html",
+       "published": "2026-12-01T10:04:14Z",
+       "official": false
+      },
+      {
+       "outlet": "ABC News",
+       "title": "Majority leader vote between Schumer and Van Hollen is test of divide among Democrats",
+       "url": "https://abcnews.com/Politics/senate-majority-leader-election-schumer-van-hollen-test/story?id=138536604",
+       "published": "2026-12-01T10:22:52Z",
+       "official": false
+      }
+     ]
+    },
+    {
+     "id": "0708a46ccdd1",
+     "title": "Federal Judge Halts Planned Firing Squad Execution of Fort Hood Gunman",
+     "summary": "A US judge has temporarily paused the scheduled execution by firing squad of Nidal Hasan, who was convicted for the 2009 mass shooting at Fort Hood.",
+     "importance": 4,
+     "label": "REPORTED",
+     "category": "US",
+     "published": "2026-12-01T09:58:55Z",
+     "outlet_count": 12,
+     "sources": [
+      {
+       "outlet": "CBC News",
+       "title": "U.S. judge temporarily halts firing squad execution of Fort Hood shooter Nidal Hasan",
+       "url": "https://www.cbc.ca/news/world/nidal-hasan-execution-temporarily-halted-9.7442492?cmp=rss",
+       "published": "2026-11-30T22:38:40Z",
+       "official": false
+      },
+      {
+       "outlet": "The Daily Wire",
+       "title": "Judge Steps In Days Before Fort Hood Terrorist Faces Firing Squad",
+       "url": "https://www.dailywire.com/news/judge-steps-in-days-before-fort-hood-terrorist-faces-firing-squad",
+       "published": "2026-11-30T17:24:35Z",
+       "official": false
+      },
+      {
+       "outlet": "The Guardian",
+       "title": "Federal judge pauses planned firing-squad execution of Fort Hood shooter",
+       "url": "https://www.theguardian.com/us-news/2026/nov/30/federal-judge-pauses-firing-squad-execution-fort-hood-shooter",
+       "published": "2026-11-30T23:34:17Z",
+       "official": false
+      },
+      {
+       "outlet": "The Washington Post",
+       "title": "Judge halts Fort Hood shooter’s execution three days before firing squad",
+       "url": "https://www.washingtonpost.com/politics/2026/11/30/judge-halts-fort-hood-shooters-execution-three-days-before-firing-squad/",
+       "published": "2026-12-01T00:01:29Z",
+       "official": false
+      },
+      {
+       "outlet": "The Daily Caller",
+       "title": "Federal Judge Temporarily Halts Nidal Hasan’s Execution Slated For Thursday",
+       "url": "https://dailycaller.com/2026/11/30/fort-hood-nidal-hasan-execution-stay-doj-appeal",
+       "published": "2026-12-01T00:16:23Z",
+       "official": false
+      },
+      {
+       "outlet": "Deutsche Welle (Germany)",
+       "title": "US judge pauses execution of Fort Hood shooter",
+       "url": "https://www.dw.com/en/us-judge-pauses-execution-of-fort-hood-shooter/a-80102571?maca=en-rss-en-all-1573-rdf",
+       "published": "2026-12-01T01:14:00Z",
+       "official": false
+      },
+      {
+       "outlet": "The Wall Street Journal",
+       "title": "U.S. Judge Temporarily Halts Pentagon Execution of Fort Hood Shooter",
+       "url": "https://www.wsj.com/us-news/law/u-s-judge-temporarily-halts-pentagon-execution-of-fort-hood-shooter-eb331f35?mod=rss_usnews",
+       "published": "2026-12-01T01:33:00Z",
+       "official": false
+      },
+      {
+       "outlet": "New York Times",
+       "title": "Judge Delays Execution of Fort Hood Shooter",
+       "url": "https://www.nytimes.com/2026/11/30/us/politics/fort-hood-nidal-hasan-execution.html",
+       "published": "2026-12-01T01:41:38Z",
+       "official": false
+      },
+      {
+       "outlet": "MercoPress (South Atlantic)",
+       "title": "Judge halts firing squad execution of Fort Hood gunman",
+       "url": "https://en.mercopress.com/2026/12/01/judge-halts-firing-squad-execution-of-fort-hood-gunman?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
+       "published": "2026-12-01T04:00:00Z",
+       "official": false
+      },
+      {
+       "outlet": "Sky News",
+       "title": "Judge halts firing squad execution of mass killer",
+       "url": "https://news.sky.com/story/judge-halts-firing-squad-execution-of-fort-hood-shooter-who-killed-13-people-13618595",
+       "published": "2026-12-01T04:05:00Z",
+       "official": false
+      },
+      {
+       "outlet": "Yahoo News",
+       "title": "Judge pauses Fort Hood shooter Nidal Hasan's execution just days before firing squad",
+       "url": "https://www.yahoo.com/news/us/article/fort-hood-shooter-nidal-hasan-appears-in-court-in-bid-to-delay-execution-by-firing-squad-190107894.html",
+       "published": "2026-12-01T07:42:53Z",
+       "official": false
+      },
+      {
+       "outlet": "BBC News",
+       "title": "US judge pauses planned firing squad execution of Fort Hood attacker",
+       "url": "https://www.bbc.co.uk/news/articles/cw30gv1myq3vo?at_medium=RSS&at_campaign=rss",
+       "published": "2026-12-01T09:58:55Z",
+       "official": false
+      }
+     ]
+    },
+    {
+     "id": "f7a75195cbfb",
+     "title": "Nvidia CEO Jensen Huang Faces Congressional Inquiries Over Chip Exports and China Ties",
+     "summary": "Nvidia CEO Jensen Huang is appearing before House committees to face tough questions from lawmakers regarding chip export restrictions and business ties in China.",
+     "importance": 4,
+     "label": "REPORTED",
+     "category": "US",
+     "published": "2026-12-01T10:49:33Z",
+     "outlet_count": 9,
+     "sources": [
+      {
+       "outlet": "Al Jazeera",
+       "title": "Nvidia’s Jensen Huang to appear before US Congress: What to expect",
+       "url": "https://www.aljazeera.com/news/2026/12/1/nvidias-jensen-huang-to-appear-before-us-congress-what-to-expect?traffic_source=rss",
+       "published": "2026-12-01T09:31:36Z",
+       "official": false
+      },
+      {
+       "outlet": "Ars Technica",
+       "title": "Nvidia pressured to release Trump transcript before Congress grills Jensen Huang",
+       "url": "https://arstechnica.com/tech-policy/2026/11/nvidia-ceo-faces-congressional-grilling-on-china-spying-megaspeed-trump-ties/",
+       "published": "2026-11-30T18:28:09Z",
+       "official": false
+      },
+      {
+       "outlet": "CNA (Singapore)",
+       "title": "Nvidia's Huang faces US Congress grilling over spy scandal",
+       "url": "https://www.channelnewsasia.com/world/nvidia-huang-us-congress-spy-scandal-6594841",
+       "published": "2026-12-01T02:27:31Z",
+       "official": false
+      },
+      {
+       "outlet": "The Free Press",
+       "title": "The Questions Jensen Huang Needs to Answer",
+       "url": "https://www.thefp.com/p/the-questions-jensen-huang-needs",
+       "published": "2026-12-01T03:42:43Z",
+       "official": false
+      },
+      {
+       "outlet": "Bloomberg",
+       "title": "Huang to Answer Questions on Ties to Alleged Spy, Trump",
+       "url": "https://www.bloomberg.com/news/videos/2026-12-01/huang-to-answer-questions-on-ties-to-alleged-spy-trump-video",
+       "published": "2026-12-01T07:13:28Z",
+       "official": false
+      },
+      {
+       "outlet": "BBC News",
+       "title": "Nvidia's Huang faces national security questions from Congress over alleged China spy",
+       "url": "https://www.bbc.co.uk/news/articles/cv5y1l4k1gwdo?at_medium=RSS&at_campaign=rss",
+       "published": "2026-12-01T07:59:30Z",
+       "official": false
+      },
+      {
+       "outlet": "The Guardian",
+       "title": "Jensen Huang faces questioning by House leaders over affair with alleged Chinese spy",
+       "url": "https://www.theguardian.com/technology/2026/dec/01/jensen-huang-house-questioning-over-chinese-spy-affair",
+       "published": "2026-12-01T10:00:20Z",
+       "official": false
+      },
+      {
+       "outlet": "Yahoo News",
+       "title": "Nvidia's CEO faces tough questions in Congress over China's access to AI chips",
+       "url": "https://www.usatoday.com/story/news/politics/2026/12/01/lawmakers-nvidia-ceo-jensen-huang-china-security/93015901007/",
+       "published": "2026-12-01T10:05:13Z",
+       "official": false
+      },
+      {
+       "outlet": "CBS News",
+       "title": "Nvidia's Jensen Huang to appear today before House committees",
+       "url": "https://www.cbsnews.com/news/nvidia-jensen-huang-closed-door-testimony-house-committees/",
+       "published": "2026-12-01T10:49:33Z",
+       "official": false
+      }
+     ]
+    },
+    {
+     "id": "340c283f0342",
+     "title": "RFK Jr. Appoints MAHA Ally Sara Brenner as Acting FDA Commissioner",
+     "summary": "Health and Human Services Secretary Robert F. Kennedy Jr. named advisor Sara Brenner as the temporary head of the Food and Drug Administration following a withdrawn nomination.",
+     "importance": 3,
+     "label": "REPORTED",
+     "category": "US",
+     "published": "2026-12-01T03:07:39Z",
+     "outlet_count": 6,
+     "sources": [
+      {
+       "outlet": "Washington Examiner",
+       "title": "MAHA ally Sara Brenner to serve as acting FDA commissioner, RFK Jr. says",
+       "url": "https://www.washingtonexaminer.com/policy/healthcare/4818337/maha-sara-brenner-acting-fda-commissioner/",
+       "published": "2026-12-01T03:07:39Z",
+       "official": false
+      },
+      {
+       "outlet": "PBS NewsHour",
+       "title": "RFK Jr. names ally and MAHA supporter Dr. Sara Brenner as temporary head of FDA",
+       "url": "https://www.pbs.org/newshour/politics/rfk-jr-names-ally-and-maha-supporter-dr-sara-brenner-as-temporary-head-of-fda",
+       "published": "2026-12-01T00:31:49Z",
+       "official": false
+      },
+      {
+       "outlet": "The Washington Post",
+       "title": "RFK Jr. announces new acting FDA commissioner after nominee was pulled",
+       "url": "https://www.washingtonpost.com/health/2026/11/30/rfk-jr-announces-new-acting-fda-commissioner-after-nominee-was-pulled/",
+       "published": "2026-12-01T01:35:00Z",
+       "official": false
+      },
+      {
+       "outlet": "CBS News",
+       "title": "Trump administration names an RFK Jr. ally as temporary FDA head",
+       "url": "https://www.cbsnews.com/news/rfk-jr-names-ally-sara-brenner-fda/",
+       "published": "2026-12-01T02:01:00Z",
+       "official": false
+      },
+      {
+       "outlet": "The Guardian",
+       "title": "Former RFK Jr adviser Sara Brenner named acting FDA commissioner",
+       "url": "https://www.theguardian.com/us-news/2026/nov/30/sara-brenner-fda-chair",
+       "published": "2026-12-01T02:39:19Z",
+       "official": false
+      },
+      {
+       "outlet": "Yahoo News",
+       "title": "Sara Brenner to take over as acting FDA commissioner, RFK Jr. says",
+       "url": "https://www.yahoo.com/news/politics/articles/sara-brenner-serve-acting-commissioner-000838631.html",
+       "published": "2026-12-01T02:50:06Z",
+       "official": false
+      }
+     ]
+    },
+    {
+     "id": "f356706b9e11",
+     "title": "US Military Strike in Caribbean Sea Kills Six on Suspected Drug Vessel",
+     "summary": "The United States military reported that it has killed six individuals during a strike targeting an alleged drug-trafficking boat in the Caribbean Sea.",
+     "importance": 3,
+     "label": "REPORTED",
+     "category": "US",
+     "published": "2026-12-01T07:53:19Z",
+     "outlet_count": 4,
+     "sources": [
+      {
+       "outlet": "The Guardian",
+       "title": "US military kills six people in latest strike on boat in Caribbean",
+       "url": "https://www.theguardian.com/us-news/2026/nov/30/us-military-caribbean-boat-strike",
+       "published": "2026-12-01T02:30:40Z",
+       "official": false
+      },
+      {
+       "outlet": "New York Times",
+       "title": "U.S. Military Kills 6 in Latest Caribbean Boat Strike",
+       "url": "https://www.nytimes.com/2026/11/30/us/politics/boat-strike-drugs-caribbean.html",
+       "published": "2026-12-01T02:09:02Z",
+       "official": false
+      },
+      {
+       "outlet": "Yahoo News",
+       "title": "U.S. strike on alleged drug boat in Caribbean kills 6 people",
+       "url": "https://www.newsmax.com/newsfront/operation-southern-spear-drug-trafficking/2026/11/30/id/1277979",
+       "published": "2026-12-01T02:40:50Z",
+       "official": false
+      },
+      {
+       "outlet": "Al Jazeera",
+       "title": "US kills six people in strike on suspected ‘narco-vessel’ in Caribbean",
+       "url": "https://www.aljazeera.com/video/newsfeed/2026/12/1/us-kills-six-people-in-strike-on-suspected-narco-vessel-in-caribbean?traffic_source=rss",
+       "published": "2026-12-01T07:53:19Z",
+       "official": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "World",
+   "stories": [
+    {
+     "id": "b9c6a6f8cab6",
+     "title": "Italy Condemns Arson Attacks on West Bank Churches",
+     "summary": "Italian officials and international diplomats strongly condemned arson and anti-Christian graffiti targeting two churches near Ramallah in the West Bank.",
+     "importance": 3,
+     "label": "REPORTED",
+     "category": "World",
+     "published": "2026-12-01T10:51:37Z",
+     "outlet_count": 9,
+     "sources": [
+      {
+       "outlet": "RTÉ News (Ireland)",
+       "title": "Israeli settlers set fire to church in West Bank village",
+       "url": "https://www.rte.ie/news/middle-east/2026/1201/1601242-middle-east/",
+       "published": "2026-12-01T07:29:14Z",
+       "official": false
+      },
+      {
+       "outlet": "BBC News",
+       "title": "The retired Israeli generals protecting Palestinians from West Bank settler attacks",
+       "url": "https://www.bbc.co.uk/news/articles/cv5y1pzre737o?at_medium=RSS&at_campaign=rss",
+       "published": "2026-12-01T06:12:20Z",
+       "official": false
+      },
+      {
+       "outlet": "New York Post",
+       "title": "2 Catholic churches attacked in the West Bank as Israeli settler violence surges",
+       "url": "https://nypost.com/2026/12/01/world-news/2-catholic-churches-attacked-in-the-west-bank-as-israeli-settler-violence-surges/",
+       "published": "2026-12-01T09:27:21Z",
+       "official": false
+      },
+      {
+       "outlet": "Al Jazeera",
+       "title": "Israeli settlers target churches in attacks on Palestinian villages",
+       "url": "https://www.aljazeera.com/news/2026/12/1/israeli-settlers-target-churches-in-attacks-on-palestinian-villages?traffic_source=rss",
+       "published": "2026-12-01T09:43:10Z",
+       "official": false
+      },
+      {
+       "outlet": "Deutsche Welle (Germany)",
+       "title": "Israeli settlers who set fire to West Bank churches condemned as 'terrorists'",
+       "url": "https://www.dw.com/en/israeli-settlers-who-set-fire-to-west-bank-churches-condemned-as-terrorists/a-80103722?maca=en-rss-en-all-1573-rdf",
+       "published": "2026-12-01T09:54:00Z",
+       "official": false
+      },
+      {
+       "outlet": "El País (Spain)",
+       "title": "Israeli Settlers Set Fire to Church in West Bank Palestinian Christian Village",
+       "url": "https://elpais.com/internacional/2026-12-01/un-grupo-de-colonos-israelies-incendia-una-iglesia-en-un-pueblo-palestino-cristiano-de-cisjordania.html",
+       "published": "2026-12-01T10:33:12Z",
+       "translated_from": "es",
+       "original_title": "Un grupo de colonos israelíes incendia una iglesia en un pueblo palestino cristiano de Cisjordania",
+       "official": false
+      },
+      {
+       "outlet": "TheJournal.ie (Ireland)",
+       "title": "US Ambassador describes those who set fire to Catholic church in the West Bank as ‘terrorists’",
+       "url": "https://www.thejournal.ie/us-ambassador-describes-those-who-set-fire-catholic-church-in-west-bank-terrorists-7243598-Dec2026/",
+       "published": "2026-12-01T10:43:25Z",
+       "official": false
+      },
+      {
+       "outlet": "ANSA English (Italy)",
+       "title": "Italy condemns Israeli settler attacks on churches in West Bank",
+       "url": "https://www.ansa.it/english/news/2026/12/01/italy-condemns-israeli-settler-attacks-on-churches-in-west-bank_c71a5bfa-4804-4df3-a65d-da79985c1ac2.html",
+       "published": "2026-12-01T10:50:57Z",
+       "official": false,
+       "also": [
+        {
+         "title": "Italy condemns Israeli settler attacks on churches in West Bank",
+         "url": "https://www.ansa.it/english/news/politics/2026/12/01/italy-condemns-israeli-settler-attacks-on-churches-in-west-bank_e26619ec-b158-4a97-acc5-c2a249a78680.html",
+         "published": "2026-12-01T10:50:57Z"
+        }
+       ]
+      },
+      {
+       "outlet": "Corriere della Sera (Italy)",
+       "title": "West Bank, settlers burn two churches: 'Christians out of our land.' Condemnations from Netanyahu and Eisenkot",
+       "url": "https://www.corriere.it/esteri/26_dicembre_01/coloni-bruciano-due-chiese-in-cisgiordania-6aa1d56e-8010-4224-bf79-5fb6220dcxlk.shtml",
+       "published": "2026-12-01T10:51:37Z",
+       "translated_from": "it",
+       "original_title": "Cisgiordania, i coloni bruciano due chiese: «I cristiani fuori dalla nostra terra». Le condanne di Netanyahu ed Eisenkot",
+       "official": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Europe",
+   "stories": [
+    {
+     "id": "52102976cb0f",
+     "title": "Estonia Closes Land Border With Russia Amid Rising Regional Security Tensions",
+     "summary": "Estonia has shut down its land border crossing with Russia for a planned six-month period, prompting promises of diplomatic countermeasures from the Kremlin.",
+     "importance": 4,
+     "label": "REPORTED",
+     "category": "Europe",
+     "published": "2026-12-01T10:47:38Z",
+     "outlet_count": 7,
+     "sources": [
+      {
+       "outlet": "Al Jazeera",
+       "title": "Why is Estonia closing all border crossings with Russia?",
+       "url": "https://www.aljazeera.com/news/2026/12/1/why-is-estonia-closing-all-border-crossings-with-russia?traffic_source=rss",
+       "published": "2026-12-01T10:03:04Z",
+       "official": false
+      },
+      {
+       "outlet": "BBC News",
+       "title": "Estonia's border shutdown with Russia poses dilemma for families",
+       "url": "https://www.bbc.co.uk/news/articles/ck0531v1551yo?at_medium=RSS&at_campaign=rss",
+       "published": "2026-11-30T22:03:24Z",
+       "official": false
+      },
+      {
+       "outlet": "The Copenhagen Post (Denmark)",
+       "title": "Estonia closes border crossings with Russia for at least six months",
+       "url": "https://cphpost.dk/2026-12-01/global/estonia-closes-border-crossings-with-russia-for-at-least-six-months/",
+       "published": "2026-12-01T05:34:55Z",
+       "official": false
+      },
+      {
+       "outlet": "ERR News (Estonia)",
+       "title": "Estonia closes land border crossing points with Russia",
+       "url": "https://news.err.ee/1610211952/estonia-closes-land-border-crossing-points-with-russia",
+       "published": "2026-12-01T08:54:00Z",
+       "official": false
+      },
+      {
+       "outlet": "Corriere della Sera (Italy)",
+       "title": "Estonia Closes Land Border with Russia. New Raid on Kyiv with Drones and Missiles",
+       "url": "https://www.corriere.it/esteri/diretta-live/26_dicembre_01/guerra-ucraina-russia-le-notizie-in-diretta-cargo-russo-affondato-da-un-probabile-attacco-di-droni-al-largo-delle-coste-egiziane.shtml",
+       "published": "2026-12-01T10:20:17Z",
+       "translated_from": "it",
+       "original_title": "Estonia chiude il confine terrestre con la Russia. Nuovo raid su Kiev con droni e missili",
+       "official": false
+      },
+      {
+       "outlet": "France 24",
+       "title": "Families say farewell as Estonia shuts its border with Russia",
+       "url": "https://www.france24.com/en/europe/20261201-families-say-farewell-estonia-shuts-border-russia",
+       "published": "2026-12-01T10:20:56Z",
+       "official": false
+      },
+      {
+       "outlet": "The Guardian",
+       "title": "Estonia closes land border with Russia; four dead in Kyiv after attacks on Ukrainian cities",
+       "url": "https://www.theguardian.com/world/live/2026/dec/01/estonia-border-russia-ukraine-war-europe-latest-news-updates",
+       "published": "2026-12-01T10:43:17Z",
+       "official": false
+      }
+     ]
+    },
+    {
+     "id": "d0763464d5e0",
+     "title": "Russian Missile and Drone Attacks on Kyiv Leave Four Dead and Infrastructure Damaged",
+     "summary": "A daytime combined Russian air raid on Kyiv struck residential areas, a hospital, and educational facilities, resulting in at least four deaths and multiple injuries.",
+     "importance": 4,
+     "label": "REPORTED",
+     "category": "Europe",
+     "published": "2026-12-01T10:14:00Z",
+     "outlet_count": 3,
+     "sources": [
+      {
+       "outlet": "Bloomberg",
+       "title": "Russia Launches Daytime Missile Attack With Kyiv Bridges at Risk",
+       "url": "https://www.bloomberg.com/news/articles/2026-12-01/russia-launches-daytime-missile-attack-with-kyiv-bridges-at-risk",
+       "published": "2026-12-01T09:26:50Z",
+       "official": false
+      },
+      {
+       "outlet": "The Kyiv Independent (Ukraine)",
+       "title": "Kyiv's bridges closed amid rare daytime mass Russian missile, drone strike on Ukraine, at least 4 dead",
+       "url": "https://kyivindependent.com/fires-reported-at-warehouse-near-critical-infrastructure-in-kyiv-amid-russian-drone-attack/",
+       "published": "2026-12-01T05:12:18Z",
+       "official": false
+      },
+      {
+       "outlet": "Ukrainska Pravda (Ukraine)",
+       "title": "Four people killed in Russian missile attack on Kyiv",
+       "url": "https://www.pravda.com.ua/eng/news/2026/12/01/8065481/",
+       "published": "2026-12-01T10:14:00Z",
+       "official": false
+      }
+     ]
+    },
+    {
+     "id": "a3d14454285f",
+     "title": "Paris Appeals Court Upholds Former French President Nicolas Sarkozy's Prison Sentence",
+     "summary": "The Paris Court of Appeals upheld Nicolas Sarkozy's criminal conspiracy conviction and five-year prison sentence regarding illegal campaign financing efforts.",
+     "importance": 3,
+     "label": "REPORTED",
+     "category": "Europe",
+     "published": "2026-11-30T16:19:16Z",
+     "outlet_count": 3,
+     "sources": [
+      {
+       "outlet": "HuffPost",
+       "title": "Nicolas Sarkozy's Conspiracy Conviction Upheld By Paris Appeals Court",
+       "url": "https://www.huffpost.com/entry/nicolas-sarkozy-guilty-conspiracy_n_6b0d79d4e4b01f494a04daeb",
+       "published": "2026-11-30T13:30:54Z",
+       "official": false
+      },
+      {
+       "outlet": "RFI (France)",
+       "title": "Sarkozy vows to fight on after appeal court upholds criminal conspiracy verdict",
+       "url": "https://www.rfi.fr/en/france/20261130-sarkozy-vows-to-fight-on-after-appeal-court-upholds-criminal-conspiracy-verdict",
+       "published": "2026-11-30T16:13:39Z",
+       "official": false
+      },
+      {
+       "outlet": "CBC News",
+       "title": "Paris court upholds former president Nicolas Sarkozy's 5-year sentence for criminal conspiracy",
+       "url": "https://www.cbc.ca/news/world/nicolas-sarkozy-jail-sentence-upheld-9.7441554?cmp=rss",
+       "published": "2026-11-30T16:19:16Z",
+       "official": false
+      }
+     ]
+    },
+    {
+     "id": "1d8e55ebca31",
+     "title": "Ford Plans to End Vehicle Production in Cologne, Germany by 2028",
+     "summary": "Automaker Ford is reportedly planning to halt car manufacturing operations at its Cologne facility by 2028, impacting thousands of production jobs.",
+     "importance": 3,
+     "label": "REPORTED",
+     "category": "Europe",
+     "published": "2026-12-01T10:27:24Z",
+     "outlet_count": 5,
+     "sources": [
+      {
+       "outlet": "Der Spiegel (Germany)",
+       "title": "Ford ends car production in Cologne",
+       "url": "https://www.spiegel.de/wirtschaft/ford-beendet-autoproduktion-in-koeln-a-e5fd05ba-5415-4bd7-95ef-632a65bd12c2#ref=rss",
+       "published": "2026-12-01T09:46:00Z",
+       "translated_from": "de",
+       "original_title": "Ford beendet Autoproduktion in Köln",
+       "official": false
+      },
+      {
+       "outlet": "ORF News (Austria)",
+       "title": "Reports: Ford to Stop Car Production in Germany",
+       "url": "https://orf.at/stories/3449777/",
+       "published": "2026-12-01T10:08:42Z",
+       "translated_from": "de",
+       "original_title": "Berichte: Ford stellt Autoproduktion in Deutschland ein",
+       "official": false
+      },
+      {
+       "outlet": "Deutsche Welle (Germany)",
+       "title": "Germany: Ford to end Cologne vehicle production",
+       "url": "https://www.dw.com/en/germany-ford-to-end-cologne-vehicle-production/a-80104444?maca=en-rss-en-all-1573-rdf",
+       "published": "2026-12-01T10:20:00Z",
+       "official": false
+      },
+      {
+       "outlet": "SRF News (Switzerland)",
+       "title": "Auto Industry Under Pressure – Media: Ford to End Car Production in Germany by 2028",
+       "url": "https://www.srf.ch/news/wirtschaft/autoindustrie-unter-druck-medien-ford-stellt-autoproduktion-in-deutschland-per-2028-ein",
+       "published": "2026-12-01T10:25:14Z",
+       "translated_from": "de",
+       "original_title": "Autoindustrie unter Druck – Medien: Ford stellt Autoproduktion in Deutschland per 2028 ein",
+       "official": false
+      },
+      {
+       "outlet": "Tagesschau (Germany)",
+       "title": "US Automaker Ford to End Car Production in Cologne by 2028",
+       "url": "https://www.tagesschau.de/wirtschaft/unternehmen/ford-einstellung-produktion-koeln-100.html",
+       "published": "2026-12-01T10:27:24Z",
+       "translated_from": "de",
+       "original_title": "US-Autohersteller Ford beendet Autoproduktion in Köln bis 2028",
+       "official": false
+      }
+     ]
+    },
+    {
+     "id": "e3d16b853dfd",
+     "title": "ECHR Condemns Russia Over Disappearance of Ukrainian Children Following 2014 Crimea Annexation",
+     "summary": "The European Court of Human Rights ruled against Russia, holding Moscow responsible for the disappearance of Ukrainian children placed in Crimean care facilities after 2014.",
+     "importance": 3,
+     "label": "REPORTED",
+     "category": "Europe",
+     "published": "2026-12-01T10:37:04Z",
+     "outlet_count": 3,
+     "sources": [
+      {
+       "outlet": "franceinfo (France)",
+       "title": "European Court of Human Rights Condemns Russia for Disappearance of Ukrainian Children After Crimea Annexation",
+       "url": "https://www.franceinfo.fr/monde/russie/la-cour-europeenne-des-droits-de-l-homme-condamne-la-russie-pour-la-disparition-d-enfants-ukrainiens-apres-l-annexion-de-la-crimee_8308671.html#xtor=RSS-3-[lestitres]",
+       "published": "2026-12-01T10:24:57Z",
+       "translated_from": "fr",
+       "original_title": "La Cour européenne des droits de l'homme condamne la Russie pour la disparition d'enfants ukrainiens après l'annexion de la Crimée",
+       "official": false
+      },
+      {
+       "outlet": "Ukrainska Pravda (Ukraine)",
+       "title": "Human rights court finds Russia responsible for disappearance of Ukrainian children from Crimean care institutions",
+       "url": "https://www.pravda.com.ua/eng/news/2026/12/01/8065482/",
+       "published": "2026-12-01T10:10:00Z",
+       "official": false
+      },
+      {
+       "outlet": "ERT News (Greece)",
+       "title": "ECHR condemns Russia for the disappearance of children from Ukraine following the 2014 annexation of Crimea",
+       "url": "https://www.ertnews.gr/eidiseis/diethni/to-edda-katadikase-ti-rosia-gia-tin-eksafanisi-paidion-apo-tin-oukrania-meta-tin-prosartisi-tis-krimaias-to-2014/",
+       "published": "2026-12-01T10:37:04Z",
+       "translated_from": "el",
+       "original_title": "Το ΕΔΔΑ καταδίκασε τη Ρωσία για την εξαφάνιση παιδιών από την Ουκρανία μετά την προσάρτηση της Κριμαίας το 2014",
+       "official": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Japan",
+   "stories": [
+    {
+     "id": "c10ae09021da",
+     "title": "UNESCO Registers Traditional Japanese Calligraphy 'Shodo' as Intangible Cultural Heritage",
+     "summary": "UNESCO's intergovernmental committee has officially added Japanese brush calligraphy to its list of Intangible Cultural Heritage, marking the nation's 24th entry.",
+     "importance": 3,
+     "label": "REPORTED",
+     "category": "Japan",
+     "published": "2026-12-01T10:27:58Z",
+     "outlet_count": 3,
+     "sources": [
+      {
+       "outlet": "NHK News (Japanese)",
+       "title": "UNESCO Decides to Register Japanese \"Shodo\" as Intangible Cultural Heritage",
+       "url": "https://news.web.nhk/newsweb/na/nd-20261201de84167",
+       "published": "2026-12-01T10:27:58Z",
+       "translated_from": "ja",
+       "original_title": "【詳しく】日本の「書道」 無形文化遺産に登録決定 ユネスコ",
+       "official": false
+      },
+      {
+       "outlet": "The Japan Times",
+       "title": "Japanese calligraphy added to UNESCO cultural heritage list",
+       "url": "https://www.japantimes.co.jp/news/2026/12/01/japan/calligraphy-unesco/",
+       "published": "2026-12-01T08:57:00Z",
+       "official": false
+      },
+      {
+       "outlet": "Mainichi Shimbun (Japanese)",
+       "title": "Japanese Shodo Decided for UNESCO Intangible Cultural Heritage Registration, 24th Domestic Entry",
+       "url": "https://mainichi.jp/articles/20261128/k00/00m/200/070000c",
+       "published": "2026-12-01T10:22:52Z",
+       "translated_from": "ja",
+       "original_title": "日本の書道、ユネスコ無形文化遺産に登録決定 国内では24件目",
+       "official": false
+      }
+     ]
+    },
+    {
+     "id": "2057304b09cd",
+     "title": "Tokyo Police Investigate Fatal Pushing Incident at Bakurocho Station",
+     "summary": "Authorities are investigating a fatal platform incident at Tokyo's Bakurocho station where a 19-year-old female university student was pushed onto incoming train tracks.",
+     "importance": 3,
+     "label": "REPORTED",
+     "category": "Japan",
+     "published": "2026-12-01T10:33:31Z",
+     "outlet_count": 2,
+     "sources": [
+      {
+       "outlet": "NHK News (Japanese)",
+       "title": "Bakurocho Station Pushing Murder: Suspect Prowled Platform for 15 Minutes Looking for Victim",
+       "url": "https://news.web.nhk/newsweb/na/nd-20261201de84633",
+       "published": "2026-12-01T10:33:31Z",
+       "translated_from": "ja",
+       "original_title": "馬喰町駅 突き落とし殺人事件 15分ホームうろつき相手探したか",
+       "official": false
+      },
+      {
+       "outlet": "Asahi Shimbun (Japanese)",
+       "title": "Prowled Bakurocho Station for 15 Minutes? Pushing Incident as Train Approached Aimed to \"Ensure Death\"",
+       "url": "http://www.asahi.com/articles/ASVD1357JVD1UTIL027M.html?ref=rss",
+       "published": "2026-12-01T10:15:00Z",
+       "translated_from": "ja",
+       "original_title": "馬喰町駅で15分物色か 電車進入時「確実に殺せる」突き落とし事件",
+       "official": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Korea",
+   "stories": []
+  },
+  {
+   "name": "Deals",
+   "stories": [
+    {
+     "id": "dbc835e29237",
+     "title": "Apple Watch Ultra 4 and MacBooks Hit Record Lows in Cyber Monday Sales",
+     "summary": "Amazon and other major retailers are offering deep discounts for Cyber Monday, including $150 off the Black Apple Watch Ultra 4 and $400 off 1TB M5 MacBook Air models.",
+     "importance": 2,
+     "label": "DEAL",
+     "category": "Deals",
+     "published": "2026-11-30T23:18:00Z",
+     "outlet_count": 3,
+     "sources": [
+      {
+       "outlet": "9to5Mac",
+       "title": "Apple Watch Cyber Monday Deals: $150 off Ultra 4, $100 off Series 12, more",
+       "url": "https://9to5mac.com/2026/11/30/apple-watch-cyber-monday-deals-150-off-ultra-4-100-off-series-12-more/",
+       "published": "2026-11-30T23:18:00Z",
+       "official": false,
+       "also": [
+        {
+         "title": "Cyber Monday deals: Apple Watch $150 off, MacBook Air $400 off, Apple Pencil, EarPods $10, more",
+         "url": "https://9to5mac.com/2026/11/30/cyber-monday-deals-apple-watch-macbook-earpods/",
+         "published": "2026-11-30T17:52:43Z"
+        },
+        {
+         "title": "Best Apple Cyber Monday deals: Black Apple Watch Ultra 4, AirPods, MacBook Air, AirTag 2, more",
+         "url": "https://9to5mac.com/2026/11/30/best-2026-apple-cyber-monday-deals/",
+         "published": "2026-11-30T13:53:13Z"
+        }
+       ]
+      },
+      {
+       "outlet": "MacRumors",
+       "title": "Apple Watch Ultra 4 Cyber Monday Deal Takes $150 Off Select Models",
+       "url": "https://www.macrumors.com/2026/11/30/apple-watch-ultra-4-cyber-monday/",
+       "published": "2026-11-30T14:34:02Z",
+       "official": false
+      },
+      {
+       "outlet": "AppleInsider",
+       "title": "Apple's 1TB M5 13-inch MacBook Air is $400 off for Cyber Monday, now $1,199",
+       "url": "https://appleinsider.com/articles/26/11/30/apples-1tb-m5-13-inch-macbook-air-is-400-off-for-cyber-monday-now-1199?utm_source=rss",
+       "published": "2026-11-30T16:05:57Z",
+       "official": false,
+       "also": [
+        {
+         "title": "Apple Watch Ultra 4 hits record-low $649 with Cyber Monday deal",
+         "url": "https://appleinsider.com/articles/26/11/30/apple-watch-ultra-4-hits-record-low-649-with-cyber-monday-deal?utm_source=rss",
+         "published": "2026-11-30T15:46:50Z"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "717bc37e1457",
+     "title": "Nintendo Switch 2 Bundles and Pro Controllers Discounted in Cyber Monday Closeout",
+     "summary": "Retailers like Woot are featuring end-of-sale Cyber Monday discounts on gaming hardware, including Nintendo Switch 2 bundles and official Pro Controllers.",
+     "importance": 2,
+     "label": "DEAL",
+     "category": "Deals",
+     "published": "2026-12-01T05:47:00Z",
+     "outlet_count": 3,
+     "sources": [
+      {
+       "outlet": "IGN",
+       "title": "Woot’s Cyber Monday Video Game Sale Includes a Switch 2 Pro Controller and More",
+       "url": "https://www.ign.com/articles/woot-cyber-monday-video-game-sale-2026",
+       "published": "2026-12-01T05:47:00Z",
+       "official": false
+      },
+      {
+       "outlet": "PC Gamer",
+       "title": "I was a Switch 2 hater, but snagging one for close to original MSRP is about as good as Cyber Monday handheld deals are gonna get these days",
+       "url": "https://www.pcgamer.com/hardware/gaming-laptops/i-was-a-switch-2-hater-but-snagging-one-for-close-to-original-msrp-is-about-as-good-as-cyber-monday-handheld-deals-are-gonna-get-these-days/",
+       "published": "2026-11-30T20:50:53Z",
+       "official": false
+      },
+      {
+       "outlet": "The Verge",
+       "title": "These are the Switch 2 deals we’d pick up before Cyber Monday closes out",
+       "url": "https://www.theverge.com/gadgets/1047327/nintendo-switch-2-cyber-monday-2026-accessory-console-deals-sale",
+       "published": "2026-12-01T02:46:53Z",
+       "official": false
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "date": "2026-12-01",
+ "generated_at": "2026-12-01T11:00:51Z",
+ "timezone": "America/New_York",
+ "window_hours": 26,
+ "mode": "ai",
+ "model": "gemini-3.5-flash-lite",
+ "stats": {
+  "items": 1292,
+  "clusters": 1082,
+  "feeds_ok": 174,
+  "feeds_failed": 2
+ },
+ "feed_health": [
+  {
+   "key": "metaai",
+   "title": "Meta AI (mirror)",
+   "status": "stale",
+   "detail": "no new items since 2026-07-27 (unofficial mirror; it may have broken)"
+  },
+  {
+   "key": "san",
+   "title": "Straight Arrow News",
+   "status": "error",
+   "detail": "ValueError: not a feed: the site answered with a web page (often a bot check)"
+  },
+  {
+   "key": "koreatimes",
+   "title": "The Korea Times",
+   "status": "error",
+   "detail": "HTTPError: 403 Client Error: Forbidden for url: https://www.koreatimes.co.kr/www/rss/nation.xml"
+  }
+ ]
+}
