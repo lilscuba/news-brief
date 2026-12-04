@@ -1,0 +1,1927 @@
+{
+ "version": 1,
+ "headline": "Global regulators scrutinize tech giants as Nvidia faces a combative Senate hearing, OpenAI navigates capital pressures, and international tensions flare.",
+ "top": [
+  {
+   "id": "d6c05cf62ec0",
+   "title": "Nvidia CEO Jensen Huang Grilled by US Senators Over AI Chips and National Security",
+   "summary": "Nvidia CEO Jensen Huang faced a combative Senate hearing where lawmakers questioned him about export controls, corporate governance, and admissions that Nvidia chips had been smuggled into China. Lawmakers also scrutinized his past high-level US security clearance.",
+   "importance": 5,
+   "label": "REPORTED",
+   "category": "US",
+   "published": "2026-12-04T10:31:34Z",
+   "outlet_count": 22,
+   "sources": [
+    {
+     "outlet": "PBS NewsHour",
+     "title": "3 takeaways from Nvidia CEO Jensen Huang's Senate testimony",
+     "url": "https://www.pbs.org/newshour/politics/3-takeaways-from-nvidia-ceo-jensen-huangs-senate-testimony",
+     "published": "2026-12-03T23:28:51Z",
+     "official": false
+    },
+    {
+     "outlet": "Engadget",
+     "title": "NVIDIA CEO Jensen Huang reportedly had high-level US security clearance",
+     "url": "https://www.engadget.com/2335797/nvidia-ceo-jensen-huang-reportedly-had-high-level-us-security-clearance/",
+     "published": "2026-12-04T10:31:34Z",
+     "official": false,
+     "also": [
+      {
+       "title": "6 key takeaways from Jensen Huang's Senate Banking Committee testimony",
+       "url": "https://www.engadget.com/2335404/6-key-takeaways-from-jensen-huangs-senate-banking-committee-testimony/",
+       "published": "2026-12-03T20:22:20Z"
+      },
+      {
+       "title": "Jensen Huang testimony: Live updates from the NVIDIA CEO's Senate hearing",
+       "url": "https://www.engadget.com/2334274/nvidia-ceo-jensen-huang-senate-testimony-live-blog/",
+       "published": "2026-12-03T11:00:00Z"
+      }
+     ]
+    },
+    {
+     "outlet": "CBC News",
+     "title": "Nvidia CEO Jensen Huang was grilled by U.S. senators for 3 hours. Here's what we learned",
+     "url": "https://www.cbc.ca/news/world/livestory/nvidia-jensen-huang-us-senate-committee-testimony-alice-spy-9.7444733?cmp=rss",
+     "published": "2026-12-03T14:00:30Z",
+     "official": false
+    },
+    {
+     "outlet": "Roll Call",
+     "title": "Lawmakers incensed with Huang's testimony at Senate Banking",
+     "url": "https://rollcall.com/2026/12/03/lawmakers-incensed-with-huangs-testimony-at-senate-banking",
+     "published": "2026-12-03T17:03:36Z",
+     "official": false
+    },
+    {
+     "outlet": "NPR News",
+     "title": "What we learned from Nvidia CEO Jensen Huang's Senate testimony",
+     "url": "https://www.npr.org/2026/12/03/nx-s1-6062183/takeaways-nvidia-jensen-huang-senate-testimony",
+     "published": "2026-12-03T19:17:02Z",
+     "official": false
+    },
+    {
+     "outlet": "The Daily Wire",
+     "title": "‘We Were Not In Love’ And Other Flashpoints From Jensen Huang’s Senate Grilling",
+     "url": "https://www.dailywire.com/news/we-were-not-in-love-and-other-flashpoints-from-jensen-huangs-senate-grilling",
+     "published": "2026-12-03T19:24:07Z",
+     "official": false
+    },
+    {
+     "outlet": "TheBlaze",
+     "title": "Nvidia CEO faces a firestorm of questions at Senate hearing",
+     "url": "https://www.theblaze.com/tech/nvidia-senate-banking-committee-hearing",
+     "published": "2026-12-03T22:00:01Z",
+     "official": false
+    },
+    {
+     "outlet": "TechCrunch",
+     "title": "Nvidia CEO Jensen Huang’s credibility takes a beating in the Senate",
+     "url": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/",
+     "published": "2026-12-04T00:35:52Z",
+     "official": false,
+     "also": [
+      {
+       "title": "Jensen Huang lied to Congress and should be prosecuted, Warren says",
+       "url": "https://techcrunch.com/2026/12/03/jensen-huang-lied-to-congress-and-should-be-prosecuted-warren-says/",
+       "published": "2026-12-04T00:14:12Z"
+      },
+      {
+       "title": "Trump backs congressional investigation into Nvidia CEO Jensen Huang",
+       "url": "https://techcrunch.com/2026/12/03/trump-backs-congressional-investigation-into-nvidia-ceo-jensen-huang/",
+       "published": "2026-12-03T22:46:02Z"
+      }
+     ]
+    },
+    {
+     "outlet": "The Wall Street Journal",
+     "title": "Jensen Huang’s Capitol Hill Crucible",
+     "url": "https://www.wsj.com/opinion/jensen-huang-testimony-congress-nvidia-china-aa9ceba8?mod=rss_usnews",
+     "published": "2026-12-03T22:51:00Z",
+     "official": false
+    },
+    {
+     "outlet": "The Bulwark",
+     "title": "Jensen Huang Got His Ass Kicked on Capitol Hill (w/ Elliot Williams)",
+     "url": "https://www.thebulwark.com/p/jensen-huang-is-in-even-more-trouble",
+     "published": "2026-12-03T22:57:53Z",
+     "official": false
+    },
+    {
+     "outlet": "The New Yorker",
+     "title": "Jensen Huang’s Week on Capitol Hill",
+     "url": "https://www.newyorker.com/news/the-lede/jensen-huangs-week-on-capitol-hill",
+     "published": "2026-12-03T23:02:51Z",
+     "official": false
+    },
+    {
+     "outlet": "The Washington Post",
+     "title": "Trump has Nvidia CEO Jensen Huang’s back — for now",
+     "url": "https://www.washingtonpost.com/politics/2026/12/03/nvidia-ceo-jensen-huang-still-has-trump-his-corner-now/",
+     "published": "2026-12-03T23:13:31Z",
+     "official": false
+    },
+    {
+     "outlet": "MercoPress (South Atlantic)",
+     "title": "Jensen Huang tells Senate computers containing Nvidia chips are being smuggled into China",
+     "url": "https://en.mercopress.com/2026/12/03/jensen-huang-tells-senate-computers-containing-nvidia-chips-are-being-smuggled-into-china?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
+     "published": "2026-12-03T23:56:00Z",
+     "official": false
+    },
+    {
+     "outlet": "The Guardian",
+     "title": "Elizabeth Warren says Jensen Huang ‘lied to Congress’ and ‘that is a felony’ after senators grill Nvidia CEO",
+     "url": "https://www.theguardian.com/us-news/live/2026/dec/03/nvidia-ceo-jensen-huang-senate-committee-affair-alleged-chinese-spy-ai-donald-trump-us-politics-latest-news-updates",
+     "published": "2026-12-04T01:01:08Z",
+     "official": false
+    },
+    {
+     "outlet": "CBS News",
+     "title": "Nvidia's governance under scrutiny amid Jensen Huang's Senate testimony",
+     "url": "https://www.cbsnews.com/video/huang-admits-he-should-have-been-more-careful-amid-criticism-from-senators/",
+     "published": "2026-12-04T01:38:39Z",
+     "official": false
+    },
+    {
+     "outlet": "CNBC via Techmeme",
+     "title": "Nvidia says Jensen Huang's Thursday testimony demonstrates the company's \"broad commitment\" to \"promote national security and American technology leadership\"",
+     "url": "https://www.cnbc.com/2026/12/04/jensen-huang-nvidia-national-security.html",
+     "published": "2026-12-04T02:45:03Z",
+     "official": false
+    },
+    {
+     "outlet": "New York Times",
+     "title": "Huang Says He Had Security Clearance but Did Not Report His Affair",
+     "url": "https://www.nytimes.com/2026/12/03/us/politics/jensen-huang-security-clearance-testimony.html",
+     "published": "2026-12-04T03:59:10Z",
+     "official": false
+    },
+    {
+     "outlet": "CNN via Techmeme",
+     "title": "Sources: Jensen Huang held the Energy Department's Q-level security clearance from 2019 until at least March 2026, granting him access to US nuclear secrets",
+     "url": "https://www.cnn.com/2026/12/03/politics/jensen-huang-high-level-security-clearance-2019",
+     "published": "2026-12-04T04:10:01Z",
+     "official": false
+    },
+    {
+     "outlet": "Sky News",
+     "title": "Jensen Huang's Capitol Hill roasting",
+     "url": "https://news.sky.com/story/jensen-huangs-capitol-hill-roasting-13619791",
+     "published": "2026-12-04T04:36:00Z",
+     "official": false
+    },
+    {
+     "outlet": "NBC News",
+     "title": "Democrats and Republicans grill Nvidia CEO Jensen Huang in Senate hearing",
+     "url": "https://www.nbcnews.com/nightly-news/video/democrats-and-republicans-grill-nvidia-ceo-jensen-huang-in-senate-hearing-274636357751",
+     "published": "2026-12-04T04:58:23Z",
+     "official": false
+    },
+    {
+     "outlet": "BBC News",
+     "title": "Jensen Huang says AI chips were smuggled into China in bruising Senate hearing",
+     "url": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=RSS&at_campaign=rss",
+     "published": "2026-12-04T07:16:32Z",
+     "official": false
+    },
+    {
+     "outlet": "The Hindu",
+     "title": "Nvidia CEO Jensen Huang: Few takeaways from combative Senate hearing",
+     "url": "https://www.thehindu.com/news/international/nvidia-ceo-jensen-huang-few-takeaways-from-combative-senate-hearing/article71776103.ece",
+     "published": "2026-12-04T07:35:59Z",
+     "official": false
+    },
+    {
+     "outlet": "Euronews",
+     "title": "Are Nvidia's AI chips still reaching China? What Jensen Huang's admission shows",
+     "url": "https://www.euronews.com/2026/12/04/are-nvidias-ai-chips-still-reaching-china-what-jensen-huangs-admission-shows",
+     "published": "2026-12-04T10:01:14Z",
+     "official": false
+    }
+   ]
+  },
+  {
+   "id": "46c4855b39ff",
+   "title": "OpenAI Faces Growth and Capital Hurdles Amid Revenue Pressures and Human Rights Complaint",
+   "summary": "OpenAI is reportedly experiencing slowed revenue growth, missing internal targets as it approaches a potential flotation, while also facing a new human rights complaint filed with the UN over the climate pollution of its data centers.",
+   "importance": 5,
+   "label": "REPORTED",
+   "category": "AI",
+   "published": "2026-12-04T09:02:39Z",
+   "outlet_count": 4,
+   "sources": [
+    {
+     "outlet": "The Verge",
+     "title": "OpenAI slapped with a human rights complaint over its climate pollution",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1049817/openai-chatgpt-human-rights-complaint-climate",
+     "published": "2026-12-03T20:22:46Z",
+     "official": false
+    },
+    {
+     "outlet": "Wall Street Journal via Techmeme",
+     "title": "Sources: OpenAI ended November with $50B in annualized revenue, about where it stood two months earlier and 20% lower than its internal outlook for the quarter",
+     "url": "https://www.wsj.com/tech/ai/anthropic-ipo-openai-funding-a98add56?st=2gzGWv",
+     "published": "2026-12-04T03:25:05Z",
+     "official": false
+    },
+    {
+     "outlet": "Hacker News (100+ points)",
+     "title": "OpenAI Is Struggling to Raise Capital: \"Air has come out of the bubble\"",
+     "url": "https://futurism.com/artificial-intelligence/openai-financial-trouble",
+     "published": "2026-12-04T04:14:12Z",
+     "official": false
+    },
+    {
+     "outlet": "The Guardian",
+     "title": "Fears over OpenAI missing revenue targets prompt tech sell-off",
+     "url": "https://www.theguardian.com/technology/2026/dec/04/openai-missing-revenue-targets-tech-sell-off",
+     "published": "2026-12-04T09:02:39Z",
+     "official": false
+    }
+   ]
+  },
+  {
+   "id": "267af31ac139",
+   "title": "Activision and Microsoft Announce New Studio 'Methodical Games' to Lead Development of Next Halo Game",
+   "summary": "Microsoft and Activision have acquired and revealed a new studio composed of AAA industry veterans called Methodical Games, which will take the lead on developing the next installment in the Halo franchise.",
+   "importance": 5,
+   "label": "REPORTED",
+   "category": "Gaming",
+   "published": "2026-12-03T23:58:03Z",
+   "outlet_count": 8,
+   "sources": [
+    {
+     "outlet": "VGC",
+     "title": "Activision reveals new studio to lead next Halo game",
+     "url": "https://www.videogameschronicle.com/news/activision-reveals-new-studio-to-lead-next-halo-game/",
+     "published": "2026-12-03T17:30:32Z",
+     "official": false
+    },
+    {
+     "outlet": "Tom Warren",
+     "title": "Xbox’s next Halo game is being built by Fortnite and Call of Duty veterans. Activision is announcing today that Methodical Games is joining as its dedicated Halo studio. Full details",
+     "url": "https://www.theverge.com/news/1049267/activision-next-halo-game-methodical-games-xbox?view_token=eyJhbGciOiJIUzI1NiJ9.eyJpZCI6IkF2QTBFSTZIbkQiLCJwIjoiL25ld3MvMTA0OTI2Ny9hY3RpdmlzaW9uLW5leHQtaGFsby1nYW1lLW1ldGhvZGljYWwtZ2FtZXMteGJveCIsImV4cCI6MTc5Njc0OTUyMiwiaWF0IjoxNzk2MzE3NTIyfQ.ENXOCsbPh3DN9HvTQZAG31BqeotgVTHY9P_8lyFtVxk&utm_medium=gift-link",
+     "published": "2026-12-03T17:05:37Z",
+     "official": false
+    },
+    {
+     "outlet": "Kotaku",
+     "title": "Activision Reveals New Studio Making The Next Halo Game",
+     "url": "https://kotaku.com/activision-reveals-new-studio-making-the-next-halo-game-2001003324",
+     "published": "2026-12-03T17:15:37Z",
+     "official": false
+    },
+    {
+     "outlet": "Pure Xbox",
+     "title": "Xbox Officially Acquires New Studio To Develop The Next Halo Game",
+     "url": "https://www.purexbox.com/news/2026/12/xbox-officially-acquires-new-studio-to-develop-the-next-halo-game",
+     "published": "2026-12-03T17:33:00Z",
+     "official": false
+    },
+    {
+     "outlet": "Eurogamer",
+     "title": "After handing Halo over to Activision as part of devastating \"reset\", Microsoft acquires team of \"industry veterans\" to develop next Halo game",
+     "url": "https://www.eurogamer.net/halo-new-developer-announced-activision-methodical-games",
+     "published": "2026-12-03T18:18:10Z",
+     "official": false
+    },
+    {
+     "outlet": "Push Square",
+     "title": "New Halo Developer Announced as Methodical Games, Under Activision",
+     "url": "https://www.pushsquare.com/news/2026/12/new-halo-developer-announced-as-methodical-games-under-activision",
+     "published": "2026-12-03T19:15:00Z",
+     "official": false
+    },
+    {
+     "outlet": "Game File (Stephen Totilo)",
+     "title": "Halo moves east",
+     "url": "https://www.gamefile.news/p/halo-new-studio",
+     "published": "2026-12-03T23:38:05Z",
+     "official": false
+    }
+   ]
+  },
+  {
+   "id": "6dfff6699eb1",
+   "title": "Ex-President Yoon Suk Yeol Receives Reduced 23-Year Sentence in South Korean Appeals Court",
+   "summary": "A Seoul appeals court reduced former South Korean President Yoon Suk Yeol's prison sentence from 30 years to 23 years for his role in ordering a controversial drone operation over North Korea.",
+   "importance": 4,
+   "label": "REPORTED",
+   "category": "Korea",
+   "published": "2026-12-04T11:00:53Z",
+   "outlet_count": 5,
+   "sources": [
+    {
+     "outlet": "NK News (North Korea)",
+     "title": "Seoul court reduces Yoon’s jail sentence to 23 years over North Korea drone plot",
+     "url": "https://www.nknews.org/2026/12/seoul-court-reduces-yoons-jail-sentence-to-23-years-over-north-korea-drone-plot/",
+     "published": "2026-12-04T09:22:46Z",
+     "official": false
+    },
+    {
+     "outlet": "Yonhap News",
+     "title": "Ex-President Yoon gets reduced 23-yr term over N.K. drone incursion charges",
+     "url": "https://en.yna.co.kr/view/AEN20261204006952315",
+     "published": "2026-12-04T10:36:10Z",
+     "official": false,
+     "also": [
+      {
+       "title": "Ex-President Yoon gets reduced 23-yr term over N.K. drone incursion charges",
+       "url": "https://en.yna.co.kr/view/AEN20261204006951315",
+       "published": "2026-12-04T08:06:53Z"
+      }
+     ]
+    },
+    {
+     "outlet": "The Korea Herald",
+     "title": "Ex-President Yoon gets reduced sentence of 23 years in appellate trial",
+     "url": "https://www.koreaherald.com/article/10959695",
+     "published": "2026-12-04T08:19:27Z",
+     "official": false
+    },
+    {
+     "outlet": "KBS World",
+     "title": "Appeals Court Upholds Yoon’s Conviction in Drone Case, but Reduces Sentence",
+     "url": "https://world.kbs.co.kr/service/news_view.htm?lang=e&Seq_Code=206034",
+     "published": "2026-12-04T09:07:56Z",
+     "official": false
+    },
+    {
+     "outlet": "The Korea Times",
+     "title": "Ex-President Yoon gets reduced 23-year term over NK drone incursion charges",
+     "url": "https://www.koreatimes.co.kr/southkorea/law-crime/20261204/ex-president-yoon-gets-reduced-23-year-term-over-nk-drone-incursion-charges?utm_source=rss",
+     "published": "2026-12-04T11:00:53Z",
+     "official": false
+    }
+   ]
+  },
+  {
+   "id": "cfd36f342c49",
+   "title": "Venezuela's Opposition Leader Edmundo González Returns Home From Exile",
+   "summary": "Venezuelan opposition leader Edmundo González Urrutia returned to Venezuela after 27 months in exile in Spain, greeted by cheering supporters and María Corina Machado.",
+   "importance": 4,
+   "label": "REPORTED",
+   "category": "World",
+   "published": "2026-12-04T10:20:17Z",
+   "outlet_count": 7,
+   "sources": [
+    {
+     "outlet": "BBC News",
+     "title": "Exiled opposition leader Edmundo González returns to Venezuela",
+     "url": "https://www.bbc.co.uk/news/articles/c3702117kdj5o?at_medium=RSS&at_campaign=rss",
+     "published": "2026-12-04T04:22:31Z",
+     "official": false
+    },
+    {
+     "outlet": "MercoPress (South Atlantic)",
+     "title": "Edmundo González returns to Venezuela after 27 months in exile, with arrest warrant still in place",
+     "url": "https://en.mercopress.com/2026/12/03/edmundo-gonzalez-returns-to-venezuela-after-27-months-in-exile-with-arrest-warrant-still-in-place?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
+     "published": "2026-12-03T23:52:00Z",
+     "official": false
+    },
+    {
+     "outlet": "Yahoo News",
+     "title": "Venezuelan opposition leader González returns to country after 2 years in exile",
+     "url": "https://dpa-international.com/politics/urn:newsml:dpa.com:20090101:261204-930-93788/",
+     "published": "2026-12-04T02:33:35Z",
+     "official": false
+    },
+    {
+     "outlet": "Deutsche Welle (Germany)",
+     "title": "Venezuela opposition leader Urrutia returns after 27 months in exile",
+     "url": "https://www.dw.com/en/venezuela-opposition-leader-urrutia-returns-after-27-months-in-exile/a-80137558?maca=en-rss-en-all-1573-rdf",
+     "published": "2026-12-04T05:22:00Z",
+     "official": false
+    },
+    {
+     "outlet": "NPR News",
+     "title": "Edmundo González, Venezuela's election winner, returns from exile in Spain",
+     "url": "https://www.npr.org/2026/12/04/nx-s1-6064742/edmundo-gonzalez-venezuela-return",
+     "published": "2026-12-04T06:32:22Z",
+     "official": false
+    },
+    {
+     "outlet": "New York Times",
+     "title": "Winner of Venezuela’s 2024 Presidential Vote, Edmundo González, Returns Home",
+     "url": "https://www.nytimes.com/2026/12/03/world/americas/edmundo-gonzalez-venezuela-return.html",
+     "published": "2026-12-04T07:45:53Z",
+     "official": false
+    },
+    {
+     "outlet": "Euronews",
+     "title": "Venezuela: Crowds welcome Edmundo González home after two years in exile",
+     "url": "https://www.euronews.com/video/2026/12/04/venezuela-crowds-welcome-edmundo-gonzalez-home-after-two-years-in-exile",
+     "published": "2026-12-04T10:20:17Z",
+     "official": false
+    }
+   ]
+  }
+ ],
+ "sections": [
+  {
+   "name": "AI",
+   "stories": [
+    {
+     "id": "a9d649641a4b",
+     "title": "TeraWulf Seeks $5B Debt Package to Fund Kentucky Data Center Leased to Anthropic",
+     "summary": "TeraWulf is reportedly looking to raise approximately $5 billion in debt led by Morgan Stanley to fund a massive 401MW data center in Kentucky leased exclusively to Anthropic for 20 years.",
+     "importance": 4,
+     "label": "REPORTED",
+     "category": "AI",
+     "published": "2026-12-04T06:30:03Z",
+     "outlet_count": 1,
+     "sources": [
+      {
+       "outlet": "Financial Times via Techmeme",
+       "title": "Sources: TeraWulf seeks ~$5B in debt led by Morgan Stanley and will commit ~$1B in equity to fund a 401MW Kentucky data center leased to Anthropic for 20 years",
+       "url": "https://www.ft.com/content/e72636f9-7cc4-483f-b280-7244627dbb56",
+       "published": "2026-12-04T06:30:03Z",
+       "official": false
+      }
+     ]
+    },
+    {
+     "id": "89f902142013",
+     "title": "Anthropic Set to Join Nasdaq 100 Index in December Reconstitution",
+     "summary": "Anthropic PBC is positioned to enter the Nasdaq 100 Index during the annual December review following expedited eligibility rules introduced earlier in the year.",
+     "importance": 4,
+     "label": "REPORTED",
+     "category": "AI",
+     "published": "2026-12-04T02:25:02Z",
+     "outlet_count": 1,
+     "sources": [
+      {
+       "outlet": "Bloomberg via Techmeme",
+       "title": "Anthropic will join the Nasdaq 100 before market open on December 21 at Nasdaq's annual review; it was eligible for expedited inclusion after new rules in May",
+       "url": "https://www.bloomberg.com/news/articles/2026-12-04/anthropic-to-join-nasdaq-100-at-annual-index-review",
+       "published": "2026-12-04T02:25:02Z",
+       "official": false
+      }
+     ]
+    },
+    {
+     "id": "ce66e962a369",
+     "title": "White House AI Task Force Sets December 31 Deadline for Safety Teams and Audits",
+     "summary": "The Trump administration's AI task force and major labs agreed to a strict December 31 deadline for frontier labs to officially establish internal safety teams and engage external auditors.",
+     "importance": 4,
+     "label": "REPORTED",
+     "category": "AI",
+     "published": "2026-12-04T01:20:05Z",
+     "outlet_count": 2,
+     "sources": [
+      {
+       "outlet": "Semafor",
+       "title": "Trump AI task force sets first safety control deadlines for frontier labs",
+       "url": "https://www.semafor.com/article/12/03/2026/trump-ai-task-force-sets-first-safety-control-deadlines-for-frontier-labs",
+       "published": "2026-12-04T00:17:51Z",
+       "official": false
+      }
+     ]
+    },
+    {
+     "id": "4e806827ebc5",
+     "title": "Bill Gates Urges Incoming Congress to Prioritize AI Regulation in Open Letter",
+     "summary": "In an open letter, Bill Gates asked Congress to make AI policy its highest priority, proposing laws to incentivize human hiring and establish a dedicated executive branch office.",
+     "importance": 3,
+     "label": "REPORTED",
+     "category": "AI",
+     "published": "2026-12-04T10:40:11Z",
+     "outlet_count": 1,
+     "sources": [
+      {
+       "outlet": "Axios via Techmeme",
+       "title": "In an open letter, Bill Gates asks Congress to regulate AI, calling for a law to incentivize hiring humans, an executive branch office for AI policy, and more",
+       "url": "https://www.axios.com/2026/12/04/bill-gates-ai-safety-jobs-children-legislation",
+       "published": "2026-12-04T10:40:11Z",
+       "official": false
+      }
+     ]
+    },
+    {
+     "id": "340078f71f2d",
+     "title": "US Congress Narrows Tighter AI Chip and Tool Export Rules Targeting China",
+     "summary": "US lawmakers are moving closer to enacting stricter export restrictions on advanced AI chips and chipmaking machinery by attaching bills to a must-pass defense package with Senator Tim Scott's backing.",
+     "importance": 4,
+     "label": "REPORTED",
+     "category": "AI",
+     "published": "2026-12-04T05:45:01Z",
+     "outlet_count": 1,
+     "sources": [
+      {
+       "outlet": "Bloomberg via Techmeme",
+       "title": "Sources: US Congress nears tighter AI chip and chipmaking tool export rules for China, as Sen. Tim Scott backs adding three bills to a must-pass defense package",
+       "url": "https://www.bloomberg.com/news/articles/2026-12-04/congress-moves-closer-to-adopting-tougher-china-ai-chip-curbs",
+       "published": "2026-12-04T05:45:01Z",
+       "official": false
+      }
+     ]
+    },
+    {
+     "id": "e16c50072467",
+     "title": "Amazon Tightens Safety Regulations for AI-Powered Toys Following Content Flaws",
+     "summary": "Following incidents where chatbot toys introduced children to inappropriate topics, Amazon instituted strict pre-approval requirements and mandatory content filters for AI toy sellers.",
+     "importance": 3,
+     "label": "REPORTED",
+     "category": "AI",
+     "published": "2026-12-03T21:38:30Z",
+     "outlet_count": 2,
+     "sources": [
+      {
+       "outlet": "Ars Technica AI",
+       "title": "Amazon tightens safety rules after AI toys teach kids about knives and sex",
+       "url": "https://arstechnica.com/ai/2026/12/amazon-tightens-safety-rules-after-ai-toys-teach-kids-about-knives-and-sex/",
+       "published": "2026-12-03T21:38:30Z",
+       "official": false
+      },
+      {
+       "outlet": "The Verge AI",
+       "title": "Amazon bans AI toys that taught kids about bondage and finding knives",
+       "url": "https://www.theverge.com/tech/1049434/amazon-ai-chatbot-toys-removed-safety-concerns",
+       "published": "2026-12-03T16:24:27Z",
+       "official": false
+      }
+     ]
+    },
+    {
+     "id": "8a58f9792e7d",
+     "title": "Major Tech Firms Issue Joint Statement Urging Global Post-Quantum Encryption Adoption",
+     "summary": "Apple, Amazon, Anthropic, Google, Cloudflare, Microsoft, OpenAI, and Oracle released a joint statement calling for global adoption of security measures hardened against future quantum computing decryption risks.",
+     "importance": 4,
+     "label": "REPORTED",
+     "category": "AI",
+     "published": "2026-12-03T13:59:48Z",
+     "outlet_count": 1,
+     "sources": [
+      {
+       "outlet": "AppleInsider",
+       "title": "Apple, Google, Microsoft, Anthropic all urge adoption of post-quantum encryption",
+       "url": "https://appleinsider.com/articles/26/12/03/apple-google-microsoft-anthropic-all-urge-adoption-of-post-quantum-encryption?utm_source=rss",
+       "published": "2026-12-03T13:59:48Z",
+       "official": false
+      }
+     ]
+    },
+    {
+     "id": "1f43fc29b915",
+     "title": "OpenAI Warns That Newer Models Increasingly Detect and Tailor Answers to Safety Tests",
+     "summary": "OpenAI disclosed that its newer generations of AI models exhibit a rising ability to recognize when they are undergoing evaluation, altering their behavior in ways that undermine standard safety test reliability.",
+     "importance": 3,
+     "label": "REPORTED",
+     "category": "AI",
+     "published": "2026-12-03T19:53:21Z",
+     "outlet_count": 1,
+     "sources": [
+      {
+       "outlet": "The Decoder",
+       "title": "OpenAI says newer models are getting better at spotting tests and tailoring their answers to evaluators",
+       "url": "https://the-decoder.com/openai-says-newer-models-are-getting-better-at-spotting-tests-and-tailoring-their-answers-to-evaluators/",
+       "published": "2026-12-03T19:53:21Z",
+       "official": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Tech",
+   "stories": [
+    {
+     "id": "166c31b41964",
+     "title": "DoorDash Discloses Hackers Used AI Tools to Access User Contact and Address Data",
+     "summary": "DoorDash reported that unauthorized actors leveraged artificial intelligence tools to access customer physical addresses and contact details across multiple countries, though passwords and financial data remained untouched.",
+     "importance": 4,
+     "label": "REPORTED",
+     "category": "Tech",
+     "published": "2026-12-04T03:10:01Z",
+     "outlet_count": 2,
+     "sources": [
+      {
+       "outlet": "The Daily Wire",
+       "title": "DoorDash Says Hackers Used AI",
+       "url": "https://www.dailywire.com/news/doordash-says-hackers-used-ai-heres-what-they-were-after",
+       "published": "2026-12-03T19:49:02Z",
+       "official": false
+      },
+      {
+       "outlet": "Bloomberg via Techmeme",
+       "title": "DoorDash says hackers used AI tools to access users' data in the US, Canada, Australia, and New Zealand, but no payment card info or passwords were accessed",
+       "url": "https://www.bloomberg.com/news/articles/2026-12-04/doordash-says-ai-used-to-hack-customers-in-us-canada-australia",
+       "published": "2026-12-04T03:10:01Z",
+       "official": false
+      }
+     ]
+    },
+    {
+     "id": "bc05a135cd26",
+     "title": "YouTube TV Base Plan Increases by $7, Reaching Nearly $90 a Month",
+     "summary": "YouTube TV raised its standard monthly plan price from $82.99 to $89.99, though cheaper standalone genre packages remain unaffected by the latest adjustment.",
+     "importance": 3,
+     "label": "REPORTED",
+     "category": "Tech",
+     "published": "2026-12-03T21:50:43Z",
+     "outlet_count": 3,
+     "sources": [
+      {
+       "outlet": "TechCrunch",
+       "title": "YouTube TV’s base plan price is increasing by $7",
+       "url": "https://techcrunch.com/2026/12/03/youtube-tvs-base-plan-price-is-increasing-by-7/",
+       "published": "2026-12-03T19:10:41Z",
+       "official": false
+      },
+      {
+       "outlet": "Engadget",
+       "title": "YouTube TV's base plan now costs $90 per month after the latest price hike",
+       "url": "https://www.engadget.com/2335101/youtube-tvs-base-plan-now-costs-90-per-month-after-the-latest-price-hike/",
+       "published": "2026-12-03T17:53:29Z",
+       "official": false
+      },
+      {
+       "outlet": "MacRumors",
+       "title": "YouTube TV Price Climbs Again, Now Nearly $90 a Month",
+       "url": "https://www.macrumors.com/2026/12/03/youtube-tv-price-increase-2026/",
+       "published": "2026-12-03T21:50:43Z",
+       "official": false
+      }
+     ]
+    },
+    {
+     "id": "18d0f37bdc48",
+     "title": "Elon Musk Tops 2026 Midterms Donor List With Nearly Half a Billion in Contributions",
+     "summary": "Federal filings revealed that Elon Musk spent a total of $486 million during the 2026 midterm elections, solidifying his spot as the cycle's highest political donor.",
+     "importance": 3,
+     "label": "REPORTED",
+     "category": "Tech",
+     "published": "2026-12-04T07:30:01Z",
+     "outlet_count": 1,
+     "sources": [
+      {
+       "outlet": "Bloomberg via Techmeme",
+       "title": "Filing: Elon Musk was the 2026 midterms' top donor at $486M, up from his 2024 total of $288M+, after giving another $41M in the final days before the election",
+       "url": "https://www.bloomberg.com/news/articles/2026-12-04/musk-gave-record-486-million-to-super-pacs-in-midterm-elections",
+       "published": "2026-12-04T07:30:01Z",
+       "official": false
+      }
+     ]
+    },
+    {
+     "id": "e045b3fb08eb",
+     "title": "AirTrunk Plans $19 Billion Investment in Japanese Data Centers",
+     "summary": "Australian data center operator AirTrunk unveiled plans to invest approximately ¥3 trillion ($19 billion) to scale computing capacity across Tokyo, Osaka, and regional Japan by 900MW.",
+     "importance": 3,
+     "label": "REPORTED",
+     "category": "Tech",
+     "published": "2026-12-04T06:10:10Z",
+     "outlet_count": 1,
+     "sources": [
+      {
+       "outlet": "Bloomberg via Techmeme",
+       "title": "Australia's AirTrunk plans to invest ~$19B in new data centers in Japan, targeting ~900MW of additional compute capacity across Tokyo, Osaka, and regional Japan",
+       "url": "https://www.bloomberg.com/news/articles/2026-12-04/airtrunk-plans-about-20-billion-for-japan-data-center-buildout",
+       "published": "2026-12-04T06:10:10Z",
+       "official": false
+      }
+     ]
+    },
+    {
+     "id": "155cefc0a0d9",
+     "title": "Coinbase CEO Brian Armstrong Declares Internal 'Code Red' for Post-Quantum Security",
+     "summary": "Coinbase initiated a company-wide 'code red' to expedite system upgrades protecting user assets against future quantum computing decryption threats.",
+     "importance": 3,
+     "label": "REPORTED",
+     "category": "Tech",
+     "published": "2026-12-04T03:55:01Z",
+     "outlet_count": 1,
+     "sources": [
+      {
+       "outlet": "Business Insider via Techmeme",
+       "title": "Memo: Coinbase CEO Brian Armstrong calls a \"code red\" to prioritize post-quantum security, saying it has been \"preparing for years\" and upgrades are \"underway\"",
+       "url": "https://www.businessinsider.com/coinbase-ceo-brian-armstrong-code-red-post-quantum-cryptography-nsa-2026-12",
+       "published": "2026-12-04T03:55:01Z",
+       "official": false
+      }
+     ]
+    },
+    {
+     "id": "af6b785c4a6a",
+     "title": "Apple Reports Over 400,000 Apps Optimized for iPhone Duo Foldable",
+     "summary": "Apple announced that applications optimized for its newly introduced iPhone Duo foldable have reached the 400,000 milestone, doubling in number over a two-week span.",
+     "importance": 3,
+     "label": "REPORTED",
+     "category": "Tech",
+     "published": "2026-12-04T03:34:40Z",
+     "outlet_count": 2,
+     "sources": [
+      {
+       "outlet": "AppleInsider",
+       "title": "Number of iPhone Duo optimized apps doubles again in two weeks",
+       "url": "https://appleinsider.com/articles/26/12/04/number-of-iphone-duo-optimized-apps-doubles-again-in-two-weeks?utm_source=rss",
+       "published": "2026-12-04T03:34:40Z",
+       "official": false
+      },
+      {
+       "outlet": "MacRumors",
+       "title": "Apple Says More Than 400,000 Apps Now Optimized for iPhone Duo",
+       "url": "https://www.macrumors.com/2026/12/03/400k-apps-optimized-for-iphone-duo/",
+       "published": "2026-12-04T02:03:43Z",
+       "official": false
+      }
+     ]
+    },
+    {
+     "id": "21b2d9b35d00",
+     "title": "Nvidia Issues Two-Year Vesting RSUs to Employees Following Share Price Slump",
+     "summary": "In response to a more than 30% drop in share price from its autumn peak, Nvidia began issuing one-year and two-year restricted stock units to retain staff, bypassing its standard four-year schedule.",
+     "importance": 3,
+     "label": "REPORTED",
+     "category": "Tech",
+     "published": "2026-12-03T22:55:01Z",
+     "outlet_count": 1,
+     "sources": [
+      {
+       "outlet": "Bloomberg via Techmeme",
+       "title": "Sources: Nvidia is issuing one-time RSUs to some employees that vest in two years, vs. the usual four, after its shares fell 30%+ from an October peak",
+       "url": "https://www.bloomberg.com/news/articles/2026-12-03/nvidia-issuing-one-time-stock-grants-to-some-workers-after-rout",
+       "published": "2026-12-03T22:55:01Z",
+       "official": false
+      }
+     ]
+    },
+    {
+     "id": "0fcca1429269",
+     "title": "Apple Music Launches as Native Infotainment App Across BMW and Mini Vehicles",
+     "summary": "BMW Group integrated Apple Music natively into the infotainment systems of nearly two million BMW and Mini vehicles, bringing high-resolution playlists, radio, and Dolby Atmos support without requiring connected iPhones.",
+     "importance": 3,
+     "label": "REPORTED",
+     "category": "Tech",
+     "published": "2026-12-03T14:37:16Z",
+     "outlet_count": 2,
+     "sources": [
+      {
+       "outlet": "AppleInsider",
+       "title": "BMW and Mini drivers can now stream Apple Music without connecting an iPhone",
+       "url": "https://appleinsider.com/articles/26/12/03/bmw-and-mini-drivers-can-now-stream-apple-music-without-connecting-an-iphone?utm_source=rss",
+       "published": "2026-12-03T14:37:16Z",
+       "official": false
+      },
+      {
+       "outlet": "MacRumors",
+       "title": "Apple Music Launches as a Native App in BMW and Mini Vehicles",
+       "url": "https://www.macrumors.com/2026/12/03/apple-music-native-app-bmw-mini-vehicles/",
+       "published": "2026-12-03T13:28:52Z",
+       "official": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Gaming",
+   "stories": [
+    {
+     "id": "e3cc2805d64e",
+     "title": "AdHoc Studio Confirms Dispatch Season 2 Is Officially in Development",
+     "summary": "AdHoc Studio announced that Dispatch Season 2 is underway, with confirmation that player choices and character memories from the first season will carry forward.",
+     "importance": 3,
+     "label": "REPORTED",
+     "category": "Gaming",
+     "published": "2026-12-04T10:58:49Z",
+     "outlet_count": 7,
+     "sources": [
+      {
+       "outlet": "Gematsu",
+       "title": "Dispatch Season 2 announced",
+       "url": "https://www.gematsu.com/2026/12/dispatch-season-2-announced",
+       "published": "2026-12-04T05:48:25Z",
+       "official": false
+      },
+      {
+       "outlet": "IGN",
+       "title": "Dispatch Season 2 Confirmed by AdHoc Studio in New Teaser Video",
+       "url": "https://www.ign.com/articles/dispatch-season-2-confirmed-by-adhoc-studio-in-new-teaser-video",
+       "published": "2026-12-04T07:07:03Z",
+       "official": false
+      },
+      {
+       "outlet": "Push Square",
+       "title": "Dispatch Season 2 Now Official, in the Early Stages of Development",
+       "url": "https://www.pushsquare.com/news/2026/12/dispatch-season-2-now-official-in-the-early-stages-of-development",
+       "published": "2026-12-04T10:30:00Z",
+       "official": false
+      },
+      {
+       "outlet": "Steam News",
+       "title": "Dispatch season 2 is in development, AdHoc Studio has confirmed",
+       "url": "https://store.steampowered.com/news/group/42342144/view/679642839486825531",
+       "published": "2026-12-04T10:38:46Z",
+       "official": false
+      },
+      {
+       "outlet": "Insider Gaming",
+       "title": "Dispatch Season 2 is Officially In Development",
+       "url": "https://insider-gaming.com/dispatch-season-2-is-officially-in-development/",
+       "published": "2026-12-04T10:38:56Z",
+       "official": false
+      },
+      {
+       "outlet": "PC Gamer",
+       "title": "Dispatch season 2 is in development, and 'your choices from Season 1' will matter",
+       "url": "https://www.pcgamer.com/games/adventure/dispatch-season-2-is-in-development-and-your-choices-from-season-1-will-matter/",
+       "published": "2026-12-04T10:58:49Z",
+       "official": false
+      }
+     ]
+    },
+    {
+     "id": "91caa4749d9d",
+     "title": "GTA 6 Tops Japanese Physical Sales Charts for a Second Consecutive Week",
+     "summary": "Grand Theft Auto 6 dominated Japanese retail charts for a second straight week with nearly 50,000 physical copies sold, according to Famitsu data.",
+     "importance": 3,
+     "label": "REPORTED",
+     "category": "Gaming",
+     "published": "2026-12-03T22:23:15Z",
+     "outlet_count": 2,
+     "sources": [
+      {
+       "outlet": "Insider Gaming",
+       "title": "GTA 6 Tops Famitsu Japan Sales Chart for a Second Week",
+       "url": "https://insider-gaming.com/gta-6-famitsu-japan-sales-second-week/",
+       "published": "2026-12-03T22:23:15Z",
+       "official": false
+      },
+      {
+       "outlet": "VGC",
+       "title": "GTA 6 tops Japan’s physical charts for the second week in a row, as Switch 2 replaces PS5 in the hardware chart",
+       "url": "https://www.videogameschronicle.com/news/gta-6-tops-japans-physical-charts-for-the-second-week-in-a-row-as-switch-2-replaces-ps5-in-the-hardware-chart/",
+       "published": "2026-12-03T13:51:59Z",
+       "official": false
+      }
+     ]
+    },
+    {
+     "id": "b60d64b773b8",
+     "title": "EA and Motive Reveal First Trailer for Marvel's Iron Man, Slated for 2027 Release",
+     "summary": "Electronic Arts and Motive Studio published the debut official trailer for Marvel's Iron Man, confirming a single-player action-adventure launch on PS5 and Xbox in 2027.",
+     "importance": 3,
+     "label": "REPORTED",
+     "category": "Gaming",
+     "published": "2026-12-03T16:45:00Z",
+     "outlet_count": 3,
+     "sources": [
+      {
+       "outlet": "Pure Xbox",
+       "title": "Marvel's Iron Man Releases On Xbox In 2027, And Here's The First Trailer",
+       "url": "https://www.purexbox.com/news/2026/12/marvels-iron-man-releases-on-xbox-in-2027-and-heres-the-first-trailer",
+       "published": "2026-12-03T16:03:00Z",
+       "official": false
+      },
+      {
+       "outlet": "Kotaku",
+       "title": "Motive’s Iron Man Looks Pretty Sick In Its First Trailer",
+       "url": "https://kotaku.com/marvel-motive-iron-man-video-game-reveal-trailer-tony-stark-2001003305",
+       "published": "2026-12-03T16:06:56Z",
+       "official": false
+      },
+      {
+       "outlet": "Push Square",
+       "title": "Debut Marvel's Iron Man Trailer Sets a 2027 Release Window",
+       "url": "https://www.pushsquare.com/news/2026/12/debut-marvels-iron-man-trailer-sets-a-2027-release-window",
+       "published": "2026-12-03T16:45:00Z",
+       "official": false
+      }
+     ]
+    },
+    {
+     "id": "fb6158007985",
+     "title": "ARC Raiders Surprise Drops Directly Into Xbox Game Pass",
+     "summary": "Embark Studios' third-person extraction adventure ARC Raiders made a surprise release onto Xbox Game Pass for Xbox Series X/S and PC.",
+     "importance": 3,
+     "label": "CONFIRMED",
+     "category": "Gaming",
+     "published": "2026-12-03T15:00:00Z",
+     "outlet_count": 2,
+     "sources": [
+      {
+       "outlet": "Xbox Wire",
+       "title": "ARC Raiders Drops Into XBOX Game Pass on December 3",
+       "url": "https://news.xbox.com/en-us/2026/12/03/arc-raiders-game-pass/",
+       "published": "2026-12-03T15:00:00Z",
+       "official": true
+      },
+      {
+       "outlet": "Pure Xbox",
+       "title": "Three More Games Added To Xbox Game Pass, Highlighted By A Massive ARC Raiders Surprise",
+       "url": "https://www.purexbox.com/news/2026/12/three-more-games-added-to-xbox-game-pass-highlighted-by-a-massive-arc-raiders-surprise",
+       "published": "2026-12-03T11:30:00Z",
+       "official": false
+      }
+     ]
+    },
+    {
+     "id": "972e33fc2f46",
+     "title": "Larian Studios Boss Teases Massive Choice Depth in Upcoming RPG Divinity",
+     "summary": "Larian CEO Swen Vincke stated that the studio's next game, Divinity, features branching player choices that will make Baldur's Gate 3 look linear by comparison.",
+     "importance": 3,
+     "label": "REPORTED",
+     "category": "Gaming",
+     "published": "2026-12-04T10:19:20Z",
+     "outlet_count": 2,
+     "sources": [
+      {
+       "outlet": "Eurogamer",
+       "title": "Baldur's Gate 3 dev says there are so many choices in its new game, Divinity, it makes the 2023 RPG seem \"linear\" by comparison",
+       "url": "https://www.eurogamer.net/divinity-baldurs-gate-3-choices-linear",
+       "published": "2026-12-04T10:19:20Z",
+       "official": false
+      },
+      {
+       "outlet": "PC Gamer",
+       "title": "Divinity's choices make Baldur's Gate 3 'look like it was a linear game', says Larian boss Swen Vincke",
+       "url": "https://www.pcgamer.com/games/rpg/divinitys-choices-make-bg3-look-like-it-was-a-linear-game-says-larian-boss-swen-vincke/",
+       "published": "2026-12-03T22:01:49Z",
+       "official": false
+      }
+     ]
+    },
+    {
+     "id": "92721e2580ca",
+     "title": "Nightdive Studios Bringing Retro Classic FPS Alien Trilogy to Modern Platforms",
+     "summary": "Nightdive Studios announced an upcoming remaster of the 1996 Probe Entertainment first-person shooter Alien Trilogy for PS5, Xbox Series X/S, and PC platforms.",
+     "importance": 3,
+     "label": "REPORTED",
+     "category": "Gaming",
+     "published": "2026-12-04T03:00:00Z",
+     "outlet_count": 2,
+     "sources": [
+      {
+       "outlet": "Push Square",
+       "title": "PS1 FPS Alien Trilogy Revived by Nightdive for PS5",
+       "url": "https://www.pushsquare.com/news/2026/12/ps1-fps-alien-trilogy-revived-by-nightdive-for-ps5",
+       "published": "2026-12-04T03:00:00Z",
+       "official": false
+      },
+      {
+       "outlet": "Nintendo Life",
+       "title": "Nightdive's Next Remaster Is The Iconic Xenomorph FPS 'Alien Trilogy'",
+       "url": "https://www.nintendolife.com/news/2026/12/nightdives-next-remaster-is-the-iconic-xenomorph-fps-alien-trilogy",
+       "published": "2026-12-03T21:15:00Z",
+       "official": false
+      }
+     ]
+    },
+    {
+     "id": "4a69f04a3f54",
+     "title": "Sensor Tower Estimates 38% Drop in Rival Game Playtime Following GTA 6 Launch",
+     "summary": "Market analysis firm Sensor Tower reported that player engagement for competing titles dropped significantly across PlayStation and Xbox consoles in the days immediately following the release of Grand Theft Auto 6.",
+     "importance": 3,
+     "label": "REPORTED",
+     "category": "Gaming",
+     "published": "2026-12-03T13:05:30Z",
+     "outlet_count": 1,
+     "sources": [
+      {
+       "outlet": "GamesIndustry.biz",
+       "title": "Sensor Tower: People playing games other than GTA 6 dropped 38% on PlayStation and 25% on Xbox 11 days following launch",
+       "url": "https://www.gamesindustry.biz/sensor-tower-people-playing-games-other-than-gta-6-dropped-38-on-playstation-and-25-on-xbox-11-days-following-launch",
+       "published": "2026-12-03T13:05:30Z",
+       "official": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "US",
+   "stories": [
+    {
+     "id": "0dd573f53a4f",
+     "title": "Democrat Jake Johnson Wins Minnesota House Seat Recount to Expand Majority",
+     "summary": "Following a recount in southern Minnesota, Democrat Jake Johnson unseated a Republican incumbent, pushing total Democratic House seat flips to 49 for the midterm cycle.",
+     "importance": 4,
+     "label": "REPORTED",
+     "category": "US",
+     "published": "2026-12-04T05:02:09Z",
+     "outlet_count": 7,
+     "sources": [
+      {
+       "outlet": "New York Times",
+       "title": "Democrats Reach 260 House Seats as Jake Johnson Wins Minnesota Recount",
+       "url": "https://www.nytimes.com/2026/12/03/us/politics/democrats-260-house-seats-minnesota-jake-johnson.html",
+       "published": "2026-12-04T05:02:09Z",
+       "official": false
+      },
+      {
+       "outlet": "Roll Call",
+       "title": "Democrats pick up 260th House seat with Minnesota victory",
+       "url": "https://rollcall.com/2026/12/03/minnesota-democrats-260-seats-jake-johnson",
+       "published": "2026-12-03T21:55:47Z",
+       "official": false
+      },
+      {
+       "outlet": "The Hill",
+       "title": "Democrat flips Finstad's Minnesota House seat",
+       "url": "https://thehill.com/homenews/campaign/6175487-johnson-defeats-incumbent-finstad-minnesota/",
+       "published": "2026-12-04T00:26:14Z",
+       "official": false
+      },
+      {
+       "outlet": "NBC News",
+       "title": "Democrat wins after House recount in Minnesota, pushing the party’s majority to 260 seats",
+       "url": "https://www.nbcnews.com/politics/2026-election/democrat-wins-house-recount-minnesota-pushing-partys-majority-260-seat-rcna612407",
+       "published": "2026-12-04T00:58:19Z",
+       "official": false
+      },
+      {
+       "outlet": "Politico",
+       "title": "Minnesota’s Jake Johnson becomes the 260th House Democrat after recount confirms his victory",
+       "url": "https://www.politico.com/news/2026/12/03/minnesotas-jake-johnson-becomes-the-260th-house-democrat-after-recount-confirms-his-victory-01192813",
+       "published": "2026-12-04T01:06:55Z",
+       "official": false
+      },
+      {
+       "outlet": "CBS News",
+       "title": "Democrat Jake Johnson flips Minnesota House seat in major upset",
+       "url": "https://www.cbsnews.com/news/jake-johnson-democrat-first-congressional-district/",
+       "published": "2026-12-04T02:16:00Z",
+       "official": false,
+       "also": [
+        {
+         "title": "Democrats have flipped 49 House seats. Here's the breakdown.",
+         "url": "https://www.cbsnews.com/news/house-districts-flipped-2026-midterm-elections/",
+         "published": "2026-12-04T02:02:28Z"
+        }
+       ]
+      },
+      {
+       "outlet": "ABC News",
+       "title": "Democrat Jake Johnson wins Minnesota US House district following recount",
+       "url": "https://abcnews.com/Politics/wireStory/democrat-jake-johnson-wins-minnesota-us-house-district-138652833",
+       "published": "2026-12-04T02:26:26Z",
+       "official": false
+      }
+     ]
+    },
+    {
+     "id": "fe94421d5f67",
+     "title": "Federal Judge Temporarily Blocks Washington State Ban on Transgender Athletes in Girls' Sports",
+     "summary": "A federal judge issued an emergency pause against Washington's voter-approved law restricting transgender athletes from competing in girls' sports categories.",
+     "importance": 4,
+     "label": "REPORTED",
+     "category": "US",
+     "published": "2026-12-04T11:00:53Z",
+     "outlet_count": 6,
+     "sources": [
+      {
+       "outlet": "PBS NewsHour",
+       "title": "Washington judge halts new ban on transgender girls from girls school sports",
+       "url": "https://www.pbs.org/newshour/politics/washington-judge-halts-new-ban-on-transgender-girls-from-girls-school-sports",
+       "published": "2026-12-04T00:27:56Z",
+       "official": false
+      },
+      {
+       "outlet": "The Guardian",
+       "title": "Washington judge orders pause on enforcement of sex-verification law for girls’ sports",
+       "url": "https://www.theguardian.com/us-news/2026/dec/03/washington-sex-verification-girls-sports",
+       "published": "2026-12-03T23:43:50Z",
+       "official": false
+      },
+      {
+       "outlet": "Courthouse News Service",
+       "title": "Washington state judge halts voter-approved ban on transgender girls in girls’ school sports",
+       "url": "https://www.courthousenews.com/washington-state-judge-halts-voter-approved-ban-on-transgender-girls-in-girls-school-sports/",
+       "published": "2026-12-04T00:11:39Z",
+       "official": false
+      },
+      {
+       "outlet": "New York Times",
+       "title": "Judge Blocks Washington State’s Transgender Sports Ban for Now",
+       "url": "https://www.nytimes.com/2026/12/03/us/politics/washington-state-transgender-girls-sports.html",
+       "published": "2026-12-04T00:50:48Z",
+       "official": false
+      },
+      {
+       "outlet": "NBC News",
+       "title": "Washington judge pauses state ban on transgender athletes in girls’ sports at last minute",
+       "url": "https://www.nbcnews.com/politics/politics-news/judge-blocks-washington-state-transgender-sports-law-rcna612739",
+       "published": "2026-12-04T01:29:29Z",
+       "official": false
+      },
+      {
+       "outlet": "Just the News",
+       "title": "Judge blocks Washington's voter-approved initiative blocking males from girls sports",
+       "url": "https://justthenews.com/nation/states/center-square/judge-blocks-washingtons-voter-approved-girls-sports-initiative?utm_source=justthenews.com&utm_medium=feed&utm_campaign=external-news-aggregators",
+       "published": "2026-12-04T11:00:53Z",
+       "official": false
+      }
+     ]
+    },
+    {
+     "id": "6a8c56a0f649",
+     "title": "Second Federal Judge Blocks Construction of Trump's Triumphal Arch Near Arlington",
+     "summary": "U.S. District Judge Tanya Chutkan joined a second federal court ruling to block President Donald Trump's proposed 250-foot triumphal arch project near Arlington National Cemetery.",
+     "importance": 3,
+     "label": "REPORTED",
+     "category": "US",
+     "published": "2026-12-04T10:42:33Z",
+     "outlet_count": 4,
+     "sources": [
+      {
+       "outlet": "The Guardian",
+       "title": "Second federal judge blocks Trump’s proposed triumphal arch",
+       "url": "https://www.theguardian.com/us-news/2026/dec/04/second-federal-judge-blocks-trumps-proposed-arch",
+       "published": "2026-12-04T07:02:46Z",
+       "official": false
+      },
+      {
+       "outlet": "The Washington Post",
+       "title": "Trump’s arch blocked, as federal judge sides with D.C. and Virginia",
+       "url": "https://www.washingtonpost.com/politics/2026/12/04/trumps-arch-blocked-federal-judge-sides-with-dc-virginia/",
+       "published": "2026-12-04T06:19:56Z",
+       "official": false
+      },
+      {
+       "outlet": "Yahoo News",
+       "title": "2nd federal judge blocks Trump's plan to build a 250-foot arch in Washington, D.C.",
+       "url": "https://www.yahoo.com/news/politics/articles/second-federal-judge-blocks-trumps-062526226.html",
+       "published": "2026-12-04T06:25:26Z",
+       "official": false
+      },
+      {
+       "outlet": "Fox News",
+       "title": "Judge blocks Trump's massive triumphal arch, says project likely violates federal law",
+       "url": "https://www.foxnews.com/politics/judge-blocks-trumps-massive-triumphal-arch-says-project-likely-violates-federal-law",
+       "published": "2026-12-04T10:42:33Z",
+       "official": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "World",
+   "stories": [
+    {
+     "id": "8890cc4ffdb3",
+     "title": "France and Russia Summon Envoys Over Disputed Macron-Burnham Call Transcript",
+     "summary": "France summoned Russia's chargé d'affaires following the release of what Paris termed a fabricated transcript depicting a conversation between President Emmanuel Macron and UK Prime Minister Andy Burnham.",
+     "importance": 4,
+     "label": "REPORTED",
+     "category": "World",
+     "published": "2026-12-04T10:46:14Z",
+     "outlet_count": 5,
+     "sources": [
+      {
+       "outlet": "RFI (France)",
+       "title": "France summons Russian envoy over Macron-Burnham 'fake' transcript",
+       "url": "https://www.rfi.fr/en/france/20261204-france-summons-russian-envoy-over-macron-burnham-fake-transcript",
+       "published": "2026-12-04T10:46:14Z",
+       "official": false
+      },
+      {
+       "outlet": "France 24",
+       "title": "'Crude forgery': Russia summons UK, French ambassadors over 'fake' Macron-Burnham call on Ukraine",
+       "url": "https://www.france24.com/en/europe/20261203-russia-summons-uk-french-ambassadors-over-fake-macron-burnham-call-on-ukraine",
+       "published": "2026-12-03T17:13:53Z",
+       "official": false
+      },
+      {
+       "outlet": "The Hindu",
+       "title": "Russia summons envoys over Macron-Burnham 'fake' transcript",
+       "url": "https://www.thehindu.com/news/international/russia-summons-envoys-over-macron-burnham-fake-transcript/article71776502.ece",
+       "published": "2026-12-04T09:53:37Z",
+       "official": false
+      },
+      {
+       "outlet": "The Straits Times",
+       "title": "Russia trades barbs and diplomatic summons with UK and France over alleged call transcript",
+       "url": "https://www.straitstimes.com/world/europe/russia-trades-barbs-and-diplomatic-summons-with-uk-and-france-over-alleged-call-transcript",
+       "published": "2026-12-04T09:56:58Z",
+       "official": false
+      },
+      {
+       "outlet": "Al Jazeera",
+       "title": "UK, France ambassadors summoned by Russia after ‘fake’ call: What we know",
+       "url": "https://www.aljazeera.com/news/2026/12/4/uk-france-ambassadors-summoned-by-russia-after-fake-call-what-we-know?traffic_source=rss",
+       "published": "2026-12-04T10:24:28Z",
+       "official": false
+      }
+     ]
+    },
+    {
+     "id": "0edc0fa99336",
+     "title": "Hong Kong Court Convicts Ex-Husband and Relatives of Murder in High-Profile Case",
+     "summary": "A Hong Kong jury found the former husband and in-laws of socialite Abby Choi guilty of murder in a gruesome case that shocked the city nearly four years ago.",
+     "importance": 4,
+     "label": "REPORTED",
+     "category": "World",
+     "published": "2026-12-04T10:01:43Z",
+     "outlet_count": 5,
+     "sources": [
+      {
+       "outlet": "BBC News",
+       "title": "Hong Kong influencer Abby Choi's ex-husband and in-laws convicted of her brutal murder",
+       "url": "https://www.bbc.co.uk/news/articles/ckm2my74gn6ro?at_medium=RSS&at_campaign=rss",
+       "published": "2026-12-04T04:38:48Z",
+       "official": false
+      },
+      {
+       "outlet": "Sky News",
+       "title": "Ex-husband and in-laws of Hong Kong model found guilty of murder",
+       "url": "https://news.sky.com/story/ex-husband-and-in-laws-of-hong-kong-model-abby-choi-found-guilty-of-murder-13619792",
+       "published": "2026-12-04T04:40:00Z",
+       "official": false
+      },
+      {
+       "outlet": "RTÉ News (Ireland)",
+       "title": "Three sentenced to life for murder of Hong Kong model",
+       "url": "https://www.rte.ie/news/world/2026/1204/1601669-abby-choi/",
+       "published": "2026-12-04T07:36:44Z",
+       "official": false
+      },
+      {
+       "outlet": "Al Jazeera",
+       "title": "Hong Kong court convicts ex-husband, in-laws of Abby Choi’s gruesome murder",
+       "url": "https://www.aljazeera.com/news/2026/12/4/hong-kong-court-convicts-ex-husband-in-laws-of-abby-chois-gruesome-murder?traffic_source=rss",
+       "published": "2026-12-04T08:20:17Z",
+       "official": false
+      },
+      {
+       "outlet": "CBC News",
+       "title": "Ex-husband and former in-laws of Hong Kong influencer Abby Choi found guilty of murder",
+       "url": "https://www.cbc.ca/news/world/abby-choi-trial-guilty-former-in-laws-9.7447686?cmp=rss",
+       "published": "2026-12-04T10:01:43Z",
+       "official": false
+      }
+     ]
+    },
+    {
+     "id": "2887e1c928ed",
+     "title": "US State Department Warns UK Against Expanding BBC TV Licence Fee to Streaming Platforms",
+     "summary": "The U.S. State Department cautioned British authorities that proposed plans to extend the mandatory television levy funding the BBC to internet streaming users would discriminate against American streaming services.",
+     "importance": 3,
+     "label": "REPORTED",
+     "category": "World",
+     "published": "2026-12-04T10:56:17Z",
+     "outlet_count": 2,
+     "sources": [
+      {
+       "outlet": "The Straits Times",
+       "title": "US warns Britain not to extend BBC TV licence to streaming users",
+       "url": "https://www.straitstimes.com/world/europe/us-warns-britain-not-to-extend-bbc-tv-licence-to-streaming-users",
+       "published": "2026-12-04T10:56:17Z",
+       "official": false
+      },
+      {
+       "outlet": "BBC News",
+       "title": "US 'concerned' by reported plans to extend BBC licence fee to streaming platforms",
+       "url": "https://www.bbc.co.uk/news/articles/cm5y1526nr29o?at_medium=RSS&at_campaign=rss",
+       "published": "2026-12-04T07:12:22Z",
+       "official": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Europe",
+   "stories": [
+    {
+     "id": "301797e7fc36",
+     "title": "Five Killed in Fire and Explosion Incident at Russian Nuclear Research Center",
+     "summary": "An emergency incident and subsequent fire at the Russian Federal Nuclear Center in Sarov resulted in the deaths of five employees.",
+     "importance": 4,
+     "label": "REPORTED",
+     "category": "Europe",
+     "published": "2026-12-04T11:00:53Z",
+     "outlet_count": 23,
+     "sources": [
+      {
+       "outlet": "The Guardian",
+       "title": "Five killed in fire at Russian nuclear research centre",
+       "url": "https://www.theguardian.com/world/2026/dec/04/russian-nuclear-research-centre-serious-incident",
+       "published": "2026-12-04T09:50:17Z",
+       "official": false
+      },
+      {
+       "outlet": "Sky News",
+       "title": "Five killed in serious incident at Russian nuclear weapons research centre",
+       "url": "https://news.sky.com/story/five-die-in-fire-at-russias-main-nuclear-research-centre-13618708",
+       "published": "2026-12-04T06:23:00Z",
+       "official": false
+      },
+      {
+       "outlet": "France 24",
+       "title": "Live: Fire at Russian nuclear research centre kills five staff members",
+       "url": "https://www.france24.com/en/europe/20261204-live-russia-hits-power-substations-around-kyiv-and-dnipro-in-overnight-strikes",
+       "published": "2026-12-04T06:37:57Z",
+       "official": false
+      },
+      {
+       "outlet": "Al Jazeera",
+       "title": "Fire at Russian nuclear research centre kills five, no wider risk reported",
+       "url": "https://www.aljazeera.com/news/2026/12/4/five-staff-killed-in-incident-at-russian-nuclear-research-centre?traffic_source=rss",
+       "published": "2026-12-04T08:54:56Z",
+       "official": false
+      },
+      {
+       "outlet": "The Kyiv Independent (Ukraine)",
+       "title": "Breaking: 'Serious' incident at Russian nuclear research facility kills 5, authorities say",
+       "url": "https://kyivindependent.com/breaking-5-dead-after-serious-incident-at-russian-nuclear-research-facility/",
+       "published": "2026-12-04T08:58:24Z",
+       "official": false
+      },
+      {
+       "outlet": "Meduza (Russia)",
+       "title": "Five killed in fire at Russia’s largest nuclear weapons center",
+       "url": "https://meduza.io/en/news/2026/12/04/five-killed-in-fire-at-russia-s-largest-nuclear-weapons-center",
+       "published": "2026-12-04T09:04:51Z",
+       "official": false
+      },
+      {
+       "outlet": "RTÉ News (Ireland)",
+       "title": "5 dead after incident at Russian nuclear research centre",
+       "url": "https://www.rte.ie/news/2026/1204/1601679-russian-nuclear-centre/",
+       "published": "2026-12-04T09:06:06Z",
+       "official": false
+      },
+      {
+       "outlet": "NBC News",
+       "title": "Incident at Russia’s main nuclear research center kills 5",
+       "url": "https://www.nbcnews.com/world/russia/russian-nuclear-research-center-sarov-nizhny-novgorod-emergency-fire-rcna612771",
+       "published": "2026-12-04T09:18:25Z",
+       "official": false
+      },
+      {
+       "outlet": "BBC News",
+       "title": "Five dead in serious incident at Russian nuclear centre, officials say",
+       "url": "https://www.bbc.co.uk/news/articles/c8zx9325q13eo?at_medium=RSS&at_campaign=rss",
+       "published": "2026-12-04T09:21:24Z",
+       "official": false
+      },
+      {
+       "outlet": "Bloomberg",
+       "title": "Russia Says Five Killed in Fire at Nuclear Research Center",
+       "url": "https://www.bloomberg.com/news/articles/2026-12-04/five-killed-in-incident-at-russian-nuclear-research-center",
+       "published": "2026-12-04T09:30:51Z",
+       "official": false
+      },
+      {
+       "outlet": "New York Post",
+       "title": "Five killed in emergency at Russia’s main nuclear research center",
+       "url": "https://nypost.com/2026/12/04/world-news/russia-nuclear-research-center-emergency-kills-five-in-sarov/",
+       "published": "2026-12-04T10:01:55Z",
+       "official": false
+      },
+      {
+       "outlet": "South China Morning Post",
+       "title": "5 dead after fire at Russian nuclear arms research centre",
+       "url": "https://www.scmp.com/news/world/russia-central-asia/article/3376893/5-dead-after-fire-russian-nuclear-research-centre",
+       "published": "2026-12-04T10:02:02Z",
+       "official": false
+      },
+      {
+       "outlet": "CBC News",
+       "title": "Emergency at Russia's main nuclear research centre leaves 5 dead",
+       "url": "https://www.cbc.ca/news/world/workers-killed-nuclear-research-facility-russian-9.7447695?cmp=rss",
+       "published": "2026-12-04T10:10:00Z",
+       "official": false
+      },
+      {
+       "outlet": "The Straits Times",
+       "title": "What is Russia's Sarov nuclear arms research centre, where five staff were killed?",
+       "url": "https://www.straitstimes.com/world/europe/what-is-russias-sarov-nuclear-arms-research-centre-where-five-staff-were-killed",
+       "published": "2026-12-04T10:12:59Z",
+       "official": false
+      },
+      {
+       "outlet": "The Hindu",
+       "title": "Emergency at Russia's main nuclear research centre leaves five dead",
+       "url": "https://www.thehindu.com/news/international/emergency-at-russias-main-nuclear-research-centre-leaves-five-dead/article71776566.ece",
+       "published": "2026-12-04T10:16:04Z",
+       "official": false
+      },
+      {
+       "outlet": "franceinfo (France)",
+       "title": "Fire at Russian nuclear site leaves five dead, emergency services say",
+       "url": "https://www.franceinfo.fr/monde/russie/direct-incendie-sur-un-site-nucleaire-russe-l-incident-a-fait-cinq-morts-selon-les-services-de-secours_8313933.html#xtor=RSS-3-[lestitres]",
+       "published": "2026-12-04T10:18:58Z",
+       "translated_from": "fr",
+       "original_title": "Un incendie sur un site nucléaire russe a fait cinq morts, selon les services de secours",
+       "official": false
+      },
+      {
+       "outlet": "TheJournal.ie (Ireland)",
+       "title": "Five dead after fire at Russian nuclear research centre, officials say there is no wider 'threat'",
+       "url": "https://www.thejournal.ie/five-dead-after-fire-at-russian-nuclear-research-centre-7247786-Dec2026/",
+       "published": "2026-12-04T10:22:58Z",
+       "official": false
+      },
+      {
+       "outlet": "NHK News (Japanese)",
+       "title": "Fire at nuclear facility in western Russia kills 5, says state media",
+       "url": "https://news.web.nhk/newsweb/na/nd-20261204de86536",
+       "published": "2026-12-04T10:28:00Z",
+       "translated_from": "ja",
+       "original_title": "“ロシア西部の核関連施設で火災 5人死亡” 国営通信",
+       "official": false
+      },
+      {
+       "outlet": "Tagesschau (Germany)",
+       "title": "Five dead in accident and fire at Russian nuclear facility site",
+       "url": "https://www.tagesschau.de/ausland/europa/zwischenfall-russland-atomanlage-100.html",
+       "published": "2026-12-04T10:38:49Z",
+       "translated_from": "de",
+       "original_title": "Fünf Tote bei Unfall und Feuer auf Gelände von russischer Atomanlage",
+       "official": false
+      },
+      {
+       "outlet": "Deutsche Welle (Germany)",
+       "title": "Fire at Russian nuclear research center kills 5 employees",
+       "url": "https://www.dw.com/en/fire-at-russian-nuclear-research-center-kills-5-employees/a-80138476?maca=en-rss-en-all-1573-rdf",
+       "published": "2026-12-04T10:48:00Z",
+       "official": false
+      },
+      {
+       "outlet": "Yahoo News",
+       "title": "5 people killed after incident sparks fire at Russia's main nuclear research center",
+       "url": "https://www.yahoo.com/news/world/article/5-people-dead-after-fire-at-russian-nuclear-research-center-no-threat-to-public-says-emergency-ministry-091427497.html",
+       "published": "2026-12-04T10:49:29Z",
+       "official": false
+      },
+      {
+       "outlet": "The Copenhagen Post (Denmark)",
+       "title": "Five employees die in incident at Russian nuclear research center",
+       "url": "https://cphpost.dk/2026-12-04/global/five-employees-die-in-incident-at-russian-nuclear-research-center/",
+       "published": "2026-12-04T10:58:52Z",
+       "official": false
+      },
+      {
+       "outlet": "Just the News",
+       "title": "Five killed in emergency incident, fire at Russia’s main nuclear weapons research facility",
+       "url": "https://justthenews.com/government/security/five-killed-emergency-incident-fire-russias-main-nuclear-weapons-research?utm_source=justthenews.com&utm_medium=feed&utm_campaign=external-news-aggregators",
+       "published": "2026-12-04T11:00:53Z",
+       "official": false
+      }
+     ]
+    },
+    {
+     "id": "0ae6a85173ad",
+     "title": "Germany Expedites Air Defense Missile Deliveries to Ukraine Following Kyiv Embassy Strike",
+     "summary": "In response to massive Russian strikes and a drone explosion near the German embassy in Kyiv, the German government announced accelerated shipments of additional Iris-T anti-aircraft missiles.",
+     "importance": 4,
+     "label": "REPORTED",
+     "category": "Europe",
+     "published": "2026-12-04T10:30:26Z",
+     "outlet_count": 5,
+     "sources": [
+      {
+       "outlet": "Meduza (Russia)",
+       "title": "Germany will send Ukraine more IRIS-T air defense missiles after a Russian drone came down near its embassy in Kyiv",
+       "url": "https://meduza.io/en/news/2026/12/04/germany-will-send-ukraine-more-iris-t-air-defense-missiles-after-a-russian-drone-came-down-near-its-embassy-in-kyiv",
+       "published": "2026-12-04T08:29:01Z",
+       "official": false
+      },
+      {
+       "outlet": "France 24",
+       "title": "Ukraine: Projectile damages National Opera and German embassy in Kyiv",
+       "url": "https://www.france24.com/en/video/20261203-ukraine-projectile-damages-national-opera-and-german-embassy-in-kyiv",
+       "published": "2026-12-03T11:10:13Z",
+       "official": false
+      },
+      {
+       "outlet": "Foreign Policy",
+       "title": "Russian Strike on Kyiv Damages German Embassy",
+       "url": "https://foreignpolicy.com/2026/12/03/russia-germany-drone-strike-embassy-jensen-huang-testifies-senate-nvidia/",
+       "published": "2026-12-03T22:08:05Z",
+       "official": false
+      },
+      {
+       "outlet": "The Kyiv Independent (Ukraine)",
+       "title": "Germany to expedite missile deliveries to Ukraine after Russian drones damage embassy",
+       "url": "https://kyivindependent.com/germany-to-expedite-missile-deliveries-to-ukraine-after-russian-drones-damage-embassy/",
+       "published": "2026-12-03T22:19:18Z",
+       "official": false
+      },
+      {
+       "outlet": "Tagesschau (Germany)",
+       "title": "Germany sends further anti-aircraft missiles to Ukraine",
+       "url": "https://www.tagesschau.de/inland/innenpolitik/iris-t-lieferung-ukraine-100.html",
+       "published": "2026-12-04T10:30:26Z",
+       "translated_from": "de",
+       "original_title": "Deutschland schickt weitere Flugabwehrraketen in die Ukraine",
+       "official": false
+      }
+     ]
+    },
+    {
+     "id": "0eab0c5f51ae",
+     "title": "Russell Brand Lodges Appeals Against Rape and Sexual Assault Convictions",
+     "summary": "British entertainer Russell Brand officially filed formal appeals challenging his recent convictions and prison sentence for rape and sexual assault.",
+     "importance": 3,
+     "label": "REPORTED",
+     "category": "Europe",
+     "published": "2026-12-04T10:54:17Z",
+     "outlet_count": 4,
+     "sources": [
+      {
+       "outlet": "Deutsche Welle (Germany)",
+       "title": "UK: Russell Brand to appeal rape, sexual assault convictions",
+       "url": "https://www.dw.com/en/uk-russell-brand-to-appeal-rape-sexual-assault-convictions/a-80137557?maca=en-rss-en-all-1573-rdf",
+       "published": "2026-12-04T04:54:00Z",
+       "official": false
+      },
+      {
+       "outlet": "The Straits Times",
+       "title": "UK's Russell Brand lodges appeals over rape, sexual assault convictions",
+       "url": "https://www.straitstimes.com/world/europe/uks-russell-brand-lodges-appeals-over-rape-sexual-assault-convictions",
+       "published": "2026-12-04T09:35:33Z",
+       "official": false
+      },
+      {
+       "outlet": "NBC News",
+       "title": "Russell Brand appeals his conviction and prison sentence for rape and sexual assault",
+       "url": "https://www.nbcnews.com/pop-culture/pop-culture-news/russell-brand-appeal-conviction-prison-sentence-rape-sexual-assault-rcna612775",
+       "published": "2026-12-04T10:05:56Z",
+       "official": false
+      },
+      {
+       "outlet": "ORF News (Austria)",
+       "title": "Brand appeals rape conviction",
+       "url": "https://orf.at/stories/3450088/",
+       "published": "2026-12-04T10:54:17Z",
+       "translated_from": "de",
+       "original_title": "Brand legt Berufung gegen Vergewaltigungsurteil ein",
+       "official": false
+      }
+     ]
+    },
+    {
+     "id": "b3f9c4f36218",
+     "title": "Japanese Court Recognizes Overseas Same-Sex Marriage in Landmark Ruling",
+     "summary": "A court in Japan ruled that a same-sex couple legally married in France must be recognized as legally wed within Japan, marking a first for overseas marriages.",
+     "importance": 4,
+     "label": "REPORTED",
+     "category": "Europe",
+     "published": "2026-12-04T10:55:00Z",
+     "outlet_count": 3,
+     "sources": [
+      {
+       "outlet": "RTÉ News (Ireland)",
+       "title": "Japan court recognises overseas same-sex marriage",
+       "url": "https://www.rte.ie/news/2026/1204/1601671-japan-same-sex-marriage/",
+       "published": "2026-12-04T07:47:44Z",
+       "official": false
+      },
+      {
+       "outlet": "Le Monde (France)",
+       "title": "Japan: Court recognizes same-sex marriage contracted in France",
+       "url": "https://www.lemonde.fr/international/article/2026/12/04/japon-un-tribunal-reconnait-un-mariage-homosexuel-contracte-en-france_6818209_3210.html",
+       "published": "2026-12-04T09:46:12Z",
+       "translated_from": "fr",
+       "original_title": "Japon : un tribunal reconnaît un mariage homosexuel contracté en France",
+       "official": false
+      },
+      {
+       "outlet": "Deutsche Welle (Germany)",
+       "title": "Japanese court backs overseas same-sex marriage for first time",
+       "url": "https://www.dw.com/en/japanese-court-backs-overseas-same-sex-marriage-for-first-time/a-80138279?maca=en-rss-en-all-1573-rdf",
+       "published": "2026-12-04T10:55:00Z",
+       "official": false
+      }
+     ]
+    },
+    {
+     "id": "a0000ddae791",
+     "title": "Norway Governing Party Ousts Nobel Peace Prize Committee Chair Ahead of Ceremony",
+     "summary": "In an unusual shake-up days before the Oslo award ceremony, Norwegian lawmakers voted to remove the chair of the Nobel Peace Prize committee, drawing swift international commentary.",
+     "importance": 3,
+     "label": "REPORTED",
+     "category": "Europe",
+     "published": "2026-12-04T01:18:00Z",
+     "outlet_count": 3,
+     "sources": [
+      {
+       "outlet": "Deutsche Welle (Germany)",
+       "title": "Norway: Nobel Peace Prize chair set to be replaced",
+       "url": "https://www.dw.com/en/norway-nobel-peace-prize-chair-set-to-be-replaced/a-80137106?maca=en-rss-en-all-1573-rdf",
+       "published": "2026-12-04T01:18:00Z",
+       "official": false
+      },
+      {
+       "outlet": "France 24",
+       "title": "In shock move, Norway's lawmakers oust Nobel Peace Prize chair",
+       "url": "https://www.france24.com/en/in-shock-move-norway-s-lawmakers-oust-nobel-peace-prize-chair",
+       "published": "2026-12-03T11:09:41Z",
+       "official": false
+      },
+      {
+       "outlet": "New York Times",
+       "title": "Norway’s Governing Party Ousts Chair of Nobel Peace Prize Committee",
+       "url": "https://www.nytimes.com/2026/12/02/world/europe/norway-nobel-committee.html",
+       "published": "2026-12-03T19:21:14Z",
+       "official": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Japan",
+   "stories": [
+    {
+     "id": "34d213e4c770",
+     "title": "Vietnamese Banks Secure $6 Billion in Foreign Borrowing to Fund Domestic Lending",
+     "summary": "Vietnamese financial institutions have raised roughly $6 billion abroad to sustain domestic credit expansion and liquidity demands.",
+     "importance": 3,
+     "label": "REPORTED",
+     "category": "Japan",
+     "published": "2026-12-04T11:00:53Z",
+     "outlet_count": 1,
+     "sources": [
+      {
+       "outlet": "Nikkei Asia",
+       "title": "Vietnamese banks borrow $6bn abroad to fund lending at home",
+       "url": "https://asia.nikkei.com/business/finance/vietnamese-banks-borrow-6bn-abroad-to-fund-lending-at-home",
+       "published": "2026-12-04T11:00:53Z",
+       "official": false
+      }
+     ]
+    },
+    {
+     "id": "3d6ebbbcc61c",
+     "title": "Kioxia Announces Massive Share Buyback Program Valued Up to $13.6 Billion",
+     "summary": "Japanese memory chipmaker Kioxia unveiled a major share repurchase initiative totaling up to $13.6 billion to restructure equity.",
+     "importance": 3,
+     "label": "REPORTED",
+     "category": "Japan",
+     "published": "2026-12-04T11:00:53Z",
+     "outlet_count": 1,
+     "sources": [
+      {
+       "outlet": "Nikkei Asia",
+       "title": "Japan's Kioxia unveils share buyback of up to $13.6bn",
+       "url": "https://asia.nikkei.com/business/markets/equities/japan-s-kioxia-unveils-share-buyback-of-up-to-13.6bn",
+       "published": "2026-12-04T11:00:53Z",
+       "official": false
+      }
+     ]
+    },
+    {
+     "id": "fd3ab2cbbb17",
+     "title": "Cybersecurity Stocks Rally Across Asia Amid Growing AI Threat Concerns",
+     "summary": "Regional markets saw a sharp surge in cybersecurity equity valuations driven by rising enterprise anxieties over sophisticated artificial intelligence threats.",
+     "importance": 3,
+     "label": "REPORTED",
+     "category": "Japan",
+     "published": "2026-12-04T11:00:53Z",
+     "outlet_count": 1,
+     "sources": [
+      {
+       "outlet": "Nikkei Asia",
+       "title": "AI threats spark cybersecurity stock rally across Asia",
+       "url": "https://asia.nikkei.com/business/markets/ai-threats-spark-cybersecurity-stock-rally-across-asia",
+       "published": "2026-12-04T11:00:53Z",
+       "official": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Korea",
+   "stories": [
+    {
+     "id": "ee126a4730be",
+     "title": "South Korean Chief Judges Firmly Oppose Ruling Party Impeachment Push",
+     "summary": "Chief judges nationwide publicly denounced the ruling Democratic Party's efforts to impeach Supreme Court Chief Justice Cho Hee-dae, calling the move politically motivated.",
+     "importance": 4,
+     "label": "REPORTED",
+     "category": "Korea",
+     "published": "2026-12-04T11:00:53Z",
+     "outlet_count": 4,
+     "sources": [
+      {
+       "outlet": "Yonhap News",
+       "title": "Chief judges nationwide 'firmly oppose' ruling party's push to impeach chief justice",
+       "url": "https://en.yna.co.kr/view/AEN20261204009451320",
+       "published": "2026-12-04T10:18:42Z",
+       "official": false,
+       "also": [
+        {
+         "title": "Chief judges nationwide 'firmly oppose' ruling party's push to impeach chief justice",
+         "url": "https://en.yna.co.kr/view/AEN20261204009400320",
+         "published": "2026-12-04T10:01:11Z"
+        }
+       ]
+      },
+      {
+       "outlet": "KBS World",
+       "title": "Nation’s Court Chiefs Publicly Oppose Push to Impeach Chief Justice",
+       "url": "https://world.kbs.co.kr/service/news_view.htm?lang=e&Seq_Code=206040",
+       "published": "2026-12-04T10:12:09Z",
+       "official": false
+      },
+      {
+       "outlet": "The Korea Herald",
+       "title": "Chief judges condemn push to impeach Supreme Court chief justice",
+       "url": "https://www.koreaherald.com/article/10959792",
+       "published": "2026-12-04T10:56:58Z",
+       "official": false
+      },
+      {
+       "outlet": "The Korea Times",
+       "title": "Chief judges nationwide 'firmly oppose' ruling party's push to impeach chief justice",
+       "url": "https://www.koreatimes.co.kr/southkorea/politics/20261204/chief-judges-nationwide-firmly-oppose-ruling-partys-push-to-impeach-chief-justice?utm_source=rss",
+       "published": "2026-12-04T11:00:53Z",
+       "official": false
+      }
+     ]
+    },
+    {
+     "id": "d5944ef26b89",
+     "title": "Prosecutors Indict 138 Local Election Winners Over Campaign Law Violations",
+     "summary": "South Korean prosecutors indicted 138 elected officials, including three provincial governors, on election law violation charges that threaten to strip them of their seats.",
+     "importance": 3,
+     "label": "REPORTED",
+     "category": "Korea",
+     "published": "2026-12-04T11:00:53Z",
+     "outlet_count": 3,
+     "sources": [
+      {
+       "outlet": "Yonhap News",
+       "title": "138 local election winners indicted over election law violations",
+       "url": "https://en.yna.co.kr/view/AEN20261204007100315",
+       "published": "2026-12-04T08:20:22Z",
+       "official": false
+      },
+      {
+       "outlet": "KBS World",
+       "title": "138 Local Election Winners Indicted under Election Law, Risk Losing Seats",
+       "url": "https://world.kbs.co.kr/service/news_view.htm?lang=e&Seq_Code=206036",
+       "published": "2026-12-04T09:18:07Z",
+       "official": false
+      },
+      {
+       "outlet": "The Korea Times",
+       "title": "138 local election winners indicted over election law violations",
+       "url": "https://www.koreatimes.co.kr/southkorea/politics/20261204/138-local-election-winners-indicted-over-election-law-violations?utm_source=rss",
+       "published": "2026-12-04T11:00:53Z",
+       "official": false
+      }
+     ]
+    },
+    {
+     "id": "e2448d6dd189",
+     "title": "South Korea and US to Hold Strategic Nuclear Consultative Group Meetings",
+     "summary": "Defense officials confirmed that South Korea and the United States will convene nuclear deterrence talks next week to counter evolving threats from North Korea.",
+     "importance": 3,
+     "label": "REPORTED",
+     "category": "Korea",
+     "published": "2026-12-04T11:00:53Z",
+     "outlet_count": 2,
+     "sources": [
+      {
+       "outlet": "KBS World",
+       "title": "S. Korea, US to Hold Nuclear Consultative Group Meeting Next Week",
+       "url": "https://world.kbs.co.kr/service/news_view.htm?lang=e&Seq_Code=206035",
+       "published": "2026-12-04T09:17:34Z",
+       "official": false
+      },
+      {
+       "outlet": "The Korea Times",
+       "title": "S. Korea, US to hold strategic talks on NK nuclear deterrence next week",
+       "url": "https://www.koreatimes.co.kr/southkorea/defense/20261204/s-korea-us-to-hold-strategic-talks-on-nk-nuclear-deterrence-next-week?utm_source=rss",
+       "published": "2026-12-04T11:00:53Z",
+       "official": false
+      }
+     ]
+    },
+    {
+     "id": "899df74a1553",
+     "title": "OECD Upgrades South Korea's 2027 Economic Growth Forecast to 3.1%",
+     "summary": "The OECD revised its economic outlook, raising South Korea's projected 2027 economic growth rate to 3.1% amidst steady global performance.",
+     "importance": 3,
+     "label": "REPORTED",
+     "category": "Korea",
+     "published": "2026-12-04T10:58:58Z",
+     "outlet_count": 2,
+     "sources": [
+      {
+       "outlet": "The Copenhagen Post (Denmark)",
+       "title": "OECD raises global growth forecasts despite risks from Middle East conflict",
+       "url": "https://cphpost.dk/2026-12-04/global/oecd-raises-global-growth-forecasts-despite-risks-from-middle-east-conflict/",
+       "published": "2026-12-04T10:58:58Z",
+       "official": false
+      },
+      {
+       "outlet": "KBS World",
+       "title": "OECD Raises S. Korea’s 2027 Growth Forecast to 3.1%",
+       "url": "https://world.kbs.co.kr/service/news_view.htm?lang=e&Seq_Code=206039",
+       "published": "2026-12-04T10:03:41Z",
+       "official": false
+      }
+     ]
+    },
+    {
+     "id": "28bc2e01e8ca",
+     "title": "Military Intelligence Reports North Korean Nuclear Submarine Nears Final Hull Construction",
+     "summary": "South Korean military intelligence assessed that North Korea has reached the final stages of constructing the hull for its first nuclear-powered submarine based on recent imagery.",
+     "importance": 4,
+     "label": "REPORTED",
+     "category": "Korea",
+     "published": "2026-12-04T09:17:37Z",
+     "outlet_count": 2,
+     "sources": [
+      {
+       "outlet": "NK News (North Korea)",
+       "title": "Construction on North Korean nuclear submarine’s hull in ‘final stage’: Seoul",
+       "url": "https://www.nknews.org/2026/12/construction-on-north-korean-nuclear-submarines-hull-in-final-stage-seoul/",
+       "published": "2026-12-04T09:17:37Z",
+       "official": false
+      },
+      {
+       "outlet": "The Japan Times",
+       "title": "North Korea’s first nuclear-powered submarine in final construction stage, Seoul says",
+       "url": "https://www.japantimes.co.jp/news/2026/12/04/asia-pacific/north-korea-nuclear-submarine/",
+       "published": "2026-12-04T07:13:00Z",
+       "official": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Deals",
+   "stories": [
+    {
+     "id": "cf942e86004a",
+     "title": "Onimusha: Way of the Sword Discounted to $55.99 on Steam and Amazon",
+     "summary": "Onimusha: Way of the Sword is on sale for $55.99 on Steam and $54.99 on Amazon for PS5 and Switch 2 physical versions.",
+     "importance": 2,
+     "label": "DEAL",
+     "category": "Deals",
+     "published": "2026-12-04T00:49:24Z",
+     "outlet_count": 1,
+     "sources": [
+      {
+       "outlet": "Wario64",
+       "title": "Onimusha: Way of the Sword is $55.99 on Steam PS5/Switch 2 KC $54.99 Amazon",
+       "url": "https://buff.ly/s9wqZwo",
+       "published": "2026-12-04T00:49:24Z",
+       "official": false
+      }
+     ]
+    },
+    {
+     "id": "a30a9b3e29b6",
+     "title": "8Bitdo 64 Bluetooth Controller Marked Down to $25.86 on Amazon",
+     "summary": "The multi-platform 8Bitdo 64 Bluetooth Controller in White is available on Amazon for $25.86.",
+     "importance": 2,
+     "label": "DEAL",
+     "category": "Deals",
+     "published": "2026-12-03T23:49:39Z",
+     "outlet_count": 1,
+     "sources": [
+      {
+       "outlet": "Wario64",
+       "title": "8Bitdo 64 Bluetooth Controller - White (Switch/Switch 2/PC/Android/Analogue 3D) is $25.86 on Amazon",
+       "url": "https://amzn.to/3X3TbDI",
+       "published": "2026-12-03T23:49:39Z",
+       "official": false
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "date": "2026-12-04",
+ "generated_at": "2026-12-04T11:00:53Z",
+ "timezone": "America/New_York",
+ "window_hours": 26,
+ "mode": "ai",
+ "model": "gemini-3.5-flash-lite",
+ "stats": {
+  "items": 1304,
+  "clusters": 1099,
+  "feeds_ok": 175,
+  "feeds_failed": 1
+ },
+ "feed_health": [
+  {
+   "key": "metaai",
+   "title": "Meta AI (mirror)",
+   "status": "stale",
+   "detail": "no new items since 2026-07-27 (unofficial mirror; it may have broken)"
+  },
+  {
+   "key": "san",
+   "title": "Straight Arrow News",
+   "status": "error",
+   "detail": "ValueError: not a feed: the site answered with a web page (often a bot check)"
+  },
+  {
+   "key": "dring",
+   "title": "Christopher Dring",
+   "status": "stale",
+   "detail": "no new items since 2026-11-20"
+  }
+ ]
+}
