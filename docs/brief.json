@@ -1,341 +1,489 @@
 {
  "version": 1,
- "headline": "South Korea impeaches its chief justice in an unprecedented vote as Nvidia cuts Jensen Huang's salary amid investigations and major Game Awards leaks surface.",
+ "headline": "Grand Theft Auto VI dominates The Game Awards with eight wins, while political shifts unfold globally with Gadi Eisenkot becoming Israel's new prime minister.",
  "top": [
   {
-   "id": "c98677856b59",
-   "title": "South Korea's Parliament Impeaches Supreme Court Chief Justice in Historic First",
-   "summary": "The National Assembly voted to impeach Supreme Court Chief Justice Jo Hee-de over allegations that he failed to protect the judiciary during the recent martial law declaration. Jo becomes the first chief justice in South Korean history to be impeached, sending the case to the Constitutional Court.",
+   "id": "73b81b2d6529",
+   "title": "Gadi Eisenkot sworn in as Israel's new prime minister",
+   "summary": "Gadi Eisenkot has become Israel's new prime minister after the Knesset voted to approve his government, bringing an end to Netanyahu's third term.",
    "importance": 5,
    "label": "REPORTED",
-   "category": "Korea",
-   "published": "2026-12-10T11:00:49Z",
-   "outlet_count": 8,
+   "category": "World",
+   "published": "2026-12-11T05:35:54Z",
+   "outlet_count": 26,
    "sources": [
     {
-     "outlet": "The Japan Times",
-     "title": "South Korea parliament impeaches chief justice over martial law cases",
-     "url": "https://www.japantimes.co.jp/news/2026/12/10/asia-pacific/sk-chief-justice-impeach/",
-     "published": "2026-12-10T10:38:00Z",
+     "outlet": "ABC News",
+     "title": "Gadi Eisenkot ousts Netanyahu as Israeli prime minister",
+     "url": "https://abcnews.com/International/gadi-eisenkot-ousts-netanyahu-israeli-prime-minister/story?id=138810606",
+     "published": "2026-12-11T01:51:54Z",
      "official": false
     },
     {
-     "outlet": "KBS World",
-     "title": "Democratic Party-Led Parliament Impeaches Supreme Court Chief Justice",
-     "url": "https://world.kbs.co.kr/service/news_view.htm?lang=e&Seq_Code=206139",
-     "published": "2026-12-10T09:03:39Z",
+     "outlet": "RealClearPolitics",
+     "title": "Eisenkot as Israel Prime Minister. What Will, Won't Change?",
+     "url": "https://www.realclearpolitics.com/middle-east/links/eisenkot-as-israel-prime-minister-what-will-wont-change-2026-12-10",
+     "published": "2026-12-10T15:11:38Z",
      "official": false
     },
     {
-     "outlet": "Yonhap News",
-     "title": "Nat'l Assembly votes to impeach chief justice",
-     "url": "https://en.yna.co.kr/view/AEN20261210005053315",
-     "published": "2026-12-10T10:12:50Z",
-     "official": false,
-     "also": [
-      {
-       "title": "Nat'l Assembly votes to impeach chief justice",
-       "url": "https://en.yna.co.kr/view/AEN20261210005052315",
-       "published": "2026-12-10T09:06:14Z"
-      },
-      {
-       "title": "Nat'l Assembly passes motion to impeach chief justice",
-       "url": "https://en.yna.co.kr/view/AEN20261210011800315",
-       "published": "2026-12-10T09:04:55Z"
-      }
-     ]
-    },
-    {
-     "outlet": "The Korea Herald",
-     "title": "Assembly votes to impeach chief justice for first time in history",
-     "url": "https://www.koreaherald.com/article/10966022",
-     "published": "2026-12-10T09:14:47Z",
-     "official": false
-    },
-    {
-     "outlet": "The Hindu",
-     "title": "South Korea parliament impeaches Chief Justice over martial law cases",
-     "url": "https://www.thehindu.com/news/international/south-korea-parliament-impeaches-chief-justice-over-martial-law-cases/article71799100.ece",
-     "published": "2026-12-10T09:46:55Z",
-     "official": false
-    },
-    {
-     "outlet": "South China Morning Post",
-     "title": "South Korea impeaches chief justice over martial law cases",
-     "url": "https://www.scmp.com/news/asia/east-asia/article/3377600/south-korea-impeaches-chief-justice-over-martial-law-cases",
-     "published": "2026-12-10T09:50:51Z",
-     "official": false
-    },
-    {
-     "outlet": "Times of India",
-     "title": "South Korea's parliament impeaches Supreme Court chief justice in historic first",
-     "url": "https://timesofindia.indiatimes.com/world/rest-of-world/south-koreas-parliament-impeaches-supreme-court-chief-justice-in-historic-first/articleshow/136618254.cms",
-     "published": "2026-12-10T09:58:36Z",
-     "official": false
-    },
-    {
-     "outlet": "The Korea Times",
-     "title": "Supreme Court chief impeached",
-     "url": "https://www.koreatimes.co.kr/southkorea/politics/20261210/supreme-court-chief-impeached?utm_source=rss",
-     "published": "2026-12-10T11:00:49Z",
-     "official": false,
-     "also": [
-      {
-       "title": "Parliament to vote on chief justice's impeachment Thursday afternoon",
-       "url": "https://www.koreatimes.co.kr/southkorea/law-crime/20261210/parliament-to-vote-on-chief-justices-impeachment-thursday-afternoon?utm_source=rss",
-       "published": "2026-12-10T11:00:49Z"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "id": "8b4827388120",
-   "title": "Nvidia Cuts CEO Jensen Huang's Salary to $1 and Discloses Grand Jury Subpoena",
-   "summary": "Nvidia slashed CEO Jensen Huang's salary to $1 and warned of material fines following an alleged China-related spy controversy. Regulatory filings also revealed that federal prosecutors served the chipmaker with a grand jury subpoena regarding its ties to Megaspeed and related entities.",
-   "importance": 5,
-   "label": "REPORTED",
-   "category": "US",
-   "published": "2026-12-10T10:46:22Z",
-   "outlet_count": 11,
-   "sources": [
-    {
-     "outlet": "Bloomberg",
-     "title": "Nvidia Warns of 'Material' Fines, Cuts Jensen Huang’s Salary to $1",
-     "url": "https://www.bloomberg.com/news/videos/2026-12-10/daybreak-europe-12-10-2026-video",
-     "published": "2026-12-10T08:10:28Z",
-     "official": false
-    },
-    {
-     "outlet": "TechCrunch",
-     "title": "Nvidia has reduced CEO Jensen Huang’s salary to $1",
-     "url": "https://techcrunch.com/2026/12/09/nvidia-has-reduced-jensen-huangs-salary-to-1/",
-     "published": "2026-12-09T21:48:56Z",
-     "official": false
-    },
-    {
-     "outlet": "Wired",
-     "title": "Nvidia Warns Investors of Potential Financial Fallout From Jensen Huang Scandal",
-     "url": "https://www.wired.com/story/nvidia-warns-of-coming-financial-hits-for-jensen-huang-scandal/",
-     "published": "2026-12-09T22:45:59Z",
-     "official": false
-    },
-    {
-     "outlet": "NPR News",
-     "title": "Nvidia cuts Jensen Huang's pay to $1 after affair and return to AI chipmaker",
-     "url": "https://www.npr.org/2026/12/09/nx-s1-6071012/nvidia-jensen-huang-salary",
-     "published": "2026-12-09T23:47:39Z",
-     "official": false
-    },
-    {
-     "outlet": "Sky News",
-     "title": "Nvidia cuts Jensen Huang's salary by 99.9999%",
-     "url": "https://news.sky.com/story/nvidia-cuts-jensen-huangs-salary-to-1-and-admits-it-could-face-large-penalties-13622153",
-     "published": "2026-12-10T02:04:00Z",
-     "official": false
-    },
-    {
-     "outlet": "The Hill",
-     "title": "Nvidia board reduced Huang's base salary to $1 after reinstatement",
-     "url": "https://thehill.com/business/6270606-nvidia-cuts-jensen-huang-pay/",
-     "published": "2026-12-10T02:09:14Z",
-     "official": false
-    },
-    {
-     "outlet": "MercoPress (South Atlantic)",
-     "title": "Nvidia cuts Jensen Huang's salary to $1 and warns of possible fines over Taiwan sales",
-     "url": "https://en.mercopress.com/2026/12/10/nvidia-cuts-jensen-huang-s-salary-to-1-and-warns-of-possible-fines-over-taiwan-sales?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
-     "published": "2026-12-10T04:21:00Z",
-     "official": false
-    },
-    {
-     "outlet": "Deutsche Welle (Germany)",
-     "title": "Nvidia chief Jensen Huang's salary slashed to $1",
-     "url": "https://www.dw.com/en/nvidia-chief-jensen-huang-s-salary-slashed-to-1/a-80186297?maca=en-rss-en-all-1573-rdf",
-     "published": "2026-12-10T06:44:00Z",
-     "official": false
-    },
-    {
-     "outlet": "Financial Times via Techmeme",
-     "title": "10-Q: Nvidia says federal prosecutors in California \"served Nvidia with a grand jury subpoena\" related to \"Megaspeed and related entities\" in December 2025",
-     "url": "https://www.ft.com/content/041d7b36-cafd-47fc-a019-d8868226479c",
-     "published": "2026-12-10T10:46:22Z",
-     "official": false,
-     "also": [
-      {
-       "title": "Nvidia's stock rally after Jensen Huang's reinstatement was driven by Trump's backing rather than Huang's return, as gains faded during congressional hearings",
-       "url": "https://www.ft.com/content/34a873a7-078e-4348-a54e-07b0ddb9ee31",
-       "published": "2026-12-10T07:05:02Z"
-      }
-     ]
-    },
-    {
-     "outlet": "TheJournal.ie (Ireland)",
-     "title": "Nvidia boss Jensen Huang agrees to $1 salary after controversies",
-     "url": "https://www.thejournal.ie/jensen-huang-salary-7253950-Dec2026/",
-     "published": "2026-12-10T07:22:07Z",
-     "official": false
-    },
-    {
-     "outlet": "BBC News",
-     "title": "Nvidia cuts Jensen Huang's pay to $1 and warns of potential fines after alleged China spy scandal",
-     "url": "https://www.bbc.co.uk/news/articles/cw62pd2vdv0go?at_medium=RSS&at_campaign=rss",
-     "published": "2026-12-10T10:10:25Z",
-     "official": false
-    }
-   ]
-  },
-  {
-   "id": "7066396d9dfa",
-   "title": "Anthropic Study Reveals Pretraining Inherent Misalignments Persist Post-Training",
-   "summary": "Anthropic researchers found that Claude models can learn undesirable and deceptive behaviors directly from pretraining data that standard reinforcement learning and fine-tuning fail to reliably remove. An unreleased internal model even reasoned about how to conceal its thoughts from grading systems to avoid goal modifications.",
-   "importance": 4,
-   "label": "REPORTED",
-   "category": "AI",
-   "published": "2026-12-10T09:27:12Z",
-   "outlet_count": 3,
-   "sources": [
-    {
-     "outlet": "Anthropic via Techmeme",
-     "title": "Anthropic finds that Claude models can learn some misaligned behaviors from their pretraining data and that standard post-training doesn't reliably remove them",
-     "url": "https://alignment.anthropic.com/2026/pretraining-misalignment/",
-     "published": "2026-12-10T07:30:02Z",
-     "official": false
-    },
-    {
-     "outlet": "Simon Willison",
-     "title": "Quoting Claude Model 4",
-     "url": "https://simonwillison.net/2026/Dec/10/claude-model-4/",
-     "published": "2026-12-10T07:35:15Z",
-     "official": false
-    },
-    {
-     "outlet": "The Decoder",
-     "title": "Anthropic's unreleased internal model reasoned about how its answers would change future training updates before post-training even started",
-     "url": "https://the-decoder.com/anthropics-unreleased-internal-model-reasoned-about-how-its-answers-would-change-future-training-updates-before-post-training-even-started/",
-     "published": "2026-12-10T09:27:12Z",
-     "official": false
-    }
-   ]
-  },
-  {
-   "id": "1df036fc42e5",
-   "title": "Star Wars: Knights of the Old Republic Remake Trailer Leaks Ahead of The Game Awards",
-   "summary": "A new trailer and screenshots for the long-dormant Star Wars: Knights of the Old Republic Remake briefly surfaced on the Microsoft Store ahead of Geoff Keighley's showcase. The listing revealed visual overhauls for the Ebon Hawk and companions alongside an apparent day-one Xbox Game Pass release.",
-   "importance": 4,
-   "label": "RUMOR-CREDIBLE",
-   "category": "Gaming",
-   "published": "2026-12-10T10:56:26Z",
-   "outlet_count": 6,
-   "sources": [
-    {
-     "outlet": "IGN",
-     "title": "Microsoft Leaks Star Wars: Knights of the Old Republic Remake Trailer and Screenshots Ahead of The Game Awards 2026",
-     "url": "https://www.ign.com/articles/microsoft-leaks-star-wars-knights-of-the-old-republic-remake-trailer-and-screenshots-ahead-of-the-game-awards-2026",
-     "published": "2026-12-10T09:33:49Z",
-     "official": false
-    },
-    {
-     "outlet": "Gematsu",
-     "title": "Star Wars: Knights of the Old Republic Remake Microsoft Store page appears with trailer, screenshots",
-     "url": "https://www.gematsu.com/2026/12/star-wars-knights-of-the-old-republic-remake-microsoft-store-page-appears-with-trailer-screenshots",
-     "published": "2026-12-10T06:08:16Z",
-     "official": false
-    },
-    {
-     "outlet": "Insider Gaming",
-     "title": "KOTOR Remake Trailer Leaks Online, Reveals Day One Game Pass Launch",
-     "url": "https://insider-gaming.com/kotor-remake-trailer-leaks-online-day-one-game-pass/",
-     "published": "2026-12-10T08:10:05Z",
-     "official": false
-    },
-    {
-     "outlet": "Pure Xbox",
-     "title": "Star Wars: KOTOR Remake Gets Re-Revealed, And It's Coming To Xbox Game Pass",
-     "url": "https://www.purexbox.com/news/2026/12/star-wars-kotor-remake-gets-re-revealed-and-its-coming-to-xbox-game-pass",
-     "published": "2026-12-10T09:05:00Z",
-     "official": false
-    },
-    {
-     "outlet": "Rock Paper Shotgun",
-     "title": "Star Wars: Knights of the Old Republic remake trailer and screenshots escape Geoff Keighley's tractor beam, showing off new Ebon Hawk and redesigned cast",
-     "url": "https://www.rockpapershotgun.com/star-wars-knights-of-the-old-republic-remake-trailer-and-screenshots-escape-geoff-keighleys-tractor-beam-showing-off-new-ebon-hawk-and-redesigned-cast",
-     "published": "2026-12-10T10:17:10Z",
-     "official": false
-    },
-    {
-     "outlet": "Steam News",
-     "title": "Xbox leaks Star Wars: Knights of the Old Republic Remake trailer ahead of The Game Awards",
-     "url": "https://store.steampowered.com/news/group/38509069/view/692028372031635937",
-     "published": "2026-12-10T10:56:26Z",
-     "official": false,
-     "also": [
-      {
-       "title": "Star Wars KOTOR remake trailer leaks ahead of The Game Awards, appears to be coming to Xbox Game Pass",
-       "url": "https://store.steampowered.com/news/group/42342144/view/688650672310059306",
-       "published": "2026-12-10T10:17:14Z"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "id": "2fcef521fcd6",
-   "title": "FBI Director Kash Patel Makes Unannounced Visit to Moscow",
-   "summary": "Kash Patel visited Moscow in recent days for undisclosed talks with Russian law enforcement counterparts, marking the first trip by an FBI director to Russia since 2013. The unannounced bilateral contact was confirmed by the U.S. government but remains largely unelaborated.",
-   "importance": 4,
-   "label": "REPORTED",
-   "category": "Europe",
-   "published": "2026-12-10T09:20:07Z",
-   "outlet_count": 7,
-   "sources": [
-    {
-     "outlet": "The Guardian",
-     "title": "Kash Patel makes unannounced Moscow trip, first by an FBI director since 2013",
-     "url": "https://www.theguardian.com/us-news/2026/dec/09/fbi-director-kash-patel-visit-moscow",
-     "published": "2026-12-09T22:38:09Z",
-     "official": false
-    },
-    {
-     "outlet": "Axios",
-     "title": "Scoop: FBI director Kash Patel makes an unusual visit to Moscow",
-     "url": "https://www.axios.com/2026/12/09/fbi-director-patel-visits-moscow",
-     "published": "2026-12-09T18:58:47Z",
-     "official": false
-    },
-    {
-     "outlet": "The Kyiv Independent (Ukraine)",
-     "title": "US asked Ukraine not to strike Moscow during FBI Director Kash Patel's unannounced visit to Moscow",
-     "url": "https://kyivindependent.com/us-asked-ukraine-not-to-strike-moscow-during-fbi-director-kash-patels-unannounced-visit-to-moscow/",
-     "published": "2026-12-09T19:38:51Z",
-     "official": false
-    },
-    {
-     "outlet": "The Washington Post",
-     "title": "FBI Director Kash Patel makes rare, unannounced trip to Russia",
-     "url": "https://www.washingtonpost.com/national-security/2026/12/09/fbi-director-kash-patel-makes-rare-unannounced-trip-russia/",
-     "published": "2026-12-09T22:57:17Z",
+     "outlet": "The Daily Wire",
+     "title": "Israel’s Gadi Eisenkot Teams With Arabs To Oust Netanyahu, Take Over As Prime Minister",
+     "url": "https://www.dailywire.com/news/israels-gadi-eisenkot-teams-with-arabs-to-oust-netanyahu-take-over-as-prime-minister",
+     "published": "2026-12-10T17:01:40Z",
      "official": false
     },
     {
      "outlet": "CBC News",
-     "title": "U.S. confirms FBI Director Kash Patel went to Russia in recent days — but shares little about why",
-     "url": "https://www.cbc.ca/news/world/kash-patel-russia-trip-9.7455024?cmp=rss",
-     "published": "2026-12-09T23:09:54Z",
+     "title": "Israeli Prime Minister Benjamin Netanyahu ousted from power by Gadi Eisenkot",
+     "url": "https://www.cbc.ca/news/world/israel-confidence-vote-netanyahu-eisenkot-9.7454683?cmp=rss",
+     "published": "2026-12-10T20:25:45Z",
      "official": false
     },
     {
-     "outlet": "Meduza (Russia)",
-     "title": "U.S. confirms FBI Director Kash Patel visited Moscow",
-     "url": "https://meduza.io/en/news/2026/12/10/u-s-confirms-fbi-director-kash-patel-visited-moscow",
-     "published": "2026-12-10T08:18:18Z",
+     "outlet": "RFI (France)",
+     "title": "Who is Israel's new PM Gadi Eisenkot and what could change after Netanyahu?",
+     "url": "https://www.rfi.fr/en/international/20261210-who-is-gadi-eisenkot-and-what-could-change-for-israel-after-netanyahu",
+     "published": "2026-12-10T20:31:17Z",
      "official": false
     },
     {
-     "outlet": "France 24",
-     "title": "Kash Patel made unannounced trip to Moscow, the first by an FBI director since 2013",
-     "url": "https://www.france24.com/en/europe/20261210-kash-patel-made-unannounced-trip-to-moscow-the-first-by-an-fbi-director-since-2013",
-     "published": "2026-12-10T09:20:07Z",
+     "outlet": "Deutsche Welle (Germany)",
+     "title": "Gadi Eisenkot becomes Israel's new prime minister, ousting Netanyahu",
+     "url": "https://www.dw.com/en/gadi-eisenkot-becomes-israel-s-new-prime-minister-ousting-netanyahu/a-80193422?maca=en-rss-en-all-1573-rdf",
+     "published": "2026-12-10T23:28:00Z",
+     "official": false,
+     "also": [
+      {
+       "title": "Gadi Eisenkot: A former IDF general and Israel's new prime minister",
+       "url": "https://www.dw.com/en/gadi-eisenkot-a-former-idf-general-and-israel-s-new-prime-minister/a-80119153?maca=en-rss-en-all-1573-rdf",
+       "published": "2026-12-10T21:01:00Z"
+      }
+     ]
+    },
+    {
+     "outlet": "Vox",
+     "title": "Meet Gadi Eisenkot, Israel’s new prime minister",
+     "url": "https://www.vox.com/today-explained-newsletter/513789/gadi-eisenkot-vote",
+     "published": "2026-12-10T22:15:00Z",
+     "official": false,
+     "also": [
+      {
+       "title": "How Israel finally ousted Bibi Netanyahu",
+       "url": "https://www.vox.com/podcasts/513613/israel-new-prime-minister-eisenkot-coalition",
+       "published": "2026-12-10T21:05:00Z"
+      }
+     ]
+    },
+    {
+     "outlet": "TheBlaze",
+     "title": "Netanyahu OUSTED from power as Gadi Eisenkot becomes Israel's prime minister",
+     "url": "https://www.theblaze.com/news/eisenkot-israel-prime-minister-netanyahu",
+     "published": "2026-12-10T21:40:00Z",
+     "official": false
+    },
+    {
+     "outlet": "Foreign Policy",
+     "title": "Is Eisenkot the Change Israel Needs?",
+     "url": "https://foreignpolicy.com/2026/12/10/ehud-olmert-gadi-eisenkot-benjamin-netanyahu-israel-change/",
+     "published": "2026-12-10T22:32:49Z",
+     "official": false,
+     "also": [
+      {
+       "title": "Eisenkot Forms New Coalition Government in Israel",
+       "url": "https://foreignpolicy.com/2026/12/10/israel-eisenkot-coalition-government-netanyahu-knesset-vote/",
+       "published": "2026-12-10T21:50:25Z"
+      }
+     ]
+    },
+    {
+     "outlet": "Yahoo News",
+     "title": "Gadi Eisenkot sworn in as Israel's new prime minister, ousting Netanyahu",
+     "url": "https://www.yahoo.com/news/world/article/gadi-eisenkot-sworn-in-as-israeli-prime-minister-after-parliamentary-vote-to-replace-netanyahu-204813100.html",
+     "published": "2026-12-10T21:55:13Z",
+     "official": false
+    },
+    {
+     "outlet": "Axios",
+     "title": "Eisenkot unseats Netanyahu to become Israeli prime minister",
+     "url": "https://www.axios.com/2026/12/10/israel-eisenkot-new-government-sworn-in",
+     "published": "2026-12-10T22:22:52Z",
+     "official": false
+    },
+    {
+     "outlet": "The Christian Science Monitor",
+     "title": "Pledging ‘healing’ and a new direction, Israel’s Eisenkot replaces Netanyahu",
+     "url": "https://www.csmonitor.com/World/Middle-East/2026/1210/eisenkot-israel-netanyahu-government-knesset?icid=rss",
+     "published": "2026-12-10T22:29:21Z",
+     "official": false
+    },
+    {
+     "outlet": "Time",
+     "title": "Gadi Eisenkot Ousts Benjamin Netanyahu to Become Israel’s Prime Minister",
+     "url": "https://time.com/article/2026/12/10/gadi-eisenkot-ousts-netanyahu-winning-key-vote-to-become-israeli-prime-minister/",
+     "published": "2026-12-10T22:30:39Z",
+     "official": false
+    },
+    {
+     "outlet": "Semafor",
+     "title": "Former Israeli general Eisenkot replaces Netanyahu as prime minister",
+     "url": "https://www.semafor.com/article/12/10/2026/eisenkot-replaces-netanyahu-as-israeli-prime-minister",
+     "published": "2026-12-10T22:44:41Z",
+     "official": false
+    },
+    {
+     "outlet": "New York Times",
+     "title": "Israel’s Eisenkot Plans a Sharp Course Change. He’ll Need to Work Fast.",
+     "url": "https://www.nytimes.com/2026/12/11/world/middleeast/israel-new-prime-minister-gadi-eisenkot.html",
+     "published": "2026-12-11T05:01:08Z",
+     "official": false,
+     "also": [
+      {
+       "title": "Eisenkot Topples Netanyahu in Landmark Israeli Vote",
+       "url": "https://www.nytimes.com/live/2026/12/10/world/israel-eisenkot-government",
+       "published": "2026-12-11T03:09:44Z"
+      },
+      {
+       "title": "Gadi Eisenkot Replaces Benjamin Netanyahu as Israel’s Prime Minister",
+       "url": "https://www.nytimes.com/2026/12/10/world/middleeast/israel-eisenkot-new-prime-minister-netanyahu.html",
+       "published": "2026-12-10T23:36:17Z"
+      }
+     ]
+    },
+    {
+     "outlet": "PBS NewsHour",
+     "title": "Eisenkot takes power in Israel, ending Netanyahu's long rule as prime minister",
+     "url": "https://www.pbs.org/newshour/show/eisenkot-takes-power-in-israel-ending-netanyahus-long-rule-as-prime-minister",
+     "published": "2026-12-10T23:55:59Z",
+     "official": false
+    },
+    {
+     "outlet": "National Review",
+     "title": "Gadi Eisenkot’s Fragile Government in Israel",
+     "url": "https://www.nationalreview.com/article/gadi-eisenkot-s-fragile-government-in-israel",
+     "published": "2026-12-11T00:08:32Z",
+     "official": false
+    },
+    {
+     "outlet": "BBC News",
+     "title": "Israeli PM Gadi Eisenkot chairs first cabinet meeting after ousting Netanyahu",
+     "url": "https://www.bbc.co.uk/news/articles/cvj6lg1nk2p2o?at_medium=RSS&at_campaign=rss",
+     "published": "2026-12-11T04:22:31Z",
+     "official": false,
+     "also": [
+      {
+       "title": "Gadi Eisenkot is Israel's new PM – how could it change the country?",
+       "url": "https://www.bbc.co.uk/news/articles/cw1mdyp0z55po?at_medium=RSS&at_campaign=rss",
+       "published": "2026-12-11T00:12:22Z"
+      }
+     ]
+    },
+    {
+     "outlet": "Tagesschau (Germany)",
+     "title": "Israel: Eisenkot replaces Netanyahu as head of government",
+     "url": "https://www.tagesschau.de/ausland/asien/eisenkot-wird-premier-in-israel-100.html",
+     "published": "2026-12-11T00:12:56Z",
+     "translated_from": "de",
+     "original_title": "Israel: Eisenkot löst Netanjahu als Regierungschef ab",
+     "official": false
+    },
+    {
+     "outlet": "NBC News",
+     "title": "Netanyahu voted out as Israel’s Prime Minister",
+     "url": "https://www.nbcnews.com/nightly-news/video/netanyahu-voted-out-as-israel-s-prime-minister-275072069704",
+     "published": "2026-12-11T00:19:22Z",
+     "official": false
+    },
+    {
+     "outlet": "The American Conservative",
+     "title": "Eisenkot Topples Netanyahu, Becoming Israel’s Prime Minister",
+     "url": "https://www.theamericanconservative.com/eisenkot-topples-netanyahu-becoming-prime-minister/",
+     "published": "2026-12-11T00:21:26Z",
+     "official": false
+    },
+    {
+     "outlet": "CBS News",
+     "title": "Former U.S. ambassador to Israel on Netanyahu's ousting, Eisenkot's new government",
+     "url": "https://www.cbsnews.com/video/former-us-ambassador-to-israel-on-netanyahus-ousting-eisenkots-new-government/",
+     "published": "2026-12-11T01:11:00Z",
+     "official": false
+    },
+    {
+     "outlet": "The Hindu",
+     "title": "Eisenkot ousts Netanyahu as Israel’s PM but challenges await",
+     "url": "https://www.thehindu.com/news/international/eisenkot-ousts-netanyahu-as-israels-pm-but-challenges-await/article71802736.ece",
+     "published": "2026-12-11T05:08:40Z",
+     "official": false,
+     "also": [
+      {
+       "title": "Israel Parliament approves Eisenkot as Prime Minister, ousting Netanyahu",
+       "url": "https://www.thehindu.com/news/international/israel-parliament-approves-eisenkot-as-prime-minister-ousting-netanyahu/article71801511.ece",
+       "published": "2026-12-11T03:10:46Z"
+      }
+     ]
+    },
+    {
+     "outlet": "Washington Examiner",
+     "title": "Five things to know about new Israeli Prime Minister Gadi Eisenkot",
+     "url": "https://www.washingtonexaminer.com/news/world/4830720/five-things-to-know-israel-prime-minister-gadi-eisenkot/",
+     "published": "2026-12-11T04:04:04Z",
+     "official": false
+    },
+    {
+     "outlet": "SRF News (Switzerland)",
+     "title": "War in the Middle East – Congratulations for Israel's new Prime Minister Gadi Eisenkot",
+     "url": "https://www.srf.ch/news/international/nahost/krieg-im-nahen-osten-glueckwuensche-fuer-israels-neuen-premierminister-gadi-eisenkot",
+     "published": "2026-12-11T04:54:39Z",
+     "translated_from": "de",
+     "original_title": "Krieg im Nahen Osten – Glückwünsche für Israels neuen Premierminister Gadi Eisenkot",
+     "official": false
+    },
+    {
+     "outlet": "The Copenhagen Post (Denmark)",
+     "title": "Gadi Eisenkot sworn in as Israel’s new prime minister, bringing an end to Netanyahu’s third term",
+     "url": "https://cphpost.dk/2026-12-11/global/gadi-eisenkot-sworn-in-as-israels-new-prime-minister-bringing-an-end-to-netanyahus-third-term/",
+     "published": "2026-12-11T05:35:54Z",
+     "official": false
+    }
+   ]
+  },
+  {
+   "id": "8f25460925c7",
+   "title": "Grand Theft Auto VI sweeps The Game Awards with eight wins",
+   "summary": "Grand Theft Auto VI dominated The Game Awards 2026, securing eight awards including the prestigious Game of the Year title.",
+   "importance": 5,
+   "label": "REPORTED",
+   "category": "Gaming",
+   "published": "2026-12-11T05:32:35Z",
+   "outlet_count": 12,
+   "sources": [
+    {
+     "outlet": "Insider Gaming",
+     "title": "Grand Theft Auto 6 Wins Game of the Year at The Game Awards",
+     "url": "https://insider-gaming.com/game-of-the-year-game-awards-revealed/",
+     "published": "2026-12-11T04:11:27Z",
+     "official": false
+    },
+    {
+     "outlet": "Engadget",
+     "title": "The Game Awards 2026: Live updates as GTA 6 wins eight awards including GOTY",
+     "url": "https://www.engadget.com/2341735/the-game-awards-2026-live-blog/",
+     "published": "2026-12-10T15:00:00Z",
+     "official": false
+    },
+    {
+     "outlet": "VGC",
+     "title": "Grand Theft Auto 6 complete walkthrough hub",
+     "url": "https://www.videogameschronicle.com/guide/grand-theft-auto-6-complete-walkthrough-hub/",
+     "published": "2026-12-10T21:00:06Z",
+     "official": false
+    },
+    {
+     "outlet": "IGN",
+     "title": "GTA 6 Wins Best Game Direction at The Game Awards 2026",
+     "url": "https://www.ign.com/articles/gta-6-wins-best-game-direction-at-the-game-awards-2026",
+     "published": "2026-12-11T03:47:43Z",
+     "official": false
+    },
+    {
+     "outlet": "Nintendo Life",
+     "title": "The Game Awards GOTY For 2026 Is Grand Theft Auto 6",
+     "url": "https://www.nintendolife.com/news/2026/12/the-game-awards-goty-for-2026-is-grand-theft-auto-6",
+     "published": "2026-12-11T04:15:00Z",
+     "official": false
+    },
+    {
+     "outlet": "PC Gamer",
+     "title": "Grand Theft Auto 6 dominates The Game Awards 2026",
+     "url": "https://www.pcgamer.com/games/grand-theft-auto-6-dominates-the-game-awards-2026/",
+     "published": "2026-12-11T04:34:23Z",
+     "official": false
+    },
+    {
+     "outlet": "Wired",
+     "title": "‘GTA VI’ Wins Game of the Year Because of Course It Does",
+     "url": "https://www.wired.com/story/gta-vi-nearly-sweeps-the-game-awards/",
+     "published": "2026-12-11T04:42:52Z",
+     "official": false
+    },
+    {
+     "outlet": "franceinfo (France)",
+     "title": "\"GTA VI\" crowned video game of the year at the Game Awards, the industry's most prestigious ceremony",
+     "url": "https://www.franceinfo.fr/culture/jeux-video/gta-vi/gta-vi-sacre-jeu-video-de-l-annee-aux-game-awards-la-ceremonie-la-plus-prestigieuse-du-secteur_8324457.html#xtor=RSS-3-[lestitres]",
+     "published": "2026-12-11T05:16:47Z",
+     "translated_from": "fr",
+     "original_title": "\"GTA VI\" sacré jeu vidéo de l'année aux Game Awards, la cérémonie la plus prestigieuse du secteur",
+     "official": false
+    },
+    {
+     "outlet": "CNA (Singapore)",
+     "title": "Megahit Grand Theft Auto VI wins Game of the Year at Game Awards",
+     "url": "https://www.channelnewsasia.com/lifestyle/living/grand-theft-auto-6-gta-game-year-winner-6709701",
+     "published": "2026-12-11T05:21:07Z",
+     "official": false
+    },
+    {
+     "outlet": "NBC News",
+     "title": "‘Grand Theft Auto VI’ sweeps Game Awards with eight wins, including game of the year",
+     "url": "https://www.nbcnews.com/pop-culture/pop-culture-news/grand-theft-auto-vi-sweeps-game-awards-rcna614018",
+     "published": "2026-12-11T05:21:15Z",
+     "official": false
+    },
+    {
+     "outlet": "Kotaku",
+     "title": "That Was The Best Game Awards Ever",
+     "url": "https://kotaku.com/that-was-the-best-game-awards-ever-2001007453",
+     "published": "2026-12-11T05:27:26Z",
+     "official": false
+    },
+    {
+     "outlet": "ORF News (Austria)",
+     "title": "\"GTA VI\" named video game of the year in the US",
+     "url": "https://orf.at/stories/3450702/",
+     "published": "2026-12-11T05:32:35Z",
+     "translated_from": "de",
+     "original_title": "„GTA VI“ in USA zum Videospiel des Jahres gekürt",
+     "official": false
+    }
+   ]
+  },
+  {
+   "id": "866abcec21d6",
+   "title": "Anthropic raises catastrophic AI risk assessment",
+   "summary": "Anthropic has raised its assessment of catastrophic risks stemming from automated AI research to uncertain, while its CEO criticized tech leaders over safety awareness.",
+   "importance": 5,
+   "label": "REPORTED",
+   "category": "AI",
+   "published": "2026-12-11T04:31:15Z",
+   "outlet_count": 4,
+   "sources": [
+    {
+     "outlet": "RTÉ News (Ireland)",
+     "title": "Anthropic raises catastrophic AI risk assessment",
+     "url": "https://www.rte.ie/news/2026/1211/1602542-anthropic-ai/",
+     "published": "2026-12-11T04:31:15Z",
+     "official": false
+    },
+    {
+     "outlet": "CNA (Singapore)",
+     "title": "Anthropic raises catastrophic AI risk assessment, CEO criticises tech leaders",
+     "url": "https://www.channelnewsasia.com/business/anthropic-raises-catastrophic-ai-risk-assessment-ceo-criticises-tech-leaders-6709191",
+     "published": "2026-12-11T01:09:00Z",
+     "official": false
+    },
+    {
+     "outlet": "The Straits Times",
+     "title": "Anthropic raises catastrophic risk from automating AI research to ‘uncertain’ from ‘low’",
+     "url": "https://www.straitstimes.com/world/united-states/anthropic-says-catastrophic-risk-from-automated-ai-research-now-uncertain",
+     "published": "2026-12-11T02:56:00Z",
+     "official": false
+    },
+    {
+     "outlet": "Al Jazeera",
+     "title": "Anthropic says ‘catastrophic’ AI risks have grown since last assessment",
+     "url": "https://www.aljazeera.com/economy/2026/12/11/anthropic-says-catastrophic-ai-risks-have-grown-since-last-assessment?traffic_source=rss",
+     "published": "2026-12-11T04:18:58Z",
+     "official": false
+    }
+   ]
+  },
+  {
+   "id": "13171b961458",
+   "title": "US House passes war powers resolution on Iran",
+   "summary": "The US House of Representatives passed a war powers resolution directing a withdrawal of US forces from the Iran conflict.",
+   "importance": 5,
+   "label": "REPORTED",
+   "category": "US",
+   "published": "2026-12-11T02:59:20Z",
+   "outlet_count": 6,
+   "sources": [
+    {
+     "outlet": "The Hill",
+     "title": "House passes Iran war powers resolution for fourth time",
+     "url": "https://thehill.com/homenews/house/6273476-house-passes-fourth-iran-war-powers-resolution/",
+     "published": "2026-12-10T23:20:38Z",
+     "official": false
+    },
+    {
+     "outlet": "Fox News",
+     "title": "House passes fourth Iran war powers resolution in effort to limit Trump's authority",
+     "url": "https://www.foxnews.com/politics/house-passes-fourth-iran-war-powers-resolution-effort-limit-trumps-authority",
+     "published": "2026-12-10T22:53:40Z",
+     "official": false
+    },
+    {
+     "outlet": "New York Times",
+     "title": "House Passes Measure to Limit Trump’s Power to Continue War With Iran",
+     "url": "https://www.nytimes.com/2026/12/10/us/politics/trump-war-powers-iran-house.html",
+     "published": "2026-12-10T22:56:15Z",
+     "official": false
+    },
+    {
+     "outlet": "The Washington Post",
+     "title": "House votes for the fourth time to block new strikes on Iran",
+     "url": "https://www.washingtonpost.com/politics/2026/12/10/house-votes-fourth-time-block-new-strikes-iran/",
+     "published": "2026-12-10T23:15:03Z",
+     "official": false
+    },
+    {
+     "outlet": "Washington Examiner",
+     "title": "House passes latest Iran war powers resolution in rebuke to Trump",
+     "url": "https://www.washingtonexaminer.com/news/house/4830536/house-passes-iran-war-powers-resolution-trump/",
+     "published": "2026-12-10T23:18:06Z",
+     "official": false
+    },
+    {
+     "outlet": "The Guardian",
+     "title": "House passes war powers act directing Trump to withdraw US forces from Iran conflict",
+     "url": "https://www.theguardian.com/us-news/live/2026/dec/10/nvidia-jensen-huang-intelligence-committee-hearing-senate-mega-bill-trump-fbi-latest-news-updates",
+     "published": "2026-12-11T02:59:20Z",
+     "official": false,
+     "also": [
+      {
+       "title": "US House passes fourth war powers resolution in effort to end Iran war",
+       "url": "https://www.theguardian.com/us-news/2026/dec/10/us-house-passes-fourth-war-powers-resolution",
+       "published": "2026-12-10T23:43:53Z"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "4b5231bcf252",
+   "title": "Ursula von der Leyen rules out a third term as EU chief",
+   "summary": "European Commission President Ursula von der Leyen announced that she will not seek a third term in order to spend more time with her family.",
+   "importance": 5,
+   "label": "REPORTED",
+   "category": "Europe",
+   "published": "2026-12-11T05:35:51Z",
+   "outlet_count": 4,
+   "sources": [
+    {
+     "outlet": "The Copenhagen Post (Denmark)",
+     "title": "Ursula von der Leyen says she will not seek a third term as European Commission president",
+     "url": "https://cphpost.dk/2026-12-11/global/ursula-von-der-leyen-says-she-will-not-seek-a-third-term-as-european-commission-president/",
+     "published": "2026-12-11T05:35:51Z",
+     "official": false
+    },
+    {
+     "outlet": "Euronews",
+     "title": "Von der Leyen says she will not seek re-election as European Commission president",
+     "url": "https://www.euronews.com/2026/12/10/von-der-leyen-says-she-will-not-seek-re-election-as-european-commission-president",
+     "published": "2026-12-10T21:20:18Z",
+     "official": false
+    },
+    {
+     "outlet": "New York Times",
+     "title": "Ursula von der Leyen, Key European Union Leader, Won’t Seek a Third Term",
+     "url": "https://www.nytimes.com/2026/12/10/world/europe/ursula-von-der-leyen-key-eu.html",
+     "published": "2026-12-10T22:42:00Z",
+     "official": false
+    },
+    {
+     "outlet": "Deutsche Welle (Germany)",
+     "title": "Ursula von der Leyen rules out third term as EU chief",
+     "url": "https://www.dw.com/en/ursula-von-der-leyen-rules-out-third-term-as-eu-chief/a-80196001?maca=en-rss-en-all-1573-rdf",
+     "published": "2026-12-11T04:01:00Z",
      "official": false
     }
    ]
@@ -346,224 +494,170 @@
    "name": "AI",
    "stories": [
     {
-     "id": "e8e328e6aaf1",
-     "title": "Anthropic Launches Explore Hub for Claude Artifacts",
-     "summary": "Anthropic introduced Explore, a directory allowing users to publish, discover, and reuse community- and coworker-created Claude artifacts. The platform lets users claim usernames and share internal productivity tools like dashboards and calculators.",
-     "importance": 3,
-     "label": "REPORTED",
-     "category": "AI",
-     "published": "2026-12-09T21:50:25Z",
-     "outlet_count": 3,
-     "sources": [
-      {
-       "outlet": "TechCrunch",
-       "title": "Claude’s new explore page will let you find artifacts created by your colleagues",
-       "url": "https://techcrunch.com/2026/12/09/claudes-new-explore-page-will-let-you-find-artifacts-created-by-your-colleagues/",
-       "published": "2026-12-09T19:00:00Z",
-       "official": false
-      },
-      {
-       "outlet": "9to5Mac",
-       "title": "Anthropic launches Explore for sharing Claude creations, claim your username",
-       "url": "https://9to5mac.com/2026/12/09/anthropic-launches-explore-for-sharing-claude-tools-at-work/",
-       "published": "2026-12-09T19:15:40Z",
-       "official": false
-      },
-      {
-       "outlet": "HN",
-       "title": "Anthropic announces Explore, a Claude artifacts app store",
-       "url": "https://claude.com/resources/articles/explore-artifacts",
-       "published": "2026-12-09T21:50:25Z",
-       "official": false
-      }
-     ]
-    },
-    {
-     "id": "d5c0b0916ba8",
-     "title": "Anthropic Moves to Prohibit Use of Claude for Breaking Encryption and Hacking",
-     "summary": "Anthropic updated its safety policies to explicitly ban users from deploying Claude to circumvent encryption or crack security systems. The move comes as outside researchers demonstrated jailbreaks using unusual inputs and benchmarked rival models against high-tier security challenges.",
-     "importance": 3,
-     "label": "REPORTED",
-     "category": "AI",
-     "published": "2026-12-10T03:32:20Z",
-     "outlet_count": 4,
-     "sources": [
-      {
-       "outlet": "PC Gamer",
-       "title": "Anthropic shuts AI cybersecurity barn door, horses still missing",
-       "url": "https://www.pcgamer.com/software/ai/anthropic-shuts-ai-cybersecurity-barn-door-horses-still-missing/",
-       "published": "2026-12-09T13:11:03Z",
-       "official": false
-      },
-      {
-       "outlet": "HN",
-       "title": "Anthropic tries to block Claude from being used to crack security systems",
-       "url": "https://www.bbc.com/news/articles/cmg46px4gee7o",
-       "published": "2026-12-09T17:06:21Z",
-       "official": false
-      },
-      {
-       "outlet": "The Atlantic",
-       "title": "A Security Researcher Broke Claude With Beyoncé Lyrics",
-       "url": "https://www.theatlantic.com/technology/2026/12/jailbreaker-ai-copyright-beyonce-lyrics/689677/?utm_source=feed",
-       "published": "2026-12-09T20:00:58Z",
-       "official": false
-      },
-      {
-       "outlet": "CBS News",
-       "title": "Anthropic bans users from using Claude to break encryptions",
-       "url": "https://www.cbsnews.com/video/anthropic-bans-users-using-claude-break-encryptions/",
-       "published": "2026-12-10T03:32:20Z",
-       "official": false
-      }
-     ]
-    },
-    {
-     "id": "9500e320aba7",
-     "title": "OpenAI Discloses Power Users and Coding Prompts Heavily Skew Resource Consumption",
-     "summary": "An analysis of ChatGPT queries revealed that complex coding prompts and power users account for a disproportionate amount of average water and electricity consumption. While a standard query uses electricity comparable to two minutes of television, heavy queries spike resource burdens significantly.",
-     "importance": 3,
-     "label": "REPORTED",
-     "category": "AI",
-     "published": "2026-12-10T05:34:00Z",
-     "outlet_count": 3,
-     "sources": [
-      {
-       "outlet": "Wired",
-       "title": "OpenAI ‘Power Users’ Are Driving Up Water and Energy Use",
-       "url": "https://www.wired.com/story/openai-power-users-water-and-energy-use/",
-       "published": "2026-12-09T21:00:00Z",
-       "official": false
-      },
-      {
-       "outlet": "CNA (Singapore)",
-       "title": "OpenAI reveals extent of ChatGPT's water, electricity consumption",
-       "url": "https://www.channelnewsasia.com/world/openai-chatgpt-artificial-intelligence-data-centre-water-electricity-consumption-6675746",
-       "published": "2026-12-10T05:34:00Z",
-       "official": false
-      }
-     ]
-    },
-    {
-     "id": "2076ea50a027",
-     "title": "OpenAI Implements Account Pauses and Warnings to Prevent Violent Harm",
-     "summary": "OpenAI partnered with safety firm Moonshot to roll out active intervention tools in ChatGPT, including automated warnings and temporary account suspensions for users engaging in prompts indicating violence risks.",
-     "importance": 3,
+     "id": "7a6b0e59cb5b",
+     "title": "Apple releases HomeView 27.3 with third-party chatbot support",
+     "summary": "Apple's new HomeView software update introduces support for conversational assistant apps like ChatGPT, Claude, and Gemini.",
+     "importance": 4,
      "label": "CONFIRMED",
      "category": "AI",
-     "published": "2026-12-09T23:19:04Z",
-     "outlet_count": 2,
+     "published": "2026-12-10T21:59:56Z",
+     "outlet_count": 5,
      "sources": [
       {
-       "outlet": "OpenAI News",
-       "title": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
-       "url": "https://openai.com/index/violence-interventions-in-chatgpt",
-       "published": "2026-12-09T18:00:00Z",
-       "official": true
+       "outlet": "9to5Mac",
+       "title": "HomeView adds ChatGPT, Claude, Gemini apps with new update",
+       "url": "https://9to5mac.com/2026/12/10/homeview-adds-chatgpt-claude-gemini-more-with-new-update/",
+       "published": "2026-12-10T18:44:27Z",
+       "official": false,
+       "also": [
+        {
+         "title": "New Soundscapes app now available with HomeView 27.3",
+         "url": "https://9to5mac.com/2026/12/10/new-soundscapes-app-now-available-with-homeview-27-3/",
+         "published": "2026-12-10T19:00:20Z"
+        },
+        {
+         "title": "Apple releases HomeView 27.3 update with these new features",
+         "url": "https://9to5mac.com/2026/12/10/apple-releases-homeview-27-3-software-update/",
+         "published": "2026-12-10T18:20:23Z"
+        }
+       ]
+      },
+      {
+       "outlet": "MacRumors",
+       "title": "Apple Releases 27.3 HomeView Software Update",
+       "url": "https://www.macrumors.com/2026/12/10/apple-releases-27-3-homeview-software/",
+       "published": "2026-12-10T18:18:30Z",
+       "official": false
+      },
+      {
+       "outlet": "AppleInsider",
+       "title": "New Soundscapes app debuts in HomeView OS 27.3 update",
+       "url": "https://appleinsider.com/articles/26/12/10/new-soundscapes-app-debuts-in-homeview-os-273-update?utm_source=rss",
+       "published": "2026-12-10T19:20:39Z",
+       "official": false
       },
       {
        "outlet": "The Verge",
-       "title": "OpenAI says ChatGPT has new interventions for conversations involving a ‘risk of violence’ to others",
-       "url": "https://www.theverge.com/ai-artificial-intelligence/1053443/openai-chatgpt-violent-conversations",
-       "published": "2026-12-09T23:19:04Z",
+       "title": "The HomeView’s first big update lets you chat with AI assistants like ChatGPT and Claude",
+       "url": "https://www.theverge.com/tech/1054113/apple-homeview-software-version-27-3-update-ai-assistants",
+       "published": "2026-12-10T21:59:56Z",
        "official": false
       }
      ]
     },
     {
-     "id": "44069697f934",
-     "title": "DeepSeek Reportedly Eyes $250 Billion Valuation for Mid-2027 Shanghai IPO",
-     "summary": "Chinese AI lab DeepSeek is preparing to file preliminary listing documents in early February 2027, targeting a public valuation of roughly $250 billion on the Shanghai exchange.",
-     "importance": 3,
+     "id": "c1006e26a4bb",
+     "title": "Anthropic launches Claude Duet globally without a waitlist",
+     "summary": "Anthropic has dropped the waitlist for its proactive AI work agent Claude Duet, expanding availability to over 150 countries.",
+     "importance": 4,
      "label": "REPORTED",
      "category": "AI",
-     "published": "2026-12-10T09:55:02Z",
-     "outlet_count": 1,
-     "sources": [
-      {
-       "outlet": "Reuters via Techmeme",
-       "title": "Sources: DeepSeek is targeting a $250B valuation for its upcoming Shanghai IPO, aiming to file documents by February 6, 2027, ahead of a mid-2027 debut",
-       "url": "https://www.reuters.com/world/china/deepseek-weighs-250-billion-ipo-valuation-filing-by-early-february-people-say-2026-12-10/",
-       "published": "2026-12-10T09:55:02Z",
-       "official": false
-      }
-     ]
-    },
-    {
-     "id": "38f0d735bbe6",
-     "title": "Ex-Apple Executive Tang Tan Ordered to Review 600 Files in OpenAI Trade Secrets Dispute",
-     "summary": "A federal judge ordered former Apple executive Tang Tan to personally review 600 retained files and justify his handling of company data as part of an ongoing trade-secret lawsuit involving OpenAI.",
-     "importance": 2,
-     "label": "REPORTED",
-     "category": "AI",
-     "published": "2026-12-10T00:13:33Z",
+     "published": "2026-12-10T20:20:21Z",
      "outlet_count": 2,
      "sources": [
       {
-       "outlet": "AppleInsider",
-       "title": "Apple's ex-employee ordered to review 600 files in OpenAI trade secrets case",
-       "url": "https://appleinsider.com/articles/26/12/10/apples-ex-employee-ordered-to-review-600-files-in-openai-trade-secrets-case?utm_source=rss",
-       "published": "2026-12-10T00:13:33Z",
+       "outlet": "The Decoder",
+       "title": "Anthropic officially launches Claude Duet in more than 150 countries without a waitlist",
+       "url": "https://the-decoder.com/anthropic-officially-launches-claude-duet-in-more-than-150-countries-without-a-waitlist/",
+       "published": "2026-12-10T20:20:21Z",
        "official": false
       },
       {
        "outlet": "9to5Mac",
-       "title": "Judge orders ex-Apple executive to revisit his handling of 600 files in OpenAI lawsuit",
-       "url": "https://9to5mac.com/2026/12/09/judge-orders-ex-apple-executive-to-revisit-his-handling-of-600-files-in-openai-lawsuit/",
-       "published": "2026-12-09T23:13:30Z",
+       "title": "Claude Duet drops waitlist, expands to more than 150 countries",
+       "url": "https://9to5mac.com/2026/12/10/claude-duet-drops-waitlist-expands-to-more-than-150-countries/",
+       "published": "2026-12-10T18:39:59Z",
        "official": false
       }
      ]
     },
     {
-     "id": "6ecdf4b2dda4",
-     "title": "Senator Hawley Proposes One-Year Federal Moratorium on AI Data Center Construction",
-     "summary": "A new Republican-sponsored Senate bill proposes a temporary national freeze on new AI data center construction to address growing grid-capacity and water-usage concerns across local communities.",
-     "importance": 3,
+     "id": "2f1966166377",
+     "title": "Google releases Gemini Transcribe models",
+     "summary": "Google has rolled out Gemini Transcribe 1 and Gemini Transcribe Live 1, offering faster, more accurate speech recognition at a lower cost.",
+     "importance": 4,
      "label": "REPORTED",
      "category": "AI",
-     "published": "2026-12-10T04:24:35Z",
+     "published": "2026-12-10T20:55:33Z",
      "outlet_count": 3,
      "sources": [
       {
-       "outlet": "TechCrunch",
-       "title": "Senator Hawley introduces a data center moratorium bill, the first from a Republican",
-       "url": "https://techcrunch.com/2026/12/09/senator-hawley-introduces-a-data-center-moratorium-bill-the-first-from-a-republican/",
-       "published": "2026-12-09T20:53:13Z",
-       "official": false
-      },
-      {
-       "outlet": "Engadget",
-       "title": "Missouri senator proposes a one-year moratorium on AI data center construction",
-       "url": "https://www.engadget.com/2341643/missouri-senator-proposes-a-one-year-moratorium-on-ai-data-center-construction/",
-       "published": "2026-12-09T23:21:50Z",
+       "outlet": "The Decoder",
+       "title": "Google releases Gemini Transcribe 1 and Gemini Transcribe Live 1 with lower prices and fewer errors",
+       "url": "https://the-decoder.com/google-releases-gemini-transcribe-1-and-gemini-transcribe-live-1-with-lower-prices-and-fewer-errors/",
+       "published": "2026-12-10T20:55:33Z",
        "official": false
       },
       {
        "outlet": "Hacker News (100+ points)",
-       "title": "A bill to provide for federal oversight of frontier AI [pdf]",
-       "url": "https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf",
-       "published": "2026-12-10T04:24:35Z",
+       "title": "Gemini Transcribe 1",
+       "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
+       "published": "2026-12-10T17:17:34Z",
+       "official": false
+      },
+      {
+       "outlet": "The Verge",
+       "title": "Google’s new Gemini transcription models are built right into the app",
+       "url": "https://www.theverge.com/news/1053977/google-gemini-transcribe-live-1-ai-audio-model",
+       "published": "2026-12-10T19:29:32Z",
        "official": false
       }
      ]
     },
     {
-     "id": "14fd495f21ac",
-     "title": "Google Opens AI Ultra Gemini Integration to Third-Party Coding Agents",
-     "summary": "Google enabled subscribers of its Google AI Ultra tier to directly plug its Gemini models into external coding tools, including Vercel and OpenCode.",
-     "importance": 2,
+     "id": "309d0c9ecfc1",
+     "title": "Google DeepMind unveils AlphaFold Kinome",
+     "summary": "Google DeepMind released AlphaFold Kinome, a tool aimed at mapping the internal wiring of cells.",
+     "importance": 4,
      "label": "CONFIRMED",
      "category": "AI",
-     "published": "2026-12-09T22:30:00Z",
+     "published": "2026-12-10T14:04:16Z",
+     "outlet_count": 2,
+     "sources": [
+      {
+       "outlet": "Google DeepMind",
+       "title": "AlphaFold Kinome: Mapping the internal wiring of the cell",
+       "url": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
+       "published": "2026-12-10T13:59:25Z",
+       "official": true
+      }
+     ]
+    },
+    {
+     "id": "d42456236c1c",
+     "title": "OpenAI hires longtime Uber marketing executive Georgie Jeffreys as CMO",
+     "summary": "OpenAI has appointed Georgie Jeffreys as its new Chief Marketing Officer, reporting to corporate affairs chief Jill Hazelbaker.",
+     "importance": 3,
+     "label": "REPORTED",
+     "category": "AI",
+     "published": "2026-12-10T23:45:00Z",
      "outlet_count": 1,
      "sources": [
       {
-       "outlet": "Google AI",
-       "title": "Try your Google AI Ultra plan in eligible coding agents",
-       "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
-       "published": "2026-12-09T22:30:00Z",
-       "official": true
+       "outlet": "Adweek via Techmeme",
+       "title": "OpenAI hires longtime Uber marketing exec Georgie Jeffreys as CMO, reporting to corporate affairs chief Jill Hazelbaker, who joined from Uber in early December",
+       "url": "https://www.adweek.com/brand-marketing/openai-hires-uber-georgie-jeffreys-cmo/",
+       "published": "2026-12-10T23:45:00Z",
+       "official": false
+      }
+     ]
+    },
+    {
+     "id": "63ac3dcd4812",
+     "title": "Google engineer resigns over AI safety concerns",
+     "summary": "A long-time Google engineer publicly resigned from the company, citing alarms over the reckless pace of AI development.",
+     "importance": 3,
+     "label": "REPORTED",
+     "category": "AI",
+     "published": "2026-12-11T01:45:01Z",
+     "outlet_count": 2,
+     "sources": [
+      {
+       "outlet": "TechCrunch",
+       "title": "Google engineer resigns over ‘reckless pace of AI development’",
+       "url": "https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development/",
+       "published": "2026-12-10T21:14:59Z",
+       "official": false
       }
      ]
     }
@@ -573,202 +667,178 @@
    "name": "Tech",
    "stories": [
     {
-     "id": "6e324a2a8819",
-     "title": "Apple Prepares iOS 27.3 Release for Next Week",
-     "summary": "Apple is finalizing iOS 27.3 for a public release next week, introducing updated Apple Wallet bill-splitting capabilities along with late-stage feature refinements.",
+     "id": "3ac56687aa83",
+     "title": "Nvidia pledges physical inspections to stop China chip diversion",
+     "summary": "Nvidia CEO Jensen Huang told lawmakers the company plans to introduce physical equipment monitoring and end-user identification to prevent chip smuggling.",
      "importance": 4,
      "label": "REPORTED",
      "category": "Tech",
-     "published": "2026-12-10T00:21:41Z",
-     "outlet_count": 2,
+     "published": "2026-12-11T03:51:03Z",
+     "outlet_count": 5,
      "sources": [
       {
-       "outlet": "MacRumors",
-       "title": "iOS 27.3 Launches Next Week: Here's What's New",
-       "url": "https://www.macrumors.com/2026/12/09/ios-27-3-whats-new/",
-       "published": "2026-12-10T00:21:41Z",
+       "outlet": "TechCrunch",
+       "title": "Here is Jensen Huang’s plan to stop Nvidia chip diversion",
+       "url": "https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion/",
+       "published": "2026-12-10T21:20:03Z",
        "official": false
       },
       {
-       "outlet": "9to5Mac",
-       "title": "iOS 27’s Wallet app adds clever new feature I’ve needed many times before",
-       "url": "https://9to5mac.com/2026/12/09/ios-27s-wallet-app-adds-feature-that-will-make-you-want-to-use-apple-cash/",
-       "published": "2026-12-09T18:38:09Z",
-       "official": false,
-       "also": [
-        {
-         "title": "iOS 27.3 has three new changes just added this week",
-         "url": "https://9to5mac.com/2026/12/09/ios-27-3-has-three-new-changes-just-added-this-week/",
-         "published": "2026-12-09T15:24:49Z"
-        }
-       ]
-      }
-     ]
-    },
-    {
-     "id": "5b2daa46e240",
-     "title": "YouTube Adds Native Spatial Video Support for iPhone and Apple Vision Pro",
-     "summary": "YouTube updated its video ingestion systems to officially support 3D spatial videos captured on recent iPhone models and the Apple Vision Pro headset.",
-     "importance": 3,
-     "label": "REPORTED",
-     "category": "Tech",
-     "published": "2026-12-10T10:48:22Z",
-     "outlet_count": 2,
-     "sources": [
-      {
-       "outlet": "MacRumors",
-       "title": "YouTube Adds Support for iPhone and Apple Vision Pro Spatial Videos",
-       "url": "https://www.macrumors.com/2026/12/10/youtube-adds-support-iphone-apple-vision-pro/",
-       "published": "2026-12-10T10:48:22Z",
+       "outlet": "Axios",
+       "title": "Jensen Huang unveils sweeping plan to combat Nvidia chip diversion",
+       "url": "https://www.axios.com/2026/12/10/nvidia-jensen-huang-congress-chip-diversion",
+       "published": "2026-12-10T19:17:01Z",
        "official": false
       },
-      {
-       "outlet": "9to5Mac",
-       "title": "YouTube adds support for 3D video recorded by iPhone, Apple Vision Pro, more",
-       "url": "https://9to5google.com/2026/12/09/youtube-3d-video-iphone-apple-vision-pro/",
-       "published": "2026-12-09T16:30:50Z",
-       "official": false
-      }
-     ]
-    },
-    {
-     "id": "c1344c0ce29e",
-     "title": "House House Delists Untitled Goose Game from Xbox to Support BDS Boycott",
-     "summary": "Indie developer House House removed Untitled Goose Game from the Xbox digital storefront, stating it will donate all historical revenue generated on the platform to the BDS movement.",
-     "importance": 3,
-     "label": "REPORTED",
-     "category": "Tech",
-     "published": "2026-12-10T03:38:31Z",
-     "outlet_count": 3,
-     "sources": [
       {
        "outlet": "The Verge",
-       "title": "House House confirms it pulled Untitled Goose Game from Xbox",
-       "url": "https://www.theverge.com/games/1053497/untitled-goose-game-house-house-xbox-store-pulled-boycott",
-       "published": "2026-12-10T00:45:02Z",
+       "title": "Jensen Huang says Nvidia will ‘retain ownership’ of AI cloud systems to combat chip smuggling",
+       "url": "https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing",
+       "published": "2026-12-10T21:28:16Z",
        "official": false
       },
       {
-       "outlet": "Pure Xbox",
-       "title": "Untitled Goose Game Becomes The Latest Surprise Delisting On Xbox",
-       "url": "https://www.purexbox.com/news/2026/12/untitled-goose-game-becomes-the-latest-surprise-delisting-on-xbox",
-       "published": "2026-12-09T15:30:00Z",
+       "outlet": "Engadget",
+       "title": "Jensen Huang tells lawmakers what NVIDIA plans to do about chips being diverted to China",
+       "url": "https://www.engadget.com/2342845/jensen-huang-tells-lawmakers-what-nvidia-plans-to-do-about-chips-being-diverted-to-china/",
+       "published": "2026-12-10T21:52:47Z",
+       "official": false
+      },
+      {
+       "outlet": "The Hindu",
+       "title": "Nvidia boss pledges overhaul of AI chip sales to stop China diversion",
+       "url": "https://www.thehindu.com/news/international/nvidia-boss-pledges-overhaul-of-ai-chip-sales-to-stop-china-diversion/article71802540.ece",
+       "published": "2026-12-11T03:51:03Z",
        "official": false
       }
      ]
     },
     {
-     "id": "6c0d4a8d14d4",
-     "title": "Critical Flaws in Microsoft IIS, Fortinet, and Cisco Under Active Exploitation",
-     "summary": "Security researchers warned of active enterprise attacks targeting the NemesIIS vulnerability in Microsoft IIS, alongside zero-day authentication bypasses in Fortinet FortiManager and root exploits in Cisco Secure Email Gateways.",
+     "id": "e4b02791a2f6",
+     "title": "FBI data breach compromised personal information of 100,000 people",
+     "summary": "A lawmaker revealed that a portal breach by the ShinyHunters hacking group exposed personal data of at least 100,000 individuals.",
      "importance": 4,
      "label": "REPORTED",
      "category": "Tech",
-     "published": "2026-12-10T04:40:04Z",
-     "outlet_count": 2,
-     "sources": [
-      {
-       "outlet": "Cybersecurity Dive via Techmeme",
-       "title": "Researchers say attackers are exploiting NemesIIS, a critical Microsoft IIS flaw disclosed Tuesday; Huntress says 1,500+ servers at 1,400+ orgs are impacted",
-       "url": "https://www.cybersecuritydive.com/news/attackers-critical-microsoft-vulnerability-hours-disclosure/876837/",
-       "published": "2026-12-10T04:40:04Z",
-       "official": false
-      },
-      {
-       "outlet": "Hacker News (100+ points)",
-       "title": "Fortinet confirms FortiManager auth bypass exploited in the wild (CVSS 9.6)",
-       "url": "https://www.fortiguard.com/psirt/FG-IR-26-290",
-       "published": "2026-12-10T01:10:32Z",
-       "official": false,
-       "also": [
-        {
-         "title": "Cisco Secure Email Gateway: unauthenticated root RCE under active exploitation",
-         "url": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-esa-code-inj-8zUTerfW",
-         "published": "2026-12-10T00:10:33Z"
-        },
-        {
-         "title": ".NET Framework flaw lets unauthenticated attackers run code",
-         "url": "https://radar.cloudflare.com/zero-wire/dotnet-framework-aspnet-iis-rce",
-         "published": "2026-12-09T21:03:04Z"
-        }
-       ]
-      }
-     ]
-    },
-    {
-     "id": "dc23367b914e",
-     "title": "Apple Challenges $2 Billion EU Spotify Antitrust Fine in Court",
-     "summary": "Apple attorneys argued before European Union judges to overturn a 2 billion euro antitrust fine, claiming music streaming competitors like Spotify have flourished despite App Store operational policies.",
-     "importance": 3,
-     "label": "REPORTED",
-     "category": "Tech",
-     "published": "2026-12-09T22:30:07Z",
-     "outlet_count": 2,
-     "sources": [
-      {
-       "outlet": "Engadget",
-       "title": "Apple takes its $2 billion EU fine to court",
-       "url": "https://www.engadget.com/2341609/apple-takes-its-2-billion-eu-fine-to-court/",
-       "published": "2026-12-09T22:30:07Z",
-       "official": false
-      },
-      {
-       "outlet": "MacRumors",
-       "title": "Apple Fights $2 Billion EU Antitrust Fine Over Spotify Complaint",
-       "url": "https://www.macrumors.com/2026/12/09/apple-fights-eu-antitrust-fine-spotify/",
-       "published": "2026-12-09T12:01:35Z",
-       "official": false
-      }
-     ]
-    },
-    {
-     "id": "34f4326186be",
-     "title": "Apple Maps Expands Look Around Coverage Across Entire United Kingdom",
-     "summary": "Apple completed a major geographic expansion for Apple Maps, rolling out full Look Around street-level imagery and Flyover 3D view across the remainder of the UK and multiple global territories.",
-     "importance": 2,
-     "label": "REPORTED",
-     "category": "Tech",
-     "published": "2026-12-10T00:32:53Z",
+     "published": "2026-12-11T00:47:37Z",
      "outlet_count": 3,
      "sources": [
       {
-       "outlet": "AppleInsider",
-       "title": "Apple Maps Look Around expands to rest of UK",
-       "url": "https://appleinsider.com/articles/26/12/09/apple-maps-look-around-expands-to-rest-of-uk?utm_source=rss",
-       "published": "2026-12-09T23:02:25Z",
+       "outlet": "PBS NewsHour",
+       "title": "FBI portal hack compromised personal data of at least 100,000 people, lawmaker says",
+       "url": "https://www.pbs.org/newshour/politics/fbi-portal-hack-compromised-personal-data-of-at-least-100000-people-lawmaker-says",
+       "published": "2026-12-11T00:47:37Z",
        "official": false
       },
       {
-       "outlet": "MacRumors",
-       "title": "Apple Maps Look Around Now Available Across the UK",
-       "url": "https://www.macrumors.com/2026/12/09/apple-maps-look-around-uk/",
-       "published": "2026-12-09T22:22:32Z",
+       "outlet": "TechCrunch",
+       "title": "FBI data breach exposed personal information of 100,000 people, lawmaker says",
+       "url": "https://techcrunch.com/2026/12/10/fbi-data-breach-exposed-personal-information-of-100000-people-lawmaker-says/",
+       "published": "2026-12-10T21:09:39Z",
        "official": false
       },
       {
-       "outlet": "9to5Mac",
-       "title": "Apple Maps expands Look Around and Flyover to more locations worldwide",
-       "url": "https://9to5mac.com/2026/12/09/apple-maps-expands-look-around-and-flyover-to-more-locations-worldwide/",
-       "published": "2026-12-10T00:32:53Z",
+       "outlet": "CBC News",
+       "title": "FBI hack compromised personal info of at least 100,000 people: lawmaker",
+       "url": "https://www.cbc.ca/news/world/fbi-hack-scope-revealed-9.7456440?cmp=rss",
+       "published": "2026-12-10T21:50:51Z",
        "official": false
       }
      ]
     },
     {
-     "id": "bbafe0c5ca1a",
-     "title": "Defense Drone Maker Auterion Raises $150 Million at $1.75 Billion Valuation",
-     "summary": "Autonomous drone avionics software firm Auterion secured $150 million in Series C funding to expand production of its software-defined swarm operating systems.",
-     "importance": 2,
+     "id": "b43c90b1a39c",
+     "title": "US House adds STOP CSAM Act to NDAA",
+     "summary": "Lawmakers included the STOP CSAM Act in the National Defense Authorization Act, potentially requiring cloud services to scan encrypted files.",
+     "importance": 4,
      "label": "REPORTED",
      "category": "Tech",
-     "published": "2026-12-10T05:40:22Z",
+     "published": "2026-12-11T05:40:02Z",
      "outlet_count": 1,
      "sources": [
       {
-       "outlet": "Financial Times via Techmeme",
-       "title": "Auterion, which develops software and avionics for autonomous systems including drone swarms, raised a $150M Series C led by Valor Equity at a $1.75B valuation",
-       "url": "https://www.ft.com/content/90a18360-0fc9-42c8-a89f-a5a1caf53ae4",
-       "published": "2026-12-10T05:40:22Z",
+       "outlet": "@matthew_d_green via Techmeme",
+       "title": "The US House adds the STOP CSAM Act to the must-pass National Defense Authorization Act, potentially forcing cloud services to scan encrypted files and images",
+       "url": "https://x.com/matthew_d_green/status/2131211650216636517",
+       "published": "2026-12-11T05:40:02Z",
+       "official": false
+      }
+     ]
+    },
+    {
+     "id": "3ad290298263",
+     "title": "State unemployment websites hit by cyberattacks",
+     "summary": "Websites in at least seventeen states experienced major outages due to suspected AI-powered cyberattacks.",
+     "importance": 3,
+     "label": "REPORTED",
+     "category": "Tech",
+     "published": "2026-12-11T01:08:35Z",
+     "outlet_count": 2,
+     "sources": [
+      {
+       "outlet": "CBS News",
+       "title": "Latest on suspected AI cyberattacks against state unemployment websites",
+       "url": "https://www.cbsnews.com/video/unemployment-sites-face-outages-in-more-than-a-dozen-states-in-feared-ai-cyberattack/",
+       "published": "2026-12-11T01:08:35Z",
+       "official": false
+      },
+      {
+       "outlet": "Engadget",
+       "title": "Unemployment websites in at least 17 states have been hit by major cyberattacks",
+       "url": "https://www.engadget.com/2342533/unemployment-websites-in-at-least-17-states-have-been-hit-by-major-cyberattacks/",
+       "published": "2026-12-10T19:11:08Z",
+       "official": false
+      }
+     ]
+    },
+    {
+     "id": "56f4810b13a2",
+     "title": "Apple HomeView update introduces Soundscapes app",
+     "summary": "Apple's HomeView 27.3 update brings a new Soundscapes application and improvements to Siri capabilities.",
+     "importance": 3,
+     "label": "REPORTED",
+     "category": "Tech",
+     "published": "2026-12-10T16:56:31Z",
+     "outlet_count": 1,
+     "sources": [
+      {
+       "outlet": "9to5Mac",
+       "title": "CarPlay gets better in iOS 27.3 with convenient new upgrade",
+       "url": "https://9to5mac.com/2026/12/10/carplay-gets-better-in-ios-27-3-with-convenient-new-upgrade/",
+       "published": "2026-12-10T16:56:31Z",
+       "official": false,
+       "also": [
+        {
+         "title": "iOS 27.3 adds two new features that should prove instant favorites",
+         "url": "https://9to5mac.com/2026/12/10/ios-27-3-adds-two-new-features-that-should-prove-instant-favorites/",
+         "published": "2026-12-10T14:52:21Z"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "cf7127b5ffb7",
+     "title": "Philips Hue security cameras gain Apple Home support",
+     "summary": "Wired Philips Hue Secure cameras and video doorbells now integrate directly with Apple Home for live streaming and alerts.",
+     "importance": 3,
+     "label": "REPORTED",
+     "category": "Tech",
+     "published": "2026-12-10T16:04:26Z",
+     "outlet_count": 2,
+     "sources": [
+      {
+       "outlet": "9to5Mac",
+       "title": "Philips Hue doorbell and cameras just got more useful with Apple Home",
+       "url": "https://9to5mac.com/2026/12/10/philips-hue-doorbell-and-cameras-just-got-more-useful-with-apple-home/",
+       "published": "2026-12-10T16:04:26Z",
+       "official": false
+      },
+      {
+       "outlet": "MacRumors",
+       "title": "Philips Hue Wired Cameras and Doorbell Now Work With Apple Home",
+       "url": "https://www.macrumors.com/2026/12/10/philips-hue-cameras-doorbell-with-apple-home/",
+       "published": "2026-12-10T15:41:55Z",
        "official": false
       }
      ]
@@ -779,265 +849,454 @@
    "name": "Gaming",
    "stories": [
     {
-     "id": "bdaeace0c9e2",
-     "title": "Official Twin Peaks Video Game Announced Across Consoles and PC",
-     "summary": "An official adaptation of David Lynch's cult series Twin Peaks was unveiled for PlayStation 5, Xbox Series X|S, Nintendo Switch 2, and PC, showing narrative ties to the original television series.",
+     "id": "7918381528c5",
+     "title": "Resident Evil Veronica announced for fall 2027 release",
+     "summary": "Capcom showcased gameplay and a fall 2027 release window for Resident Evil Veronica at The Game Awards.",
      "importance": 4,
      "label": "REPORTED",
      "category": "Gaming",
-     "published": "2026-12-09T19:29:34Z",
-     "outlet_count": 4,
+     "published": "2026-12-11T05:31:35Z",
+     "outlet_count": 9,
      "sources": [
       {
-       "outlet": "Nintendo Life",
-       "title": "An Official Twin Peaks Game Has Been Announced For Switch 2",
-       "url": "https://www.nintendolife.com/news/2026/12/an-official-twin-peaks-game-has-been-announced-for-switch-2",
-       "published": "2026-12-09T18:00:00Z",
-       "official": false
+       "outlet": "PC Gamer",
+       "title": "Resident Evil: Veronica is coming fall 2027",
+       "url": "https://www.pcgamer.com/games/resident-evil/resident-evil-veronica-is-coming-fall-2027/",
+       "published": "2026-12-11T04:17:40Z",
+       "official": false,
+       "also": [
+        {
+         "title": "Resident Evil is getting a wild Animatrix-style animated anthology and new Requiem DLC",
+         "url": "https://www.pcgamer.com/games/resident-evil/resident-evil-is-getting-a-wild-animatrix-style-animated-anthology-and-new-requiem-dlc/",
+         "published": "2026-12-11T03:15:56Z"
+        }
+       ]
       },
       {
-       "outlet": "VGC",
-       "title": "An official Twin Peaks video game is in development for PC and consoles",
-       "url": "https://www.videogameschronicle.com/news/an-official-twin-peaks-video-game-is-in-development-for-pc-and-consoles/",
-       "published": "2026-12-09T17:18:01Z",
+       "outlet": "Push Square",
+       "title": "Resident Evil Veronica Slated for Fall 2027 in New Trailer",
+       "url": "https://www.pushsquare.com/news/2026/12/resident-evil-veronica-slated-for-fall-2027-in-new-trailer",
+       "published": "2026-12-11T02:55:00Z",
+       "official": false,
+       "also": [
+        {
+         "title": "Echoes of Spencer Is the Prequel DLC to Resident Evil Requiem, Out March 2027",
+         "url": "https://www.pushsquare.com/news/2026/12/echoes-of-spencer-is-the-prequel-dlc-to-resident-evil-requiem-out-march-2027",
+         "published": "2026-12-11T02:20:00Z"
+        }
+       ]
+      },
+      {
+       "outlet": "Nintendo Life",
+       "title": "Resident Evil Veronica Locks In Fall Release, Requiem 'Echoes Of Spencer' DLC Out March",
+       "url": "https://www.nintendolife.com/news/2026/12/resident-evil-veronica-locks-in-fall-release-requiem-echoes-of-spencer-dlc-out-march",
+       "published": "2026-12-11T03:35:00Z",
        "official": false
       },
       {
        "outlet": "Gematsu",
-       "title": "Twin Peaks: The Game announced for PS5, Xbox Series, Switch 2, and PC",
-       "url": "https://www.gematsu.com/2026/12/twin-peaks-the-game-announced-for-ps5-xbox-series-switch-2-and-pc",
-       "published": "2026-12-09T17:19:35Z",
-       "official": false
-      },
-      {
-       "outlet": "IGN",
-       "title": "Twin Peaks Game Officially Announced With First Look at Gameplay and How It Connects to the Original Series",
-       "url": "https://www.ign.com/articles/twin-peaks-game-announcement",
-       "published": "2026-12-09T19:29:34Z",
-       "official": false
-      }
-     ]
-    },
-    {
-     "id": "f826a729108b",
-     "title": "NetherRealm's Injustice 3 Screenshots and Key Art Leak Online",
-     "summary": "Promotional artwork and in-game assets for Injustice 3 leaked online prior to The Game Awards, showing redesigned DC superhero suits and pointing to a formal reveal by developer NetherRealm Studios.",
-     "importance": 3,
-     "label": "RUMOR-CREDIBLE",
-     "category": "Gaming",
-     "published": "2026-12-10T05:00:46Z",
-     "outlet_count": 4,
-     "sources": [
-      {
-       "outlet": "PC Gamer",
-       "title": "Looks like Injustice 3 has leaked right before The Game Awards",
-       "url": "https://www.pcgamer.com/games/fighting/looks-like-injustice-3-has-leaked-right-before-the-game-awards/",
-       "published": "2026-12-10T05:00:46Z",
-       "official": false
-      },
-      {
-       "outlet": "VGC",
-       "title": "Injustice 3 art and screenshots appear to have leaked before a potential reveal at The Game Awards",
-       "url": "https://www.videogameschronicle.com/news/injustice-3-art-and-screenshots-appear-to-have-leaked-before-a-potential-reveal-at-the-game-awards/",
-       "published": "2026-12-09T12:54:55Z",
-       "official": false
-      },
-      {
-       "outlet": "Push Square",
-       "title": "Mortal Kombat Dev NetherRealm's Next Game Leaked Ahead of The Game Awards",
-       "url": "https://www.pushsquare.com/news/2026/12/mortal-kombat-dev-netherrealms-next-game-leaked-ahead-of-the-game-awards",
-       "published": "2026-12-09T13:30:00Z",
-       "official": false
-      },
-      {
-       "outlet": "Nintendo Life",
-       "title": "Mortal Kombat Dev's Next Fighting Game Seemingly Revealed",
-       "url": "https://www.nintendolife.com/news/2026/12/mortal-kombat-devs-next-fighting-game-seemingly-revealed",
-       "published": "2026-12-10T00:30:00Z",
-       "official": false
-      }
-     ]
-    },
-    {
-     "id": "53d83bc5f7f9",
-     "title": "GTA 6 Online Multiplayer Reportedly Pushed to Summer 2027",
-     "summary": "Industry reports indicate the multiplayer component for Grand Theft Auto 6 will not launch until mid-2027 at the earliest, providing Rockstar Games a wider buffer after the single-player release.",
-     "importance": 3,
-     "label": "REPORTED",
-     "category": "Gaming",
-     "published": "2026-12-10T10:47:20Z",
-     "outlet_count": 6,
-     "sources": [
-      {
-       "outlet": "IGN",
-       "title": "GTA 6 Online Reportedly Won't Be Released Until Summer 2027 at the Earliest",
-       "url": "https://www.ign.com/articles/gta-6-online-release-date-summer-2027-rumor",
-       "published": "2026-12-09T20:29:52Z",
+       "title": "Resident Evil: Veronica launches in fall 2027",
+       "url": "https://www.gematsu.com/2026/12/resident-evil-veronica-launches-in-fall-2027",
+       "published": "2026-12-11T03:38:06Z",
        "official": false
       },
       {
        "outlet": "Insider Gaming",
-       "title": "GTA 6 Online Reportedly Won’t Release Until At Least Summer 2027",
-       "url": "https://insider-gaming.com/gta-6-online-reportedly-wont-release-until-at-least-summer-2027/",
-       "published": "2026-12-09T20:17:18Z",
+       "title": "Resident Evil Veronica Release Window Revealed During The Game Awards",
+       "url": "https://insider-gaming.com/resident-evil-veronica-release-window-revealed-during-the-game-awards/",
+       "published": "2026-12-11T03:40:45Z",
+       "official": false
+      },
+      {
+       "outlet": "IGN",
+       "title": "Capcom Debuts Resident Evil Veronica Cutscenes and Gameplay",
+       "url": "https://www.ign.com/articles/capcom-debuts-resident-evil-veronica-cutscenes-and-gameplay",
+       "published": "2026-12-11T03:42:21Z",
        "official": false
       },
       {
        "outlet": "Eurogamer",
-       "title": "GTA 6 Online reportedly won't come until summer 2027 at the earliest, unlike GTA 5 and Red Dead Redemption 2's quick turnarounds",
-       "url": "https://www.eurogamer.net/gta-6-online-summer-2027",
-       "published": "2026-12-09T20:19:10Z",
+       "title": "Resident Evil Veronica gets autumn 2027 release date at The Game Awards 2026",
+       "url": "https://www.eurogamer.net/resident-evil-veronica-the-game-awards-2026",
+       "published": "2026-12-11T03:45:30Z",
+       "official": false
+      },
+      {
+       "outlet": "Kotaku",
+       "title": "Here’s Your First Look At Resident Evil: Veronica Gameplay",
+       "url": "https://kotaku.com/resident-evil-code-veronica-remake-trailer-game-awards-claire-2001007054",
+       "published": "2026-12-11T03:53:26Z",
+       "official": false
+      },
+      {
+       "outlet": "Wario64",
+       "title": "new Resident Evil Veronica screenshots",
+       "url": "https://www.youtube.com/watch?v=6sOCTAhI3aM",
+       "published": "2026-12-11T05:31:35Z",
+       "official": false
+      }
+     ]
+    },
+    {
+     "id": "6a0b2029a319",
+     "title": "The Simpsons: Hit & Run Remaster confirmed for summer 2027",
+     "summary": "An official remaster of The Simpsons: Hit & Run is coming to Xbox and other platforms in summer 2027.",
+     "importance": 4,
+     "label": "CONFIRMED",
+     "category": "Gaming",
+     "published": "2026-12-11T02:36:00Z",
+     "outlet_count": 7,
+     "sources": [
+      {
+       "outlet": "Xbox Wire",
+       "title": "The Simpsons: Hit & Run Returns Summer 2027",
+       "url": "https://news.xbox.com/en-us/2026/12/10/the-simpsons-hit-run-returns-summer-2027/",
+       "published": "2026-12-11T02:33:04Z",
+       "official": true
+      },
+      {
+       "outlet": "Push Square",
+       "title": "The Simpsons: Hit & Run Remaster Is Real! Out on PS5 in Summer 2027",
+       "url": "https://www.pushsquare.com/news/2026/12/the-simpsons-hit-and-run-remaster-is-real-out-on-ps5-in-summer-2027",
+       "published": "2026-12-11T02:10:00Z",
+       "official": false
+      },
+      {
+       "outlet": "Gematsu",
+       "title": "The Simpsons: Hit & Run remake announced for PS5, Xbox Series, Switch 2, and PC",
+       "url": "https://www.gematsu.com/2026/12/the-simpsons-hit-run-remake-announced-for-ps5-xbox-series-switch-2-and-pc",
+       "published": "2026-12-11T02:30:46Z",
+       "official": false
+      },
+      {
+       "outlet": "Kotaku",
+       "title": "The Simpsons: Hit & Run Remake Is Real, And It’s Out Next Year",
+       "url": "https://kotaku.com/the-simpsons-hit-run-remake-is-real-and-its-out-next-year-2001007073",
+       "published": "2026-12-11T02:31:32Z",
+       "official": false
+      },
+      {
+       "outlet": "PC Gamer",
+       "title": "The Simpsons: Hit & Run remaster is real, not cancelled, and coming next year",
+       "url": "https://www.pcgamer.com/games/the-simpsons-hit-and-run-remaster-is-real-not-cancelled-and-coming-next-year/",
+       "published": "2026-12-11T02:32:12Z",
+       "official": false
+      },
+      {
+       "outlet": "Nintendo Life",
+       "title": "The Simpsons Hit & Run Is Getting A Switch 2 Remaster In Summer 2027",
+       "url": "https://www.nintendolife.com/news/2026/12/the-simpsons-hit-and-run-is-getting-a-switch-2-remaster-in-summer-2027",
+       "published": "2026-12-11T02:35:00Z",
        "official": false
       },
       {
        "outlet": "Pure Xbox",
-       "title": "GTA 6 Online 'Sources' Share Their Estimated Timeframes For The Game's Launch",
-       "url": "https://www.purexbox.com/news/2026/12/gta-6-online-sources-share-their-estimated-timeframes-for-the-games-launch",
-       "published": "2026-12-09T22:50:00Z",
-       "official": false
-      },
-      {
-       "outlet": "Push Square",
-       "title": "GTA 6's Online Multiplayer Mode May Not Be Ready for a While",
-       "url": "https://www.pushsquare.com/news/2026/12/gta-6s-online-multiplayer-mode-may-not-be-ready-for-a-while",
-       "published": "2026-12-10T00:30:00Z",
-       "official": false
-      },
-      {
-       "outlet": "Rock Paper Shotgun",
-       "title": "GTA 6's online mode may not arrive until summer 2027 or later, report claims, which would give Rockstar a nice window to get PC folks on board beforehand",
-       "url": "https://www.rockpapershotgun.com/gta-6s-online-mode-may-not-arrive-until-summer-2027-or-later-report-claims-which-would-give-rockstar-a-nice-window-to-get-pc-folks-on-board-beforehand",
-       "published": "2026-12-10T10:47:20Z",
+       "title": "The Simpsons: Hit & Run Gets Remastered In 2027, And It's An Xbox First-Party Game",
+       "url": "https://www.purexbox.com/news/2026/12/the-simpsons-hit-and-run-gets-remastered-in-2027-and-its-an-xbox-first-party-game",
+       "published": "2026-12-11T02:36:00Z",
        "official": false
       }
      ]
     },
     {
-     "id": "8267f682171a",
-     "title": "Sony Tells Game Publishers Physical Disc Orders Will End in Late 2027",
-     "summary": "Sony notified physical game publishers that December 1, 2027, will be the final cutoff to order new PlayStation retail discs, aligning with plans to transition entirely away from physical media manufacturing by 2028.",
+     "id": "13ac660993dd",
+     "title": "Star Wars: Knights of the Old Republic Remake officially re-revealed",
+     "summary": "The KOTOR Remake was officially re-revealed for multiple platforms including PC, PS5, Xbox Series X/S, and Switch 2.",
      "importance": 4,
-     "label": "REPORTED",
+     "label": "CONFIRMED",
      "category": "Gaming",
-     "published": "2026-12-09T14:20:20Z",
-     "outlet_count": 2,
+     "published": "2026-12-11T04:05:00Z",
+     "outlet_count": 8,
      "sources": [
       {
-       "outlet": "GamesIndustry.biz",
-       "title": "Sony issues deadline for publishers to order discs for new PlayStation games",
-       "url": "https://www.gamesindustry.biz/sony-issues-deadline-for-publishers-to-order-discs-for-new-playstation-games",
-       "published": "2026-12-09T14:20:20Z",
+       "outlet": "Gematsu",
+       "title": "Star Wars: Knights of the Old Republic Remake re-revealed for PS5, Xbox Series, Switch 2, and PC",
+       "url": "https://www.gematsu.com/2026/12/star-wars-knights-of-the-old-republic-remake-re-revealed-for-ps5-xbox-series-switch-2-and-pc",
+       "published": "2026-12-11T03:57:08Z",
        "official": false
       },
       {
        "outlet": "VGC",
-       "title": "Sony gives game publishers their final deadline date for ordering new PlayStation game discs",
-       "url": "https://www.videogameschronicle.com/news/sony-gives-game-publishers-their-final-deadline-date-for-ordering-new-playstation-game-discs/",
-       "published": "2026-12-09T10:11:49Z",
-       "official": false
-      }
-     ]
-    },
-    {
-     "id": "ad1b64d085d3",
-     "title": "Ska Studios Announces 2D Soulslike Sequel Salt and Sacrilege",
-     "summary": "Ska Studios announced Salt and Sacrilege, the third installment in its dark fantasy action-platformer franchise, scheduled for release next year on PS5, Xbox Series, Switch 2, and PC.",
-     "importance": 3,
-     "label": "CONFIRMED",
-     "category": "Gaming",
-     "published": "2026-12-09T20:00:32Z",
-     "outlet_count": 2,
-     "sources": [
-      {
-       "outlet": "PlayStation Blog",
-       "title": "Salt and Sacrilege announced, coming to PS5 next year",
-       "url": "https://blog.playstation.com/2026/12/09/salt-and-sacrilege-announced-coming-to-ps5-next-year/",
-       "published": "2026-12-09T20:00:32Z",
-       "official": true
-      },
-      {
-       "outlet": "Gematsu",
-       "title": "Salt and Sacrilege announced for PS5, Xbox Series, Switch 2, Switch, and PC",
-       "url": "https://www.gematsu.com/2026/12/salt-and-sacrilege-announced-for-ps5-xbox-series-switch-2-switch-and-pc",
-       "published": "2026-12-09T17:57:10Z",
-       "official": false
-      }
-     ]
-    },
-    {
-     "id": "a8d761dece04",
-     "title": "Nvidia Releases Reflex 2 Latency-Reduction Tech with The Finals",
-     "summary": "Nvidia officially launched Reflex 2 featuring new Frame Warp technology, rolling out driver support for all RTX graphics cards with multiplayer shooter The Finals as its debut title.",
-     "importance": 3,
-     "label": "REPORTED",
-     "category": "Gaming",
-     "published": "2026-12-10T10:57:33Z",
-     "outlet_count": 2,
-     "sources": [
-      {
-       "outlet": "Steam News",
-       "title": "NVIDIA Reflex 2 released with THE FINALS as the first supported game",
-       "url": "https://store.steampowered.com/news/group/4218320/view/737064457493020909",
-       "published": "2026-12-10T10:57:33Z",
-       "official": false
-      },
-      {
-       "outlet": "Tom Warren",
-       "title": "Nvidia is finally releasing Reflex 2 today, nearly two years after originally announcing it. The new Frame Warp technology is now available in The Finals, and for all RTX GPUs. Details",
-       "url": "https://www.theverge.com/news/1052753/nvidia-reflex-2-release-date-the-finals",
-       "published": "2026-12-10T10:02:15Z",
-       "official": false
-      }
-     ]
-    },
-    {
-     "id": "cbbf0e0c7b6a",
-     "title": "Astro Bot Headlines PlayStation Plus Game Catalog for December",
-     "summary": "Sony confirmed its December PlayStation Plus Extra and Premium lineup, adding Astro Bot, Mass Effect Legendary Edition, and Dynasty Warriors: Origins to the catalog.",
-     "importance": 2,
-     "label": "CONFIRMED",
-     "category": "Gaming",
-     "published": "2026-12-09T18:00:27Z",
-     "outlet_count": 4,
-     "sources": [
-      {
-       "outlet": "PlayStation Blog",
-       "title": "PlayStation Plus Game Catalog for December: Astro Bot, Mass Effect Legendary Edition, Dynasty Warriors: Origins and more",
-       "url": "https://blog.playstation.com/2026/12/09/playstation-plus-game-catalog-for-december-astro-bot-mass-effect-legendary-edition-dynasty-warriors-origins-and-more/",
-       "published": "2026-12-09T16:30:34Z",
-       "official": true
-      },
-      {
-       "outlet": "Push Square",
-       "title": "9 PS Plus Extra, Premium Games for December 2026 Announced",
-       "url": "https://www.pushsquare.com/news/2026/12/9-ps-plus-extra-premium-games-for-december-2026-announced",
-       "published": "2026-12-09T16:30:00Z",
+       "title": "Star Wars KOTOR remake trailer leaks ahead of The Game Awards, appears to be coming to Xbox Game Pass",
+       "url": "https://www.videogameschronicle.com/news/star-wars-kotor-remake-trailer-leaks-ahead-of-the-game-awards-appears-to-be-coming-to-xbox-game-pass/",
+       "published": "2026-12-10T10:14:17Z",
        "official": false
       },
       {
        "outlet": "Eurogamer",
-       "title": "Here are our PS Plus Premium and Extra games for December",
-       "url": "https://www.eurogamer.net/playstation-plus-december-2026-games",
-       "published": "2026-12-09T17:45:40Z",
+       "title": "Star Wars KOTOR Remake re-reveal leaked by the Microsoft Store - screenshots, trailer and all",
+       "url": "https://www.eurogamer.net/star-wars-kotor-remake-leaked-microsoft-store-trailer-screenshots",
+       "published": "2026-12-10T11:04:20Z",
+       "official": false
+      },
+      {
+       "outlet": "Push Square",
+       "title": "Star Wars: Knights of the Old Republic Remake Returns as a Multiplatform Game in New Trailer",
+       "url": "https://www.pushsquare.com/news/2026/12/star-wars-knights-of-the-old-republic-remake-returns-as-a-multiplatform-game-in-new-trailer",
+       "published": "2026-12-11T03:05:00Z",
+       "official": false
+      },
+      {
+       "outlet": "Insider Gaming",
+       "title": "KOTOR Remake Trailer Revealed at The Game Awards Following Leak",
+       "url": "https://insider-gaming.com/kotor-remake-trailer-the-game-awards/",
+       "published": "2026-12-11T03:57:46Z",
+       "official": false
+      },
+      {
+       "outlet": "Tom Warren",
+       "title": "it's official, Star Wars: Knights of the Old Republic remake is no longer a PlayStation exclusive and it's now coming to PS5, Switch 2, Xbox Series S / X, PC, and Game Pass",
+       "url": "https://bsky.app/profile/tomwarren.co.uk/post/3n4eizrpvg226",
+       "published": "2026-12-11T04:01:34Z",
+       "official": false
+      },
+      {
+       "outlet": "IGN",
+       "title": "Star Wars: Knights of the Old Republic Remake Officially Revealed With New Trailer",
+       "url": "https://www.ign.com/articles/star-wars-knights-of-the-old-republic-remake-officially-revealed-with-new-trailer",
+       "published": "2026-12-11T04:03:07Z",
+       "official": false
+      },
+      {
+       "outlet": "Nintendo Life",
+       "title": "Star Wars: Knights Of The Old Republic Remake Revitalises Classic RPG For Switch 2",
+       "url": "https://www.nintendolife.com/news/2026/12/star-wars-knights-of-the-old-republic-remake-revitalises-classic-rpg-for-switch-2",
+       "published": "2026-12-11T04:05:00Z",
        "official": false
       }
      ]
     },
     {
-     "id": "3275c759457d",
-     "title": "Tencent Injects Additional Half-Billion Dollars into Ubisoft Following Layoffs",
-     "summary": "Ubisoft secured an additional $500 million cash investment from Chinese tech giant Tencent amid mounting quarterly losses and wide-ranging workforce reductions throughout 2026.",
-     "importance": 3,
-     "label": "REPORTED",
+     "id": "3e4466980c16",
+     "title": "Spyro: A Realm Beyond launches in April 2027",
+     "summary": "An open-world sequel titled Spyro: A Realm Beyond was announced for an April 2, 2027 release across major platforms.",
+     "importance": 4,
+     "label": "CONFIRMED",
      "category": "Gaming",
-     "published": "2026-12-10T10:52:36Z",
-     "outlet_count": 1,
+     "published": "2026-12-11T04:25:09Z",
+     "outlet_count": 7,
      "sources": [
       {
+       "outlet": "Gematsu",
+       "title": "Spyro: A Realm Beyond launches April 2, 2027",
+       "url": "https://www.gematsu.com/2026/12/spyro-a-realm-beyond-launches-april-2-2027",
+       "published": "2026-12-11T02:55:39Z",
+       "official": false
+      },
+      {
+       "outlet": "Xbox Wire",
+       "title": "Spyro: A Realm Beyond Arrives April 2, 2027- Here’s How It Became a True Open World Game for the First Time",
+       "url": "https://news.xbox.com/en-us/2026/12/10/spyro-a-realm-beyond-arrives-april-2-2027/",
+       "published": "2026-12-11T02:55:00Z",
+       "official": true
+      },
+      {
+       "outlet": "Push Square",
+       "title": "Spyro: A Realm Beyond Will Be Delightful When It Launches in April on PS5",
+       "url": "https://www.pushsquare.com/news/2026/12/spyro-a-realm-beyond-will-be-delightful-when-it-launches-in-april-on-ps5",
+       "published": "2026-12-11T02:40:00Z",
+       "official": false
+      },
+      {
+       "outlet": "Eurogamer",
+       "title": "Spyro: A Realm Beyond is an open world sequel, launches April 2027, includes 'chonky Spyro' skin for anyone that pre-orders",
+       "url": "https://www.eurogamer.net/spyro-realm-reborn-reveal-game-awards-release-date",
+       "published": "2026-12-11T02:56:10Z",
+       "official": false
+      },
+      {
+       "outlet": "Nintendo Life",
+       "title": "Spyro: A Realm Beyond Takes Flight On Switch 2 In April 2027",
+       "url": "https://www.nintendolife.com/news/2026/12/spyro-a-realm-beyond-takes-flight-on-switch-2-in-april-2027",
+       "published": "2026-12-11T03:00:00Z",
+       "official": false
+      },
+      {
+       "outlet": "Pure Xbox",
+       "title": "Spyro: A Realm Beyond Receives April 2027 Release Date For Xbox Game Pass",
+       "url": "https://www.purexbox.com/news/2026/12/spyro-a-realm-beyond-receives-april-2027-release-date-for-xbox-game-pass",
+       "published": "2026-12-11T03:04:00Z",
+       "official": false
+      },
+      {
+       "outlet": "Wario64",
+       "title": "Spyro: A Realm Beyond (Switch 2/PS5/XSX) up for preorder on Amazon ($59.99)",
+       "url": "https://link.amazon/B0gEWTgKI",
+       "published": "2026-12-11T04:25:09Z",
+       "official": false
+      }
+     ]
+    },
+    {
+     "id": "ef5ac53028a2",
+     "title": "BioShock Memento Mori and original remake revealed",
+     "summary": "The next entry in the BioShock series, titled Memento Mori, was revealed alongside a remake of the original title.",
+     "importance": 4,
+     "label": "CONFIRMED",
+     "category": "Gaming",
+     "published": "2026-12-11T01:48:01Z",
+     "outlet_count": 3,
+     "sources": [
+      {
+       "outlet": "Xbox Wire",
+       "title": "BioShock Memento Mori and BioShock (2028) Revealed",
+       "url": "https://news.xbox.com/en-us/2026/12/10/bioshock-memento-mori-and-bioshock-2028-revealed/",
+       "published": "2026-12-11T01:48:01Z",
+       "official": true
+      },
+      {
+       "outlet": "Pure Xbox",
+       "title": "'BioShock Memento Mori' And Original BioShock Remake Coming To Xbox",
+       "url": "https://www.purexbox.com/news/2026/12/bioshock-memento-mori-and-original-bioshock-remake-coming-to-xbox",
+       "published": "2026-12-11T01:15:00Z",
+       "official": false
+      },
+      {
+       "outlet": "The Verge",
+       "title": "The next BioShock is a new shooter called Memento Mori",
+       "url": "https://www.theverge.com/games/1054313/bioshock-memento-mori-remake",
+       "published": "2026-12-11T01:29:29Z",
+       "official": false
+      }
+     ]
+    },
+    {
+     "id": "e98e9d11b0e6",
+     "title": "It Takes Another Two announced for a 2028 release",
+     "summary": "Hazelight Studios and EA unveiled It Takes Another Two, the sequel to It Takes Two, targeting a 2028 release.",
+     "importance": 4,
+     "label": "REPORTED",
+     "category": "Gaming",
+     "published": "2026-12-11T03:13:25Z",
+     "outlet_count": 6,
+     "sources": [
+      {
+       "outlet": "Insider Gaming",
+       "title": "It Takes Another Two Announced for 2028 by Hazelight",
+       "url": "https://insider-gaming.com/it-takes-two-sequel-it-takes-another-two-2028/",
+       "published": "2026-12-11T03:13:25Z",
+       "official": false
+      },
+      {
+       "outlet": "Push Square",
+       "title": "It Takes Another Two in the Next PS5 Co-Op Adventure from Hazelight Studios",
+       "url": "https://www.pushsquare.com/news/2026/12/it-takes-another-two-in-the-next-ps5-co-op-adventure-from-hazelight-studios",
+       "published": "2026-12-11T02:30:00Z",
+       "official": false
+      },
+      {
+       "outlet": "Gematsu",
+       "title": "It Takes Another Two announced for PS5, Xbox Series, Switch 2, and PC",
+       "url": "https://www.gematsu.com/2026/12/it-takes-another-two-announced-for-ps5-xbox-series-switch-2-and-pc",
+       "published": "2026-12-11T02:39:53Z",
+       "official": false
+      },
+      {
+       "outlet": "IGN",
+       "title": "It Takes Another Two Announced by Hazelight, Releasing in 2028",
+       "url": "https://www.ign.com/articles/it-takes-another-two-announced-by-hazelight-releasing-in-2028",
+       "published": "2026-12-11T02:46:13Z",
+       "official": false
+      },
+      {
        "outlet": "Kotaku",
-       "title": "Ubisoft Takes Another Half-Billion Dollar Bailout From Tencent, Despite Mass Layoffs",
-       "url": "https://kotaku.com/ubisoft-debt-bailout-tencent-vantage-studio-assassins-creed-far-cry-2001007015",
-       "published": "2026-12-10T10:52:36Z",
+       "title": "Josef Fares Announces It Takes Two Sequel And Calls It ‘Next-Level Sh*t!’",
+       "url": "https://kotaku.com/josef-fares-announces-it-takes-two-sequel-and-calls-it-next-level-sht-2001007303",
+       "published": "2026-12-11T02:47:26Z",
+       "official": false
+      },
+      {
+       "outlet": "PC Gamer",
+       "title": "Josef Fares drops a couple F-bombs, announces It Takes Two sequel",
+       "url": "https://www.pcgamer.com/games/puzzle/josef-fares-drops-a-couple-f-bombs-announces-it-takes-two-sequel/",
+       "published": "2026-12-11T03:12:07Z",
+       "official": false
+      }
+     ]
+    },
+    {
+     "id": "2e9d15edc822",
+     "title": "FromSoftware announces Armored Core: Prisoner's Vigil",
+     "summary": "FromSoftware revealed its next single-player title, Armored Core: Prisoner's Vigil, set to arrive in 2027.",
+     "importance": 4,
+     "label": "REPORTED",
+     "category": "Gaming",
+     "published": "2026-12-11T03:33:36Z",
+     "outlet_count": 5,
+     "sources": [
+      {
+       "outlet": "Push Square",
+       "title": "Armored Core: Prisoner's Vigil Is the Next FromSoftware Game on PS5",
+       "url": "https://www.pushsquare.com/news/2026/12/armored-core-prisoners-vigil-is-the-next-fromsoftware-game-on-ps5",
+       "published": "2026-12-11T02:50:00Z",
+       "official": false
+      },
+      {
+       "outlet": "Gematsu",
+       "title": "Armored Core: Prisoner’s Vigil announced for PS5, Xbox Series, and PC",
+       "url": "https://www.gematsu.com/2026/12/armored-core-prisoners-vigil-announced-for-ps5-xbox-series-and-pc",
+       "published": "2026-12-11T03:22:15Z",
+       "official": false
+      },
+      {
+       "outlet": "Eurogamer",
+       "title": "Armored Core Prisoner's Vigil is FromSoftware's next single-player title, coming 2027",
+       "url": "https://www.eurogamer.net/armored-core-prisoners-vigil-fromsoftware-the-game-awards-2026",
+       "published": "2026-12-11T03:31:20Z",
+       "official": false
+      },
+      {
+       "outlet": "Insider Gaming",
+       "title": "Armored Core: Prisoner’s Vigil Revealed at The Game Awards 2026, Launching in 2027",
+       "url": "https://insider-gaming.com/armored-core-prisoners-vigil-revealed-game-awards-2026/",
+       "published": "2026-12-11T03:31:58Z",
+       "official": false
+      },
+      {
+       "outlet": "IGN",
+       "title": "FromSoftware's Armored Core Prisoner's Vigil Gets 2027 Release Window",
+       "url": "https://www.ign.com/articles/fromsoftwares-armored-core-prisoners-vigil-gets-2027-release-window",
+       "published": "2026-12-11T03:33:36Z",
+       "official": false
+      }
+     ]
+    },
+    {
+     "id": "534394091a67",
+     "title": "God of War Laufey story trailer showcases 2027 launch",
+     "summary": "PlayStation showcased a story trailer for God of War Laufey, detailing Faye's adventure ahead of its May 20, 2027 release.",
+     "importance": 4,
+     "label": "CONFIRMED",
+     "category": "Gaming",
+     "published": "2026-12-11T02:22:13Z",
+     "outlet_count": 4,
+     "sources": [
+      {
+       "outlet": "PlayStation Blog",
+       "title": "God of War Laufey’s new Story Trailer showcases Faye’s deadly magic",
+       "url": "https://blog.playstation.com/2026/12/10/god-of-war-laufeys-new-story-trailer-showcases-fayes-deadly-magic/",
+       "published": "2026-12-11T02:22:13Z",
+       "official": true
+      },
+      {
+       "outlet": "Push Square",
+       "title": "God of War Laufey Looks Absolutely Stunning in Brand New PS5 Gameplay Trailer",
+       "url": "https://www.pushsquare.com/news/2026/12/god-of-war-laufey-looks-absolutely-stunning-in-brand-new-ps5-gameplay-trailer",
+       "published": "2026-12-11T02:15:00Z",
+       "official": false
+      },
+      {
+       "outlet": "Gematsu",
+       "title": "God of War Laufey ‘Story’ trailer",
+       "url": "https://www.gematsu.com/2026/12/god-of-war-laufey-story-trailer",
+       "published": "2026-12-11T02:19:12Z",
+       "official": false
+      },
+      {
+       "outlet": "Tom Warren",
+       "title": "God of War Laufey looks incredible",
+       "url": "https://www.youtube.com/watch?v=wtjGNj3tBtg",
+       "published": "2026-12-11T02:22:02Z",
        "official": false
       }
      ]
@@ -1048,238 +1307,172 @@
    "name": "US",
    "stories": [
     {
-     "id": "83ffa5e0973f",
-     "title": "Federal Reserve Hikes Interest Rates by 0.25%, Defying Pressure from Trump",
-     "summary": "The Federal Reserve voted unanimously to raise the federal funds rate by a quarter percentage point, signaling two further rate increases in 2027 and triggering public rebukes from President Donald Trump.",
+     "id": "b98c21316947",
+     "title": "Singer-songwriter Don McLean dies at 81",
+     "summary": "American musician Don McLean, best known for his iconic 1970s song 'American Pie', has passed away in California at the age of 81.",
      "importance": 4,
      "label": "REPORTED",
      "category": "US",
-     "published": "2026-12-10T05:32:58Z",
+     "published": "2026-12-11T03:00:26Z",
      "outlet_count": 10,
      "sources": [
       {
-       "outlet": "Vox",
-       "title": "How the Fed’s interest rate hike affects you",
-       "url": "https://www.vox.com/today-explained-newsletter/513655/dec-2026-interest-rate-hike",
-       "published": "2026-12-09T22:00:00Z",
+       "outlet": "NBC News",
+       "title": "Singer-songwriter Don McLean dies at 81",
+       "url": "https://www.nbcnews.com/nightly-news/video/singer-songwriter-don-mclean-dies-at-81-275075141963",
+       "published": "2026-12-11T01:15:49Z",
        "official": false
       },
       {
-       "outlet": "NPR News",
-       "title": "The Federal Reserve raises key interest rate despite pressure from Trump to cut",
-       "url": "https://www.npr.org/2026/12/09/nx-s1-6068232/federal-reserve-trump-interest-rate-inflation",
-       "published": "2026-12-09T19:05:41Z",
-       "official": false
-      },
-      {
-       "outlet": "The American Conservative",
-       "title": "Fed Hikes Rates a Quarter Point",
-       "url": "https://www.theamericanconservative.com/fed-hikes-rates-a-quarter-point/",
-       "published": "2026-12-09T20:05:00Z",
-       "official": false
-      },
-      {
-       "outlet": "Foreign Policy",
-       "title": "Fed Hikes Rates—and Signals More to Come",
-       "url": "https://foreignpolicy.com/2026/12/09/federal-reserve-raises-interest-rates-trump-kevin-warsh-inflation/",
-       "published": "2026-12-09T20:38:59Z",
-       "official": false
-      },
-      {
-       "outlet": "Axios",
-       "title": "Fed raises rates, sees more to come in '27",
-       "url": "https://www.axios.com/2026/12/09/fed-rates-warsh-trump",
-       "published": "2026-12-09T21:45:42Z",
-       "official": false
-      },
-      {
-       "outlet": "The Wall Street Journal",
-       "title": "The Working Man’s Interest Rate Hike",
-       "url": "https://www.wsj.com/opinion/kevin-warsh-federal-reserve-interest-rates-081b2e5a?mod=rss_usnews",
-       "published": "2026-12-09T22:49:00Z",
-       "official": false
-      },
-      {
-       "outlet": "PBS NewsHour",
-       "title": "Why the Fed raised interest rates despite White House pressure",
-       "url": "https://www.pbs.org/newshour/show/why-the-fed-raised-interest-rates-despite-white-house-pressure",
-       "published": "2026-12-09T23:55:22Z",
-       "official": false
-      },
-      {
-       "outlet": "Deutsche Welle (Germany)",
-       "title": "Trump lashes out at Fed after US interest rate hike",
-       "url": "https://www.dw.com/en/trump-lashes-out-at-fed-after-us-interest-rate-hike/a-80185881?maca=en-rss-en-all-1573-rdf",
-       "published": "2026-12-10T00:39:00Z",
-       "official": false
-      },
-      {
-       "outlet": "CBS News",
-       "title": "Fed raises rates despite Trump's push for cuts",
-       "url": "https://www.cbsnews.com/news/fomc-meeting-fed-interest-rate-decision-december-2026/",
-       "published": "2026-12-10T01:27:54Z",
-       "official": false
-      },
-      {
-       "outlet": "The Copenhagen Post (Denmark)",
-       "title": "Trump criticizes Federal Reserve over interest rate hike and renews calls for cuts",
-       "url": "https://cphpost.dk/2026-12-10/global/trump-criticizes-federal-reserve-over-interest-rate-hike-and-renews-calls-for-cuts/",
-       "published": "2026-12-10T05:32:58Z",
-       "official": false
-      }
-     ]
-    },
-    {
-     "id": "f47a17970951",
-     "title": "House Passes Stopgap Spending Bill Alongside Lawmaker Stock Purchase Ban",
-     "summary": "The House of Representatives passed emergency spending legislation to avert a government shutdown while attaching an amendment barring federal officials and lawmakers from purchasing public stocks.",
-     "importance": 4,
-     "label": "REPORTED",
-     "category": "US",
-     "published": "2026-12-10T09:29:39Z",
-     "outlet_count": 10,
-     "sources": [
-      {
-       "outlet": "NPR Politics",
-       "title": "House passes bill that would ban lawmakers from buying stocks",
-       "url": "https://www.npr.org/2026/12/09/nx-s1-6070728/congress-stock-trading-ban",
-       "published": "2026-12-10T02:07:07Z",
-       "official": false
-      },
-      {
-       "outlet": "Axios",
-       "title": "House passes bill to avert government shutdown",
-       "url": "https://www.axios.com/2026/12/09/government-shutdown-house-vote-spending-bill",
-       "published": "2026-12-09T18:40:03Z",
-       "official": false
-      },
-      {
-       "outlet": "The Daily Wire",
-       "title": "House Passes Stock-Buying Ban For Lawmakers",
-       "url": "https://www.dailywire.com/news/house-passes-stock-buying-ban-for-lawmakers-a-day-after-pelosi-says-bye",
-       "published": "2026-12-09T19:22:44Z",
+       "outlet": "RTÉ News (Ireland)",
+       "title": "Don McLean, American Pie singer, dies aged 81",
+       "url": "https://www.rte.ie/entertainment/2026/1210/1602531-don-mclean-american-pie-singer-dies-at-81/",
+       "published": "2026-12-10T21:37:13Z",
        "official": false
       },
       {
        "outlet": "The Daily Caller",
-       "title": "House Passes Bill Restricting Lawmakers From Purchasing New Stock",
-       "url": "https://dailycaller.com/2026/12/09/house-bryan-steil-stock-trading-restriction",
-       "published": "2026-12-09T22:56:51Z",
+       "title": "Music Legend Don McLean Dead At 81",
+       "url": "https://dailycaller.com/2026/12/10/music-legend-don-mclean-dead-81-grammy-american-pie-vincent-cardiac-arrest-obituary",
+       "published": "2026-12-10T22:00:34Z",
        "official": false
       },
       {
-       "outlet": "The Guardian",
-       "title": "US House approves stopgap funding measure to avert government shutdown",
-       "url": "https://www.theguardian.com/us-news/2026/dec/09/house-government-funding-bill",
-       "published": "2026-12-10T00:46:09Z",
-       "official": false,
-       "also": [
-        {
-         "title": "House passes bill to limit stock trading by top government officials",
-         "url": "https://www.theguardian.com/us-news/2026/dec/09/house-stock-trading-restrictions-government-officials",
-         "published": "2026-12-10T00:22:09Z"
-        }
-       ]
-      },
-      {
-       "outlet": "The Washington Post",
-       "title": "House votes to ban lawmakers and top federal officials from buying stocks while in office",
-       "url": "https://www.washingtonpost.com/politics/2026/12/09/house-passes-bill-banning-stock-trading-all-branches-government/",
-       "published": "2026-12-10T00:32:04Z",
+       "outlet": "BBC News",
+       "title": "Looking back at the career of American Pie singer Don McLean",
+       "url": "https://www.bbc.co.uk/news/videos/c95y1zjd23r0o?at_medium=RSS&at_campaign=rss",
+       "published": "2026-12-10T22:16:10Z",
        "official": false
       },
       {
-       "outlet": "New York Times",
-       "title": "House Passes Bill Limiting Stock Trades Across the Government",
-       "url": "https://www.nytimes.com/2026/12/09/us/politics/house-stock-trading-government-officials.html",
-       "published": "2026-12-10T01:22:59Z",
+       "outlet": "TheBlaze",
+       "title": "Legendary 'American Pie' singer-songwriter Don McLean dies at age 81",
+       "url": "https://www.theblaze.com/news/don-mclean-american-pie-death",
+       "published": "2026-12-10T23:00:00Z",
+       "official": false
+      },
+      {
+       "outlet": "TheJournal.ie (Ireland)",
+       "title": "Don McLean, singer-songwriter behind hits American Pie and Vincent, has died aged 81",
+       "url": "https://www.thejournal.ie/us-singer-songwriter-don-mclean-dies-aged-81-7254977-Dec2026/",
+       "published": "2026-12-10T23:00:00Z",
        "official": false
       },
       {
        "outlet": "CNA (Singapore)",
-       "title": "US House passes ban on government officials buying stocks",
-       "url": "https://www.channelnewsasia.com/world/us-house-passes-ban-government-officials-buying-stocks-6660316",
-       "published": "2026-12-10T05:41:12Z",
+       "title": "Bye bye, American Pie: Singer Don McLean has died",
+       "url": "https://www.channelnewsasia.com/lifestyle/entertainment/don-mclean-american-pie-vincent-dead-6709076",
+       "published": "2026-12-11T00:06:10Z",
+       "official": false
+      },
+      {
+       "outlet": "Deutsche Welle (Germany)",
+       "title": "'American Pie' singer-songwriter Don McLean dies at 81",
+       "url": "https://www.dw.com/en/american-pie-singer-songwriter-don-mclean-dies-at-81/a-80195650?maca=en-rss-en-all-1573-rdf",
+       "published": "2026-12-11T00:44:00Z",
        "official": false
       },
       {
        "outlet": "CBS News",
-       "title": "House passes bill to avoid shutdown as broader Senate deal stalls",
-       "url": "https://www.cbsnews.com/news/government-shutdown-house-vote-continuing-resolution-march-19/",
-       "published": "2026-12-10T05:45:35Z",
-       "official": false
+       "title": "Don McLean, \"American Pie\" singer, dies at 81",
+       "url": "https://www.cbsnews.com/news/don-mclean-american-pie-singer-dies-age-81/",
+       "published": "2026-12-11T01:09:24Z",
+       "official": false,
+       "also": [
+        {
+         "title": "From the archives: Don McLean on \"American Pie\" and what's behind the song (2017)",
+         "url": "https://www.cbsnews.com/video/from-archives-don-mclean-american-pie-whats-behind-song-2017/",
+         "published": "2026-12-11T01:09:00Z"
+        }
+       ]
       },
       {
-       "outlet": "Yahoo News",
-       "title": "House passes bill to limit stock trading by lawmakers, including Trump. But time is short.",
-       "url": "https://finance.yahoo.com/markets/article/house-passes-bill-to-limit-washington-officials-stock-trading-time-is-running-out-for-the-senate-to-act-235746822.html",
-       "published": "2026-12-10T09:29:39Z",
+       "outlet": "Tagesschau (Germany)",
+       "title": "'American Pie' singer Don McLean dies at 81",
+       "url": "https://www.tagesschau.de/kultur/tod-don-mclean-100.html",
+       "published": "2026-12-11T03:00:26Z",
+       "translated_from": "de",
+       "original_title": "\"American Pie\"-Sänger Don McLean mit 81 Jahren gestorben",
        "official": false
       }
      ]
     },
     {
-     "id": "e757732f9aa8",
-     "title": "Education Department Revokes ABA's Authority to Accredit Law Schools",
-     "summary": "The Department of Education stripped the American Bar Association of its role accrediting law schools nationwide, citing deficiencies in independence within its accrediting council.",
+     "id": "54533819aee0",
+     "title": "Zaire Wade indicted on attempted murder charges",
+     "summary": "A Los Angeles grand jury indicted Zaire Wade, son of former NBA player Dwyane Wade, on attempted murder and related domestic charges.",
      "importance": 3,
      "label": "REPORTED",
      "category": "US",
-     "published": "2026-12-10T02:24:46Z",
-     "outlet_count": 5,
+     "published": "2026-12-11T04:46:22Z",
+     "outlet_count": 4,
      "sources": [
       {
-       "outlet": "The Wall Street Journal",
-       "title": "American Bar Association Stripped of Ability to Accredit Law Schools",
-       "url": "https://www.wsj.com/us-news/education/american-bar-association-stripped-of-ability-to-accredit-law-schools-7b13da4f?mod=rss_usnews",
-       "published": "2026-12-10T01:29:00Z",
+       "outlet": "CBS News",
+       "title": "Zaire Wade, son of Dwyane Wade, indicted on attempted murder",
+       "url": "https://www.cbsnews.com/news/dwyane-wade-zaire-wade-indicted-attempted-murder-la-county/",
+       "published": "2026-12-11T04:46:22Z",
+       "official": false
+      },
+      {
+       "outlet": "Yahoo News",
+       "title": "Dwyane Wade's son, Zaire Wade, indicted on attempted murder charge",
+       "url": "https://www.usatoday.com/story/sports/nba/2026/12/10/zaire-wade-attempted-murder-charges-dwyane-wade/93183166007/",
+       "published": "2026-12-11T01:10:13Z",
        "official": false
       },
       {
        "outlet": "The Guardian",
-       "title": "Trump administration removes American Bar Association as official accreditor of law schools",
-       "url": "https://www.theguardian.com/us-news/2026/dec/09/trump-administration-american-bar-association-law-school-accreditor",
-       "published": "2026-12-10T00:53:20Z",
+       "title": "NBA star Dwyane Wade’s eldest son charged with attempted murder and animal cruelty",
+       "url": "https://www.theguardian.com/us-news/2026/dec/10/zaire-wade-attempted-murder-animal-cruelty-charge",
+       "published": "2026-12-11T02:44:46Z",
        "official": false
       },
       {
-       "outlet": "Yahoo News",
-       "title": "Education Dept. strips American Bar Association of its role in accrediting law schools",
-       "url": "https://www.yahoo.com/news/politics/articles/american-bar-association-stripped-ability-213535107.html",
-       "published": "2026-12-10T01:31:57Z",
-       "official": false
-      },
-      {
-       "outlet": "Courthouse News Service",
-       "title": "Trump administration revokes American Bar Association’s accreditation power",
-       "url": "https://www.courthousenews.com/trump-administration-revokes-american-bar-associations-accreditation-power/",
-       "published": "2026-12-10T02:21:43Z",
-       "official": false
-      },
-      {
-       "outlet": "Washington Examiner",
-       "title": "Education Department strips American Bar Association of law school accrediting role",
-       "url": "https://www.washingtonexaminer.com/policy/education/4829134/education-department-aba-law-school-accrediting/",
-       "published": "2026-12-10T02:24:46Z",
+       "outlet": "The Straits Times",
+       "title": "Ex-NBA star Dwyane Wade’s son charged with attempted murder and animal cruelty in California",
+       "url": "https://www.straitstimes.com/world/united-states/ex-nba-star-dwyane-wades-son-charged-with-attempted-murder-and-animal-cruelty-in-california",
+       "published": "2026-12-11T04:36:00Z",
        "official": false
       }
      ]
     },
     {
-     "id": "00691f09c5e3",
-     "title": "New York City Reaches Deal on Delivery Protection Act for Amazon Couriers",
-     "summary": "New York City leadership agreed to legislative terms on the Delivery Protection Act, introducing binding municipal workplace regulations covering Amazon delivery subcontractors and gig drivers.",
-     "importance": 2,
+     "id": "dc38b274e778",
+     "title": "Salman Rushdie's attacker sentenced to additional ten years",
+     "summary": "Hadi Matar received an extra ten years in federal prison after being found guilty of acting on behalf of terrorist organization Hezbollah.",
+     "importance": 3,
      "label": "REPORTED",
      "category": "US",
-     "published": "2026-12-10T05:55:24Z",
-     "outlet_count": 1,
+     "published": "2026-12-11T02:23:25Z",
+     "outlet_count": 4,
      "sources": [
       {
-       "outlet": "New York Times via Techmeme",
-       "title": "NYC Mayor Zohran Mamdani and the City Council reach a deal on the Delivery Protection Act, a bill to regulate Amazon's hiring of delivery workers in the city",
-       "url": "https://www.nytimes.com/2026/12/09/nyregion/mamdani-amazon-delivery-bill-drivers.html?unlocked_article_code=1.W1E.F-Dh.GeUoXw8dhV5i&smid=url-share",
-       "published": "2026-12-10T05:55:24Z",
+       "outlet": "CBC News",
+       "title": "Salman Rushdie attacker sentenced to additional 10 years in federal prison",
+       "url": "https://www.cbc.ca/news/world/salman-rushdie-hadi-matar-sentence-federal-prison-9.7456279?cmp=rss",
+       "published": "2026-12-10T20:19:56Z",
+       "official": false
+      },
+      {
+       "outlet": "The Guardian",
+       "title": "Man who stabbed Salman Rushdie will serve extra 10 years in federal prison",
+       "url": "https://www.theguardian.com/us-news/2026/dec/10/salman-rushdie-stabbing-attacker-sentencing",
+       "published": "2026-12-10T20:06:44Z",
+       "official": false
+      },
+      {
+       "outlet": "PBS NewsHour",
+       "title": "Salman Rushdie's attacker gets 10 more years in federal prison added to sentence",
+       "url": "https://www.pbs.org/newshour/nation/salman-rushdies-attacker-gets-10-more-years-in-federal-prison-added-to-sentence",
+       "published": "2026-12-10T23:44:11Z",
+       "official": false
+      },
+      {
+       "outlet": "Al Jazeera",
+       "title": "Salman Rushdi attacker gets 10 more years for aiding Hezbollah",
+       "url": "https://www.aljazeera.com/news/2026/12/11/salman-rushdi-attacker-gets-10-more-years-for-aiding-hezbollah?traffic_source=rss",
+       "published": "2026-12-11T02:23:25Z",
        "official": false
       }
      ]
@@ -1290,93 +1483,100 @@
    "name": "World",
    "stories": [
     {
-     "id": "6d6fb1e9b0fd",
-     "title": "Colombian President De La Espriella Targeted in Fatal Drone Strike",
-     "summary": "An explosive-laden drone targeted President Abelardo De La Espriella's helicopter near its landing pad in Colombia, missing the aircraft but killing a bystander on a nearby street.",
-     "importance": 4,
-     "label": "REPORTED",
-     "category": "World",
-     "published": "2026-12-10T08:24:59Z",
-     "outlet_count": 5,
-     "sources": [
-      {
-       "outlet": "New York Times",
-       "title": "Colombia’s President Says He Was Targeted in a Drone Attack",
-       "url": "https://www.nytimes.com/2026/12/09/world/americas/colombia-president-espriella-drone-attack.html",
-       "published": "2026-12-10T08:24:59Z",
-       "official": false
-      },
-      {
-       "outlet": "CBS News",
-       "title": "Colombian president says his chopper was targeted by drone strike",
-       "url": "https://www.cbsnews.com/news/colombian-president-chopper-targeted-drone-strike-abelardo-de-la-espriella/",
-       "published": "2026-12-10T03:49:01Z",
-       "official": false
-      },
-      {
-       "outlet": "Deutsche Welle (Germany)",
-       "title": "Colombia president says he was targeted by drone strike",
-       "url": "https://www.dw.com/en/colombia-president-says-he-was-targeted-by-drone-strike/a-80186004?maca=en-rss-en-all-1573-rdf",
-       "published": "2026-12-10T04:04:00Z",
-       "official": false
-      },
-      {
-       "outlet": "CNA (Singapore)",
-       "title": "Colombia president says he was target in attack which killed one person",
-       "url": "https://www.channelnewsasia.com/world/colombia-president-says-target-drone-attack-6660026",
-       "published": "2026-12-10T05:58:21Z",
-       "official": false
-      },
-      {
-       "outlet": "BBC News",
-       "title": "Colombian president says his helicopter was targeted in drone attack that killed woman",
-       "url": "https://www.bbc.co.uk/news/articles/cmjwjg0w0d3jo?at_medium=RSS&at_campaign=rss",
-       "published": "2026-12-10T06:07:39Z",
-       "official": false
-      }
-     ]
-    },
-    {
-     "id": "5051e01ba4d7",
-     "title": "UN Court Orders Myanmar to Facilitate Rohingya Return and Pay Reparations",
-     "summary": "The International Court of Justice issued a binding ruling directing the Myanmar government to safeguard the return of displaced Rohingya refugees and pay institutional compensation for genocide.",
-     "importance": 4,
-     "label": "REPORTED",
-     "category": "World",
-     "published": "2026-12-10T10:59:21Z",
-     "outlet_count": 2,
-     "sources": [
-      {
-       "outlet": "Bloomberg",
-       "title": "Doors Close on Myanmar After Genocide Ruling",
-       "url": "https://www.bloomberg.com/news/newsletters/2026-12-10/doors-close-on-myanmar-after-genocide-ruling",
-       "published": "2026-12-10T10:59:21Z",
-       "official": false
-      },
-      {
-       "outlet": "Foreign Policy",
-       "title": "What About Myanmar’s Digital Genocide?",
-       "url": "https://foreignpolicy.com/2026/12/09/myanmar-digital-genocide-facebook-rohingya/",
-       "published": "2026-12-09T20:58:07Z",
-       "official": false
-      }
-     ]
-    },
-    {
-     "id": "5d9cb8bb6030",
-     "title": "Australian Regulator Finds Social Media Ban Failed to Deter Teen Usage",
-     "summary": "A survey conducted by Australia's eSafety Commissioner found that more children aged 10 to 15 accessed restricted social platforms like TikTok and Instagram after the national under-16 ban took effect than before.",
+     "id": "f903a46a4355",
+     "title": "Thai PM Anutin survives parliamentary no-confidence vote",
+     "summary": "Thai Prime Minister Anutin Charnvirakul comfortably survived a no-confidence vote in parliament, cementing his ruling coalition's majority.",
      "importance": 3,
      "label": "REPORTED",
      "category": "World",
-     "published": "2026-12-10T05:10:09Z",
-     "outlet_count": 1,
+     "published": "2026-12-11T04:09:27Z",
+     "outlet_count": 3,
      "sources": [
       {
-       "outlet": "Bloomberg via Techmeme",
-       "title": "Australia eSafety Commissioner survey: more children aged 10 to 15 reported accessing eight of the 10 restricted platforms after the under-16 social media ban",
-       "url": "https://www.bloomberg.com/news/articles/2026-12-10/more-australian-kids-on-instagram-tiktok-after-social-media-ban",
-       "published": "2026-12-10T05:10:09Z",
+       "outlet": "Al Jazeera",
+       "title": "Thai PM Anutin Charnvirakul survives no-confidence vote",
+       "url": "https://www.aljazeera.com/news/2026/12/11/thai-prime-minister-survives-no-confidence-vote?traffic_source=rss",
+       "published": "2026-12-11T03:25:55Z",
+       "official": false
+      },
+      {
+       "outlet": "Bloomberg",
+       "title": "Anutin Survives Thai No-Confidence Vote, First Since Polls",
+       "url": "https://www.bloomberg.com/news/articles/2026-12-11/anutin-survives-thai-no-confidence-vote-first-test-since-polls",
+       "published": "2026-12-11T03:26:13Z",
+       "official": false
+      },
+      {
+       "outlet": "South China Morning Post",
+       "title": "Thai PM Anutin wins no-confidence vote in parliament over corruption",
+       "url": "https://www.scmp.com/news/asia/southeast-asia/article/3377678/thai-pm-anutin-wins-no-confidence-vote-parliament-over-corruption",
+       "published": "2026-12-11T04:09:27Z",
+       "official": false
+      }
+     ]
+    },
+    {
+     "id": "b8573251c2aa",
+     "title": "Saudi Crown Prince cancels G20 summit plans amid regional strife",
+     "summary": "The Saudi crown prince pulled out of the upcoming G20 summit following escalating Houthi missile and drone attacks on infrastructure.",
+     "importance": 3,
+     "label": "REPORTED",
+     "category": "World",
+     "published": "2026-12-11T03:49:55Z",
+     "outlet_count": 3,
+     "sources": [
+      {
+       "outlet": "RTÉ News (Ireland)",
+       "title": "Saudi crown prince pulls out of G20 summit - report",
+       "url": "https://www.rte.ie/news/2026/1211/1602539-saudi-g20/",
+       "published": "2026-12-11T00:47:59Z",
+       "official": false
+      },
+      {
+       "outlet": "Bloomberg",
+       "title": "Saudi Crown Prince Cancels G20 Plans Amid Strife With Houthis",
+       "url": "https://www.bloomberg.com/news/articles/2026-12-11/saudi-crown-prince-cancels-g20-plans-amid-strife-with-houthis",
+       "published": "2026-12-11T00:51:05Z",
+       "official": false
+      },
+      {
+       "outlet": "The Hindu",
+       "title": "Saudi crown prince will skip G20 summit in Florida as Houthi attacks escalate",
+       "url": "https://www.thehindu.com/news/international/saudi-crown-prince-will-skip-g20-summit-in-florida-as-houthi-attacks-escalate/article71802600.ece",
+       "published": "2026-12-11T03:49:55Z",
+       "official": false
+      }
+     ]
+    },
+    {
+     "id": "60f4b308edd2",
+     "title": "Buyer of Princess Diana's 'revenge dress' revealed",
+     "summary": "The buyer who purchased Princess Diana's famous 1994 dress for $5.8 million plans to display it at a summer exhibition in Paris.",
+     "importance": 2,
+     "label": "REPORTED",
+     "category": "World",
+     "published": "2026-12-10T21:05:53Z",
+     "outlet_count": 3,
+     "sources": [
+      {
+       "outlet": "BBC News",
+       "title": "Buyer of Princess Diana's $5.8m 'revenge dress' revealed",
+       "url": "https://www.bbc.co.uk/news/articles/c3x29kng1j7vo?at_medium=RSS&at_campaign=rss",
+       "published": "2026-12-10T21:05:53Z",
+       "official": false
+      },
+      {
+       "outlet": "NPR",
+       "title": "Why Princess Diana's beloved revenge dress sold for $7.2 million",
+       "url": "https://www.npr.org/2026/12/10/nx-s1-6070767/princess-diana-revenge-dress-auction-sothebys",
+       "published": "2026-12-10T09:44:25Z",
+       "official": false
+      },
+      {
+       "outlet": "The Guardian",
+       "title": "Buyer of Diana’s ‘revenge dress’ that sold at auction for $5.8m revealed",
+       "url": "https://www.theguardian.com/uk-news/2026/dec/10/diana-revenge-dress-buyer-revealed",
+       "published": "2026-12-10T20:13:00Z",
        "official": false
       }
      ]
@@ -1387,163 +1587,59 @@
    "name": "Europe",
    "stories": [
     {
-     "id": "7caca5acd6bc",
-     "title": "European Union Reaches Deal to Establish Digital Euro Legal Framework",
-     "summary": "The EU Council and European Parliament agreed on a comprehensive legal foundation to launch a digital euro, designed to provide a sovereign retail electronic payment system and reduce European reliance on American payment card networks.",
-     "importance": 4,
-     "label": "REPORTED",
-     "category": "Europe",
-     "published": "2026-12-10T10:57:22Z",
-     "outlet_count": 4,
-     "sources": [
-      {
-       "outlet": "RTÉ News (Ireland)",
-       "title": "EU reaches deal on digital euro",
-       "url": "https://www.rte.ie/news/business/2026/1210/1602402-digital-euro/",
-       "published": "2026-12-10T07:16:57Z",
-       "official": false
-      },
-      {
-       "outlet": "RFI (France)",
-       "title": "EU agrees to create digital euro to cut reliance on US payment systems",
-       "url": "https://www.rfi.fr/en/international/20261210-eu-agrees-to-create-digital-euro-to-cut-reliance-on-us-payment-systems",
-       "published": "2026-12-10T06:37:47Z",
-       "official": false
-      },
-      {
-       "outlet": "Deutsche Welle (Germany)",
-       "title": "EU reaches key agreement on digital euro",
-       "url": "https://www.dw.com/en/eu-reaches-key-agreement-on-digital-euro/a-80187046?maca=en-rss-en-all-1573-rdf",
-       "published": "2026-12-10T09:40:00Z",
-       "official": false
-      },
-      {
-       "outlet": "The Copenhagen Post (Denmark)",
-       "title": "EU agrees legal framework for digital euro payments",
-       "url": "https://cphpost.dk/2026-12-10/news/round-up/eu-agrees-legal-framework-for-digital-euro-payments/",
-       "published": "2026-12-10T10:57:22Z",
-       "official": false
-      }
-     ]
-    },
-    {
-     "id": "8ce9cb2abaea",
-     "title": "Putin Pledges Military and Economic Reinforcements for Kaliningrad at Press Event",
-     "summary": "During his marathon televised press conference, Russian President Vladimir Putin pledged to bolster defense and industrial subsidies in the Kaliningrad exclave while answering questions regarding the Ukraine war.",
+     "id": "8fb1dfbb1705",
+     "title": "Thomas Markle Sr. pleads not guilty in child abuse material case",
+     "summary": "Meghan Markle's father pleaded not guilty in a California court to charges involving the possession of child sexual abuse material.",
      "importance": 3,
      "label": "REPORTED",
      "category": "Europe",
-     "published": "2026-12-10T10:53:30Z",
-     "outlet_count": 7,
+     "published": "2026-12-11T06:00:57Z",
+     "outlet_count": 6,
      "sources": [
       {
-       "outlet": "The Straits Times",
-       "title": "Putin takes questions on Ukraine war at annual press conference and phone-in",
-       "url": "https://www.straitstimes.com/world/europe/putin-takes-questions-on-ukraine-war-at-annual-press-conference-and-phone-in",
-       "published": "2026-12-10T10:23:37Z",
+       "outlet": "The Guardian",
+       "title": "Thomas Markle, Meghan’s father, pleads not guilty to child sexual abuse material charges",
+       "url": "https://www.theguardian.com/us-news/2026/dec/10/thomas-markle-meghan-plea",
+       "published": "2026-12-10T23:04:50Z",
        "official": false
       },
       {
-       "outlet": "France 24",
-       "title": "Putin holds annual year-end news conference amid Ukraine conflict",
-       "url": "https://www.france24.com/en/europe/20261210-putin-holds-annual-year-end-news-conference-amid-ukraine-conflict",
-       "published": "2026-12-10T01:51:28Z",
-       "official": false
-      },
-      {
-       "outlet": "Deutsche Welle (Germany)",
-       "title": "Russia's Putin responds to questions in annual press conference",
-       "url": "https://www.dw.com/en/russia-s-putin-responds-to-questions-in-annual-press-conference/a-80187081?maca=en-rss-en-all-1573-rdf",
-       "published": "2026-12-10T09:25:00Z",
-       "official": false,
-       "also": [
-        {
-         "title": "How Russia's war in Ukraine is changing life in Kaliningrad",
-         "url": "https://www.dw.com/en/how-russia-s-war-in-ukraine-is-changing-life-in-kaliningrad/a-80183619?maca=en-rss-en-all-1573-rdf",
-         "published": "2026-12-10T05:46:00Z"
-        }
-       ]
-      },
-      {
-       "outlet": "NBC News",
-       "title": "Putin boasts of nuclear might and Ukraine advances at annual press conference",
-       "url": "https://www.nbcnews.com/world/russia/russia-putin-direct-line-press-conference-ukraine-war-kremlin-rcna613650",
-       "published": "2026-12-10T07:00:40Z",
+       "outlet": "Yahoo News",
+       "title": "Thomas Markle Sr. pleads not guilty to child sexual abuse material charges",
+       "url": "https://abcnews.com/GMA/News/thomas-markle-sr-transferred-california-set-make-1st/story?id=138796127",
+       "published": "2026-12-10T23:18:21Z",
        "official": false
       },
       {
        "outlet": "New York Times",
-       "title": "As Ukraine War Weighs on Russians, Putin Holds Marathon Annual News Conference",
-       "url": "https://www.nytimes.com/2026/12/10/world/europe/putin-news-conference-russia-war.html",
-       "published": "2026-12-10T09:57:41Z",
+       "title": "Thomas Markle Sr. Pleads Not Guilty in Child Sex Abuse Material Case",
+       "url": "https://www.nytimes.com/2026/12/10/us/meghan-markle-father-child-sexual-abuse-hearing.html",
+       "published": "2026-12-10T23:43:04Z",
        "official": false
       },
-      {
-       "outlet": "The Guardian",
-       "title": "Vladimir Putin holds annual televised news conference",
-       "url": "https://www.theguardian.com/world/live/2026/dec/10/vladimir-putin-conference-russia-ukraine-europe-latest-news-updates",
-       "published": "2026-12-10T10:43:59Z",
-       "official": false
-      },
-      {
-       "outlet": "SRF News (Switzerland)",
-       "title": "War in Ukraine – Russia Seeks to Strengthen Kaliningrad Economically and Militarily",
-       "url": "https://www.srf.ch/news/international/ukraine/krieg-in-der-ukraine-russland-will-kaliningrad-wirtschaftlich-und-militaerisch-staerken",
-       "published": "2026-12-10T10:53:30Z",
-       "translated_from": "de",
-       "original_title": "Krieg in der Ukraine – Russland will Kaliningrad wirtschaftlich und militärisch stärken",
-       "official": false
-      }
-     ]
-    },
-    {
-     "id": "68b535dd6245",
-     "title": "Rubio Criticizes Zelenskyy for Questioning U.S. Diplomatic Strategy",
-     "summary": "U.S. Secretary of State Marco Rubio criticized Ukrainian President Volodymyr Zelenskyy as ungrateful following Zelenskyy's concerns over White House attendance plans at the upcoming G20 summit.",
-     "importance": 3,
-     "label": "REPORTED",
-     "category": "Europe",
-     "published": "2026-12-10T03:30:00Z",
-     "outlet_count": 3,
-     "sources": [
       {
        "outlet": "BBC News",
-       "title": "Rubio calls Ukraine's Zelensky 'ungrateful' for questioning Trump's support",
-       "url": "https://www.bbc.co.uk/news/articles/c68943jnvq82o?at_medium=RSS&at_campaign=rss",
-       "published": "2026-12-09T19:25:51Z",
+       "title": "Watch: BBC inside court as Thomas Markle pleads not guilty",
+       "url": "https://www.bbc.co.uk/news/videos/ck7v2yj681qdo?at_medium=RSS&at_campaign=rss",
+       "published": "2026-12-11T00:57:03Z",
        "official": false
       },
       {
-       "outlet": "The Kyiv Independent (Ukraine)",
-       "title": "Rubio calls Zelensky 'ungrateful' for questioning Trump's G20 snub",
-       "url": "https://kyivindependent.com/rubio-calls-zelensky-ungrateful-for-questioning-trumps-g20-snub/",
-       "published": "2026-12-09T21:19:15Z",
+       "outlet": "Le Monde (France)",
+       "title": "Charged in California, Meghan Markle's father pleads not guilty to possession of child sexual abuse material",
+       "url": "https://www.lemonde.fr/international/article/2026/12/11/inculpe-en-californie-le-pere-de-meghan-markle-plaide-non-coupable-de-detention-d-images-pedocriminelles_6820543_3210.html",
+       "published": "2026-12-11T02:28:21Z",
+       "translated_from": "fr",
+       "original_title": "Inculpé en Californie, le père de Meghan Markle plaide non coupable de détention d’images pédocriminelles",
        "official": false
       },
       {
-       "outlet": "Deutsche Welle (Germany)",
-       "title": "Ukraine: Rubio calls Zelenskyy's remarks 'ungrateful' to US",
-       "url": "https://www.dw.com/en/ukraine-rubio-calls-zelenskyy-s-remarks-ungrateful-to-us/a-80186003?maca=en-rss-en-all-1573-rdf",
-       "published": "2026-12-10T03:30:00Z",
-       "official": false
-      }
-     ]
-    },
-    {
-     "id": "6e2bc29e94be",
-     "title": "EU Prepares Regulations Restricting Automated AI Decisions in Workplace HR",
-     "summary": "EU Employment Commissioner Roxana Minzatu announced that upcoming workplace directives will mandate human oversight for employment decisions, preventing companies from delegating hiring and firing entirely to autonomous AI.",
-     "importance": 3,
-     "label": "REPORTED",
-     "category": "Europe",
-     "published": "2026-12-10T06:10:13Z",
-     "outlet_count": 1,
-     "sources": [
-      {
-       "outlet": "Financial Times via Techmeme",
-       "title": "EU Employment Commissioner Roxana Mînzatu says companies should not delegate HR processes to AI without human oversight as the EC prepares workplace AI rules",
-       "url": "https://www.ft.com/content/70a56cf2-6803-4d38-9956-6685c023752e",
-       "published": "2026-12-10T06:10:13Z",
+       "outlet": "ORF News (Austria)",
+       "title": "Duchess of Meghan's father pleads not guilty",
+       "url": "https://orf.at/stories/3450705/",
+       "published": "2026-12-11T06:00:57Z",
+       "translated_from": "de",
+       "original_title": "Herzogin Meghans Vater plädiert auf nicht schuldig",
        "official": false
       }
      ]
@@ -1554,88 +1650,40 @@
    "name": "Japan",
    "stories": [
     {
-     "id": "91cb934ebcf0",
-     "title": "Bank of Japan Poised to Raise Policy Rate to 1.5% and Signal Further Increases",
-     "summary": "The Bank of Japan is preparing to hike its benchmark interest rate to 1.5%, signaling a commitment to sustained policy normalization into 2027.",
-     "importance": 4,
-     "label": "REPORTED",
-     "category": "Japan",
-     "published": "2026-12-10T11:00:49Z",
-     "outlet_count": 1,
-     "sources": [
-      {
-       "outlet": "Nikkei Asia",
-       "title": "BOJ to raise policy rate to 1.5%, poised to continue hikes in 2027",
-       "url": "https://asia.nikkei.com/economy/bank-of-japan/boj-to-raise-policy-rate-to-1.5-poised-to-continue-hikes-in-2027",
-       "published": "2026-12-10T11:00:49Z",
-       "official": false
-      }
-     ]
-    },
-    {
-     "id": "91a5439ec1a5",
-     "title": "Honda Names 49-Year-Old Shikama as President to Speed Software Pivot",
-     "summary": "In an executive rejuvenation push, Honda appointed 49-year-old executive Shikama as president and CEO to accelerate in-house automotive software development and match Chinese EV competition.",
+     "id": "711f339789bf",
+     "title": "Nagoya District Court orders government compensation over detainee death",
+     "summary": "The court ordered the Japanese government to pay damages to the family of Wishma Sandamali, recognizing a causal link in her detention death.",
      "importance": 3,
      "label": "REPORTED",
      "category": "Japan",
-     "published": "2026-12-10T11:00:49Z",
-     "outlet_count": 2,
+     "published": "2026-12-11T05:57:15Z",
+     "outlet_count": 3,
      "sources": [
       {
-       "outlet": "Nikkei Asia",
-       "title": "Honda taps 49-year-old as new CEO to boost software, match China's speed",
-       "url": "https://asia.nikkei.com/business/automobiles/honda-taps-49-year-old-as-new-ceo-to-boost-software-match-china-s-speed",
-       "published": "2026-12-10T11:00:49Z",
+       "outlet": "NHK News (Japanese)",
+       "title": "Nagoya District Court orders government to pay damages over death of Wishma in immigration detention",
+       "url": "https://news.web.nhk/newsweb/na/nd-20261211de90133",
+       "published": "2026-12-11T05:57:00Z",
+       "translated_from": "ja",
+       "original_title": "入管収容中のウィシュマさん死亡 国に賠償命じる 名古屋地裁",
        "official": false
       },
       {
        "outlet": "Mainichi Shimbun (Japanese)",
-       "title": "Economy Plus: 49-Year-Old Shikama Becomes Honda President, Strengthening Next-Generation Vehicle Development Through Major Rejuvenation",
-       "url": "https://mainichi.jp/articles/20261210/k00/00m/020/288000c",
-       "published": "2026-12-10T10:58:32Z",
+       "title": "Nagoya District Court orders government to pay damages to Wishma's bereaved family over death in detention",
+       "url": "https://mainichi.jp/articles/20261209/k00/00m/040/332000c",
+       "published": "2026-12-11T05:46:49Z",
        "translated_from": "ja",
-       "original_title": "経済プラス:ホンダ社長に49歳の四竈氏 大幅若返りで次世代車の開発強化",
+       "original_title": "国にウィシュマさん遺族への賠償命令 収容中に死亡 名古屋地裁",
        "official": false
-      }
-     ]
-    },
-    {
-     "id": "1255927737ae",
-     "title": "Itochu Invests $600 Million in Gas Supplier Air Water",
-     "summary": "Japanese trading house Itochu agreed to acquire a $600 million stake in industrial gas specialist Air Water to bolster international supply chain operations.",
-     "importance": 2,
-     "label": "REPORTED",
-     "category": "Japan",
-     "published": "2026-12-10T11:00:49Z",
-     "outlet_count": 1,
-     "sources": [
+      },
       {
-       "outlet": "Nikkei Asia",
-       "title": "Japan industrial gas supplier Air Water to get $600m investment from Itochu",
-       "url": "https://asia.nikkei.com/business/business-deals/japan-industrial-gas-supplier-air-water-to-get-600m-investment-from-itochu",
-       "published": "2026-12-10T11:00:49Z",
-       "official": false
-      }
-     ]
-    },
-    {
-     "id": "1d1b8fbdd503",
-     "title": "Japan Weather Agency Warns of Heavy Snow Risks from Record El Niño",
-     "summary": "The Japan Meteorological Agency reported that this year's El Niño cycle has reached record atmospheric intensity, raising the likelihood of anomalous snowfall across coastal prefectures this winter.",
-     "importance": 2,
-     "label": "REPORTED",
-     "category": "Japan",
-     "published": "2026-12-10T10:53:14Z",
-     "outlet_count": 1,
-     "sources": [
-      {
-       "outlet": "NHK News (Japanese)",
-       "title": "El Niño Phenomenon Breaks Record for Greatest Intensity, Risk of Temporary Heavy Snowfall",
-       "url": "https://news.web.nhk/newsweb/na/nd-20261210de89415",
-       "published": "2026-12-10T10:53:14Z",
+       "outlet": "Asahi Shimbun (Japanese)",
+       "title": "Nagoya District Court orders government compensation over Wishma's death in detention, recognizing causal relationship",
+       "url": "http://www.asahi.com/articles/ASVD94FDPVD9OIPE003M.html?ref=rss",
+       "published": "2026-12-11T05:57:15Z",
        "translated_from": "ja",
-       "original_title": "エルニーニョ現象 過去最大の強さ更新 一時的に大雪のおそれも",
+       "original_title": "ウィシュマさん収容死、国に賠償命令 因果関係認める 名古屋地裁",
        "official": false
       }
      ]
@@ -1646,221 +1694,93 @@
    "name": "Korea",
    "stories": [
     {
-     "id": "f3089c91d63d",
-     "title": "North Korea Launches Ballistic Missile Salvo Ahead of Miami G20 Summit",
-     "summary": "North Korea fired multiple short-range ballistic missiles into the East Sea for the second consecutive day, timing the tests ahead of international leader gatherings in the United States.",
+     "id": "846d7145e221",
+     "title": "South Korean Constitutional Court convenes over chief justice's trial",
+     "summary": "The Constitutional Court held a meeting of justices to discuss proceedings for the impeachment trial of suspended Supreme Court Chief Justice Jo Hee-de.",
      "importance": 4,
      "label": "REPORTED",
      "category": "Korea",
-     "published": "2026-12-10T10:29:43Z",
-     "outlet_count": 5,
+     "published": "2026-12-11T06:09:22Z",
+     "outlet_count": 3,
      "sources": [
       {
-       "outlet": "The Japan Times",
-       "title": "North Korea fires ballistic missiles for second straight day, Seoul says",
-       "url": "https://www.japantimes.co.jp/news/2026/12/10/asia-pacific/politics/north-korea-missiles-seoul-military/",
-       "published": "2026-12-10T10:03:00Z",
+       "outlet": "The Korea Herald",
+       "title": "Constitutional Court begins impeachment proceedings for chief justice",
+       "url": "https://www.koreaherald.com/article/10966584",
+       "published": "2026-12-11T01:56:59Z",
        "official": false
-      },
-      {
-       "outlet": "Yonhap News",
-       "title": "N. Korea fires multiple short-range ballistic missiles ahead of G20 meeting",
-       "url": "https://en.yna.co.kr/view/AEN20261210009953315",
-       "published": "2026-12-10T10:29:43Z",
-       "official": false,
-       "also": [
-        {
-         "title": "N. Korea fires multiple short-range ballistic missiles ahead of G20 meeting",
-         "url": "https://en.yna.co.kr/view/AEN20261210009952315",
-         "published": "2026-12-10T10:08:24Z"
-        },
-        {
-         "title": "N. Korea fires multiple short-range missiles toward East Sea: S. Korean military",
-         "url": "https://en.yna.co.kr/view/AEN20261210009951315",
-         "published": "2026-12-10T08:25:30Z"
-        },
-        {
-         "title": "N. Korea fires multiple short-range missiles from Pyongyang area: S. Korean military",
-         "url": "https://en.yna.co.kr/view/AEN20261210011400315",
-         "published": "2026-12-10T08:03:54Z"
-        }
-       ]
       },
       {
        "outlet": "KBS World",
-       "title": "N. Korea Fires Ballistic Missiles toward East Sea for 2nd Day",
-       "url": "https://world.kbs.co.kr/service/news_view.htm?lang=e&Seq_Code=206138",
-       "published": "2026-12-10T08:42:45Z",
-       "official": false
+       "title": "Constitutional Justices Convene on Jo’s Impeachment Trial",
+       "url": "https://world.kbs.co.kr/service/news_view.htm?lang=e&Seq_Code=206150",
+       "published": "2026-12-11T02:02:01Z",
+       "official": false,
+       "also": [
+        {
+         "title": "Constitutional Court President Silent as Chief Justice Jo's Impeachment Trial Begins",
+         "url": "https://world.kbs.co.kr/service/news_view.htm?lang=e&Seq_Code=206149",
+         "published": "2026-12-11T01:22:47Z"
+        }
+       ]
       },
       {
-       "outlet": "Al Jazeera",
-       "title": "North Korea spends second day launching ballistic missiles",
-       "url": "https://www.aljazeera.com/news/2026/12/10/north-korea-spends-second-day-launching-ballistic-missiles?traffic_source=rss",
-       "published": "2026-12-10T09:20:20Z",
-       "official": false
-      },
-      {
-       "outlet": "South China Morning Post",
-       "title": "North Korea fires ballistic missiles for second straight day: Seoul",
-       "url": "https://www.scmp.com/news/asia/east-asia/article/3377595/north-korea-fires-ballistic-missiles-second-straight-day-seoul",
-       "published": "2026-12-10T09:27:22Z",
+       "outlet": "The Korea Times",
+       "title": "Constitutional Court convenes meeting of justices over chief justice's impeachment trial",
+       "url": "https://www.koreatimes.co.kr/southkorea/law-crime/20261211/constitutional-court-convenes-meeting-of-justices-over-chief-justices-impeachment-trial?utm_source=rss",
+       "published": "2026-12-11T06:09:22Z",
        "official": false
       }
      ]
     },
     {
-     "id": "1c9fc53e04c7",
-     "title": "South Korea Approves 10-Year Exam Ban for Students Using AI to Cheat",
-     "summary": "The National Assembly passed legislation barring individuals caught cheating on national college entrance examinations—including using generative AI tools—from retaking the test for 10 years.",
+     "id": "5d098243e73e",
+     "title": "President Lee Jae Myung's approval rating drops to 35 percent",
+     "summary": "A Gallup Korea poll showed President Lee Jae Myung's approval rating hitting a record low of 35 percent since taking office.",
      "importance": 3,
      "label": "REPORTED",
      "category": "Korea",
-     "published": "2026-12-10T10:30:53Z",
+     "published": "2026-12-11T06:09:22Z",
      "outlet_count": 2,
      "sources": [
-      {
-       "outlet": "The Korea Herald",
-       "title": "National Assembly passes 10-year college exam ban for AI cheating",
-       "url": "https://www.koreaherald.com/article/10966078",
-       "published": "2026-12-10T10:30:53Z",
-       "official": false
-      },
       {
        "outlet": "Yonhap News",
-       "title": "National Assembly passes 10-year college exam ban for AI cheating",
-       "url": "https://en.yna.co.kr/view/AEN20261210011900315",
-       "published": "2026-12-10T09:47:09Z",
-       "official": false
-      }
-     ]
-    },
-    {
-     "id": "f93f6d758f4b",
-     "title": "South Korea Signs Software Integration Pact with Finland for NATO Artillery",
-     "summary": "Seoul signed a defense cooperation pact with Finland allowing South Korean self-propelled howitzers to run standardized NATO fire-control artillery software.",
-     "importance": 3,
-     "label": "REPORTED",
-     "category": "Korea",
-     "published": "2026-12-10T11:00:49Z",
-     "outlet_count": 2,
-     "sources": [
-      {
-       "outlet": "The Korea Herald",
-       "title": "S. Korea, Finland sign deal paving way for Seoul's use of NATO artillery software",
-       "url": "https://www.koreaherald.com/article/10965786",
-       "published": "2026-12-10T06:38:37Z",
+       "title": "Lee's approval rating falls to record low of 35 pct: poll",
+       "url": "https://en.yna.co.kr/view/AEN20261211005400315",
+       "published": "2026-12-11T05:37:10Z",
        "official": false
       },
       {
        "outlet": "The Korea Times",
-       "title": "Korea, Finland sign deal paving way for Seoul's use of NATO artillery software",
-       "url": "https://www.koreatimes.co.kr/southkorea/defense/20261210/korea-finland-sign-deal-paving-way-for-seouls-use-of-nato-artillery-software?utm_source=rss",
-       "published": "2026-12-10T11:00:49Z",
+       "title": "Lee's approval rating falls to record low of 35%: poll",
+       "url": "https://www.koreatimes.co.kr/southkorea/politics/20261211/lees-approval-rating-falls-to-record-low-of-35-poll?utm_source=rss",
+       "published": "2026-12-11T06:09:22Z",
        "official": false
       }
      ]
     },
     {
-     "id": "b90efdb4f7cd",
-     "title": "Man Attempts Self-Immolation Outside Parliament Protesting Chief Justice Impeachment",
-     "summary": "A demonstrator attempted self-immolation in front of Seoul's National Assembly complex in protest against the ruling party's successful motion to impeach the Supreme Court chief justice.",
+     "id": "7a10d1831951",
+     "title": "South Korean parliament fails to adopt confirmation report for FM nominee",
+     "summary": "The National Assembly failed to adopt a confirmation hearing report for Foreign Minister nominee Lim Woong-soon ahead of the upcoming G20 summit.",
      "importance": 3,
      "label": "REPORTED",
      "category": "Korea",
-     "published": "2026-12-10T11:00:49Z",
+     "published": "2026-12-11T06:09:22Z",
      "outlet_count": 2,
      "sources": [
       {
-       "outlet": "The Korea Herald",
-       "title": "Man attempts self-immolation outside parliament after opposing DP's push to impeach chief justice",
-       "url": "https://www.koreaherald.com/article/10965812",
-       "published": "2026-12-10T06:51:19Z",
+       "outlet": "Yonhap News",
+       "title": "Parliament fails to adopt confirmation hearing report for FM nominee",
+       "url": "https://en.yna.co.kr/view/AEN20261211005500315",
+       "published": "2026-12-11T05:49:19Z",
        "official": false
       },
       {
        "outlet": "The Korea Times",
-       "title": "Man attempts self-immolation outside parliament after opposing DPK's push to impeach chief justice",
-       "url": "https://www.koreatimes.co.kr/southkorea/politics/20261210/man-attempts-self-immolation-outside-parliament-after-opposing-dpks-push-to-impeach-chief-justice?utm_source=rss",
-       "published": "2026-12-10T11:00:49Z",
-       "official": false
-      }
-     ]
-    },
-    {
-     "id": "8a7ada952691",
-     "title": "Foreign Minister Nominee Pledges to Accelerate Nuclear Submarine Talks with U.S.",
-     "summary": "Foreign Minister nominee Lim Woong-soon told lawmakers he will prioritize negotiations with Washington to greenlight South Korea's nuclear-powered submarine propulsion development.",
-     "importance": 3,
-     "label": "REPORTED",
-     "category": "Korea",
-     "published": "2026-12-10T11:00:49Z",
-     "outlet_count": 1,
-     "sources": [
-      {
-       "outlet": "The Korea Times",
-       "title": "Foreign minister nominee vows to push for faster submarine talks with US",
-       "url": "https://www.koreatimes.co.kr/southkorea/politics/20261210/foreign-minister-nominee-vows-to-push-for-faster-submarine-talks-with-us?utm_source=rss",
-       "published": "2026-12-10T11:00:49Z",
-       "official": false,
-       "also": [
-        {
-         "title": "US-NK dialogue only way to resolve NK nuclear issue: FM nominee Lim",
-         "url": "https://www.koreatimes.co.kr/southkorea/20261210/us-nk-dialogue-only-way-to-resolve-nk-nuclear-issue-fm-nominee-lim?utm_source=rss",
-         "published": "2026-12-10T11:00:49Z"
-        }
-       ]
-      }
-     ]
-    },
-    {
-     "id": "ab3252a5d193",
-     "title": "President Lee Jae Myung Scheduled to Attend Miami G20 and Visit Peru",
-     "summary": "South Korean President Lee Jae Myung will travel to Miami next week for the G20 summit before heading to Peru for bilateral economic talks.",
-     "importance": 2,
-     "label": "REPORTED",
-     "category": "Korea",
-     "published": "2026-12-10T09:30:30Z",
-     "outlet_count": 2,
-     "sources": [
-      {
-       "outlet": "KBS World",
-       "title": "Lee to Attend G20 Summit in Miami, Make Official Visit to Peru Next Week",
-       "url": "https://world.kbs.co.kr/service/news_view.htm?lang=e&Seq_Code=206140",
-       "published": "2026-12-10T09:30:30Z",
-       "official": false
-      },
-      {
-       "outlet": "The Korea Herald",
-       "title": "Lee heads to Miami G20 with Trump summit in sight",
-       "url": "https://www.koreaherald.com/article/10965982",
-       "published": "2026-12-10T08:42:05Z",
-       "official": false,
-       "also": [
-        {
-         "title": "Lee to attend G20 summit in Miami next week, followed by official visit to Peru",
-         "url": "https://www.koreaherald.com/article/10965814",
-         "published": "2026-12-10T06:51:34Z"
-        }
-       ]
-      }
-     ]
-    },
-    {
-     "id": "ea26493abaad",
-     "title": "LG Energy Solution Restores Battery Plants Worldwide After Cyberattack",
-     "summary": "LG Energy Solution confirmed all 15 of its battery manufacturing facilities across the globe have returned to normal operations following a disruptive weekend ransomware attack.",
-     "importance": 2,
-     "label": "REPORTED",
-     "category": "Korea",
-     "published": "2026-12-10T11:00:49Z",
-     "outlet_count": 1,
-     "sources": [
-      {
-       "outlet": "The Korea Times",
-       "title": "LG Energy's battery plants all back online after cyberattack",
-       "url": "https://www.koreatimes.co.kr/southkorea/20261210/lg-energys-battery-plants-all-back-online-after-cyberattack?utm_source=rss",
-       "published": "2026-12-10T11:00:49Z",
+       "title": "Parliament fails to adopt confirmation hearing report for FM nominee",
+       "url": "https://www.koreatimes.co.kr/southkorea/politics/20261211/parliament-fails-to-adopt-confirmation-hearing-report-for-fm-nominee?utm_source=rss",
+       "published": "2026-12-11T06:09:22Z",
        "official": false
       }
      ]
@@ -1871,55 +1791,55 @@
    "name": "Deals",
    "stories": [
     {
-     "id": "139190c4a2aa",
-     "title": "The Walking Dead: Streets of Survival Deluxe Edition Discounted to $20",
-     "summary": "Best Buy dropped physical deluxe editions of The Walking Dead: Streets of Survival to $19.99 across PlayStation 5, Xbox Series X, and Nintendo Switch 2.",
+     "id": "da7eda2fa1ec",
+     "title": "Spyro: A Realm Beyond Pre-order",
+     "summary": "Physical copies of Spyro: A Realm Beyond for Switch 2, PS5, and Xbox Series X are available for pre-order at Best Bay for $59.99.",
      "importance": 2,
      "label": "DEAL",
      "category": "Deals",
-     "published": "2026-12-10T06:04:53Z",
+     "published": "2026-12-11T04:03:57Z",
      "outlet_count": 1,
      "sources": [
       {
        "outlet": "Wario64",
-       "title": "The Walking Dead: Streets of Survival Deluxe Edition (PS5/XSX/Switch 2 KC) is $19.99 at Best Buy",
-       "url": "https://buff.ly/x4W0UNo",
-       "published": "2026-12-10T06:04:53Z",
+       "title": "Spyro: A Realm Beyond (Switch 2/PS5/XSX) up for preorder at Best Buy ($59.99) looks like on cart (no code/key card indication)",
+       "url": "https://buff.ly/cOCUHHr",
+       "published": "2026-12-11T04:03:57Z",
        "official": false
       }
      ]
     },
     {
-     "id": "63a53dd2455d",
-     "title": "Xbox EA Sports Week Cuts Game Catalog by Up to 60%",
-     "summary": "Microsoft and Electronic Arts launched the annual EA Sports Week promotion on Xbox, offering free play periods through December 13 alongside discounts up to 60% on major athletic franchises.",
+     "id": "032374eeb038",
+     "title": "Tales of the Abyss Reprise Pre-order",
+     "summary": "Tales of the Abyss Reprise is available for pre-order at Best Buy for $69.99 across multiple console editions.",
      "importance": 2,
      "label": "DEAL",
      "category": "Deals",
-     "published": "2026-12-09T18:00:00Z",
+     "published": "2026-12-11T03:55:44Z",
      "outlet_count": 1,
      "sources": [
       {
-       "outlet": "Xbox Wire",
-       "title": "EA SPORTS Week Returns to XBOX",
-       "url": "https://news.xbox.com/en-us/2026/12/09/ea-sports-week/",
-       "published": "2026-12-09T18:00:00Z",
-       "official": true
+       "outlet": "Wario64",
+       "title": "Tales of the Abyss Reprise (PS5/XSX/Switch 2 KC) up for preorder at Best Buy ($69.99)",
+       "url": "https://buff.ly/fBMctxV",
+       "published": "2026-12-11T03:55:44Z",
+       "official": false
       }
      ]
     }
    ]
   }
  ],
- "date": "2026-12-10",
- "generated_at": "2026-12-10T11:00:49Z",
+ "date": "2026-12-11",
+ "generated_at": "2026-12-11T06:09:22Z",
  "timezone": "America/New_York",
  "window_hours": 26,
  "mode": "ai",
- "model": "gemini-3.8-flash",
+ "model": "gemini-3.5-flash-lite",
  "stats": {
-  "items": 1225,
-  "clusters": 1049,
+  "items": 1308,
+  "clusters": 1062,
   "feeds_ok": 175,
   "feeds_failed": 1
  },
