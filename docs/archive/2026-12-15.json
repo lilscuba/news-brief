@@ -1,0 +1,2075 @@
+{
+ "version": 1,
+ "headline": "Apple launches iOS 27.3 as OpenAI releases Skydive computer-control mode and US seals G20 trade deals.",
+ "top": [
+  {
+   "id": "6b39f83451a7",
+   "title": "OpenAI Launches Skydive for Real-Time Mac Desktop Control",
+   "summary": "OpenAI announced Skydive, a new ChatGPT Mac mode that analyzes a live video feed of your screen to execute high-speed voice and text commands across desktop applications. The feature marks the lab's latest push into direct computer use and agentic workflows.",
+   "importance": 5,
+   "label": "CONFIRMED",
+   "category": "AI",
+   "published": "2026-12-15T00:29:59Z",
+   "outlet_count": 8,
+   "sources": [
+    {
+     "outlet": "MacRumors",
+     "title": "OpenAI Launches Skydive for Real-Time Mac Control in ChatGPT",
+     "url": "https://www.macrumors.com/2026/12/14/openai-skydive-real-time-mac-control/",
+     "published": "2026-12-15T00:29:59Z",
+     "official": false
+    },
+    {
+     "outlet": "OpenAI News",
+     "title": "Meet Skydive",
+     "url": "https://openai.com/index/meet-skydive",
+     "published": "2026-12-14T18:00:00Z",
+     "official": true
+    },
+    {
+     "outlet": "9to5Mac",
+     "title": "OpenAI launches Skydive, a new way to control your Mac by voice with ChatGPT",
+     "url": "https://9to5mac.com/2026/12/14/openai-launches-skydive-a-new-way-to-control-your-mac-by-voice-with-chatgpt/",
+     "published": "2026-12-14T19:33:08Z",
+     "official": false,
+     "also": [
+      {
+       "title": "OpenAI teases mysterious Skydive announcement today: ‘Dive in’",
+       "url": "https://9to5mac.com/2026/12/14/openai-teases-mysterious-livestream-announcement-today-dive-in/",
+       "published": "2026-12-14T16:34:58Z"
+      }
+     ]
+    },
+    {
+     "outlet": "The Verge",
+     "title": "OpenAI claims ChatGPT will use your computer faster than you can with Skydive",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use",
+     "published": "2026-12-14T19:00:00Z",
+     "official": false
+    },
+    {
+     "outlet": "TechCrunch",
+     "title": "OpenAI’s Skydive offers high-speed voice-controlled computer use",
+     "url": "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/",
+     "published": "2026-12-14T19:38:11Z",
+     "official": false
+    },
+    {
+     "outlet": "AppleInsider",
+     "title": "OpenAI is trying to make controlling your Mac as easy as on Star Trek",
+     "url": "https://appleinsider.com/articles/26/12/14/openai-is-trying-to-make-controlling-your-mac-as-easy-as-on-star-trek?utm_source=rss",
+     "published": "2026-12-14T20:01:33Z",
+     "official": false
+    },
+    {
+     "outlet": "The Decoder",
+     "title": "OpenAI launches Skydive to let ChatGPT control computers via live video",
+     "url": "https://the-decoder.com/openai-launches-skydive-to-let-chatgpt-control-computers-via-live-video/",
+     "published": "2026-12-14T20:08:32Z",
+     "official": false
+    }
+   ]
+  },
+  {
+   "id": "2aa9c90c3afe",
+   "title": "Apple Delays Apple Watch Siri Recap and Live Rewind Following Privacy Concerns",
+   "summary": "Apple has postponed Siri Recap and Live Rewind for Apple Watch Series 12 and Ultra 4 models amid user privacy backlash over always-listening capabilities. The features were intended to record and summarize ambient audio throughout the day.",
+   "importance": 5,
+   "label": "REPORTED",
+   "category": "Tech",
+   "published": "2026-12-14T19:51:45Z",
+   "outlet_count": 7,
+   "sources": [
+    {
+     "outlet": "The Verge",
+     "title": "Apple is delaying Siri Recap and Live Rewind",
+     "url": "https://www.theverge.com/news/1055729/apple-is-delaying-siri-recap-and-live-rewind",
+     "published": "2026-12-14T18:16:12Z",
+     "official": false
+    },
+    {
+     "outlet": "MacRumors",
+     "title": "Apple Watch's Siri Recap and Live Rewind Delayed After Privacy Backlash",
+     "url": "https://www.macrumors.com/2026/12/14/apple-watch-siri-recap-delayed/",
+     "published": "2026-12-14T19:10:00Z",
+     "official": false,
+     "also": [
+      {
+       "title": "Apple Releases watchOS 27.3",
+       "url": "https://www.macrumors.com/2026/12/14/apple-releases-watchos-27-3/",
+       "published": "2026-12-14T18:11:00Z"
+      },
+      {
+       "title": "Apple Releases tvOS 27.3",
+       "url": "https://www.macrumors.com/2026/12/14/apple-releases-tvos-27-3/",
+       "published": "2026-12-14T18:07:00Z"
+      },
+      {
+       "title": "Apple Releases visionOS 27.3",
+       "url": "https://www.macrumors.com/2026/12/14/apple-releases-visionos-27-3/",
+       "published": "2026-12-14T18:06:00Z"
+      }
+     ]
+    },
+    {
+     "outlet": "9to5Mac",
+     "title": "Here are Apple’s full iOS 27.3 release notes for iPhone",
+     "url": "https://9to5mac.com/2026/12/14/ios-27-3-release-notes/",
+     "published": "2026-12-14T18:25:43Z",
+     "official": false,
+     "also": [
+      {
+       "title": "tvOS 27.3 available now with these new Apple TV 4K features",
+       "url": "https://9to5mac.com/2026/12/14/tvos-27-3-available-now-with-these-new-apple-tv-4k-features/",
+       "published": "2026-12-14T18:18:13Z"
+      },
+      {
+       "title": "watchOS 27.3 available now for Apple Watch, here’s what’s new",
+       "url": "https://9to5mac.com/2026/12/14/watchos-27-3-available-now-for-apple-watch-heres-whats-new/",
+       "published": "2026-12-14T18:16:53Z"
+      },
+      {
+       "title": "Apple delaying the launch of Siri Recap and Live Rewind for Apple Watch",
+       "url": "https://9to5mac.com/2026/12/14/apple-delaying-the-siri-recap-and-live-rewind-for-apple-watch/",
+       "published": "2026-12-14T18:15:51Z"
+      },
+      {
+       "title": "HomePod 27.3 and visionOS 27.3 now available, here’s what’s new",
+       "url": "https://9to5mac.com/2026/12/14/homepod-27-3-and-visionos-27-3-now-available-heres-whats-new/",
+       "published": "2026-12-14T18:13:44Z"
+      },
+      {
+       "title": "Apple releases iPadOS 27.3, here’s everything new for iPad",
+       "url": "https://9to5mac.com/2026/12/14/apple-releases-ipados-27-3-heres-everything-new-for-ipad/",
+       "published": "2026-12-14T18:13:12Z"
+      }
+     ]
+    },
+    {
+     "outlet": "AppleInsider",
+     "title": "Apple Watch's controversial Live Rewind & Siri Recap features are pulled in watchOS 27.3",
+     "url": "https://appleinsider.com/articles/26/12/14/apple-watchs-controversial-live-rewind-siri-recap-features-arrive-in-watchos-273?utm_source=rss",
+     "published": "2026-12-14T18:40:55Z",
+     "official": false
+    },
+    {
+     "outlet": "TechCrunch",
+     "title": "Apple says Siri Recap and Live Rewind won’t ship with its latest software update",
+     "url": "https://techcrunch.com/2026/12/14/apple-says-siri-recap-and-live-rewind-wont-ship-with-its-latest-software-update/",
+     "published": "2026-12-14T19:32:28Z",
+     "official": false
+    },
+    {
+     "outlet": "Engadget",
+     "title": "Apple is delaying the Siri Recap and Live Rewind features for newer Apple Watch models",
+     "url": "https://www.engadget.com/2345768/apple-is-delaing-siri-recap-and-live-rewind-audio-intelligence-apple-watch-features/",
+     "published": "2026-12-14T19:51:45Z",
+     "official": false
+    }
+   ]
+  },
+  {
+   "id": "990563aa98bc",
+   "title": "Apple Releases iOS 27.3 and macOS Golden Gate 27.3",
+   "summary": "Apple officially rolled out iOS 27.3, featuring a redesigned Health app, expanded Siri AI features, and patches for over 100 security vulnerabilities. The release cycle also brings macOS Golden Gate 27.3 with Safari vertical tabs, Live Activities, and the launch of Apple Intelligence in China.",
+   "importance": 5,
+   "label": "CONFIRMED",
+   "category": "Tech",
+   "published": "2026-12-15T01:18:21Z",
+   "outlet_count": 5,
+   "sources": [
+    {
+     "outlet": "The Verge AI",
+     "title": "Apple’s iOS 27.3 update expands Siri AI",
+     "url": "https://www.theverge.com/tech/1055610/apple-ios-27-3-update-availability",
+     "published": "2026-12-14T18:32:19Z",
+     "official": false
+    },
+    {
+     "outlet": "9to5Mac",
+     "title": "iOS 27.3 just upgraded iPhone Duo with three new features",
+     "url": "https://9to5mac.com/2026/12/14/iphone-duo-upgraded-three-new-features-in-ios-27-3/",
+     "published": "2026-12-14T21:18:16Z",
+     "official": false,
+     "also": [
+      {
+       "title": "iOS 27.3 has fixes for 100+ security issues on iPhone, details here",
+       "url": "https://9to5mac.com/2026/12/14/ios-27-3-has-fixes-for-100-security-issues-on-iphone-details-here/",
+       "published": "2026-12-14T20:00:30Z"
+      },
+      {
+       "title": "Apple shares 10 things to try with Siri AI after updating to iOS 27.3",
+       "url": "https://9to5mac.com/2026/12/14/apple-shares-10-things-to-try-with-siri-ai-after-updating-to-ios-27-3/",
+       "published": "2026-12-14T18:51:20Z"
+      },
+      {
+       "title": "Apple releases macOS 27.3 Golden Gate, here’s everything new",
+       "url": "https://9to5mac.com/2026/12/14/apple-releases-macos-27-3-golden-gate-heres-everything-new/",
+       "published": "2026-12-14T18:18:46Z"
+      },
+      {
+       "title": "iOS 27.3 is out, and some of its most useful changes are easy to miss",
+       "url": "https://9to5mac.com/2026/12/14/ios-27-3-new-iphone-features/",
+       "published": "2026-12-14T18:14:02Z"
+      },
+      {
+       "title": "iOS 27.4 will expand this Siri AI feature to more users, per leak",
+       "url": "https://9to5mac.com/2026/12/14/ios-27-4-will-expand-this-advanced-siri-ai-feature-per-leak/",
+       "published": "2026-12-14T16:34:59Z"
+      }
+     ]
+    },
+    {
+     "outlet": "MacRumors",
+     "title": "iOS 27.3 Features: Everything New in iOS 27.3",
+     "url": "https://www.macrumors.com/guide/ios-27-3-features/",
+     "published": "2026-12-15T01:18:21Z",
+     "official": false,
+     "also": [
+      {
+       "title": "Apple Intelligence Finally Launches in China With iOS 27.3",
+       "url": "https://www.macrumors.com/2026/12/14/apple-intelligence-china-ios-27-3-2/",
+       "published": "2026-12-15T00:23:14Z"
+      },
+      {
+       "title": "Apple Shares 10 Things to Try With Siri AI in iOS 27.3",
+       "url": "https://www.macrumors.com/2026/12/14/apple-siri-ai-10-suggestions/",
+       "published": "2026-12-14T19:29:22Z"
+      },
+      {
+       "title": "Apple Releases macOS Golden Gate 27.3 With Live Activities, Safari Vertical Tabs, AI Privacy Controls and More",
+       "url": "https://www.macrumors.com/2026/12/14/apple-releases-macos-27-3/",
+       "published": "2026-12-14T18:20:46Z"
+      },
+      {
+       "title": "iOS 27.3 is Out With a New Health App and Siri AI Usage Limits",
+       "url": "https://www.macrumors.com/2026/12/14/apple-releases-ios-27-3/",
+       "published": "2026-12-14T18:13:29Z"
+      }
+     ]
+    },
+    {
+     "outlet": "Engadget",
+     "title": "Apple's redesigned Health app is here as iOS 27.3 goes live",
+     "url": "https://www.engadget.com/2345672/apples-redesigned-health-app-is-here-as-ios-273-goes-live/",
+     "published": "2026-12-14T19:00:11Z",
+     "official": false
+    },
+    {
+     "outlet": "AppleInsider",
+     "title": "Hands on with iOS 27.3: Siri Recaps, Face Unlock, Health app, & more",
+     "url": "https://appleinsider.com/articles/26/12/14/hands-on-with-ios-273-siri-recaps-face-unlock-health-app-more?utm_source=rss",
+     "published": "2026-12-14T21:26:50Z",
+     "official": false
+    }
+   ]
+  },
+  {
+   "id": "fb3af3b741a9",
+   "title": "US Signs Bilateral Trade Deals With India and Vietnam at G20",
+   "summary": "The Trump administration concluded trade agreements with India and Vietnam at the G20 summit, reducing tariff threats while securing airplane purchases and bilateral trade targets. The agreements aim to deepen American economic ties in Asia amid broader trade tensions with China.",
+   "importance": 4,
+   "label": "REPORTED",
+   "category": "World",
+   "published": "2026-12-15T08:45:53Z",
+   "outlet_count": 7,
+   "sources": [
+    {
+     "outlet": "BBC News",
+     "title": "US signs trade deals with Vietnam and India at G20",
+     "url": "https://www.bbc.co.uk/news/articles/cm62pex2d7q0o?at_medium=RSS&at_campaign=rss",
+     "published": "2026-12-15T04:05:57Z",
+     "official": false
+    },
+    {
+     "outlet": "CNA (Singapore)",
+     "title": "US signs trade deals with India, Vietnam on G20 summit sidelines",
+     "url": "https://www.channelnewsasia.com/world/us-india-vietnam-trade-deal-g20-summit-6716176",
+     "published": "2026-12-14T22:50:00Z",
+     "official": false
+    },
+    {
+     "outlet": "PBS NewsHour",
+     "title": "WATCH: U.S. and India sign trade deal at G20 summit, but details are scarce",
+     "url": "https://www.pbs.org/newshour/politics/watch-u-s-and-india-sign-trade-deal-at-g20-summit-but-details-are-scarce",
+     "published": "2026-12-14T23:03:41Z",
+     "official": false
+    },
+    {
+     "outlet": "The Hill",
+     "title": "US and India announce trade deal at G20",
+     "url": "https://thehill.com/homenews/administration/6280396-us-india-trade-deal-g20/",
+     "published": "2026-12-15T00:17:12Z",
+     "official": false
+    },
+    {
+     "outlet": "Deutsche Welle (Germany)",
+     "title": "India and US sign interim trade deal, eye $500 billion target by 2030",
+     "url": "https://www.dw.com/en/india-and-us-sign-interim-trade-deal-eye-500-billion-target-by-2030/live-80225792?maca=en-rss-en-all-1573-rdf",
+     "published": "2026-12-15T06:46:00Z",
+     "official": false
+    },
+    {
+     "outlet": "The Hindu",
+     "title": "U.S., Vietnam sign trade deal that includes Boeing planes and end to nearly all tariffs on U.S. goods",
+     "url": "https://www.thehindu.com/news/international/us-vietnam-sign-trade-deal-that-includes-boeing-planes-and-end-to-nearly-all-tariffs-on-us-goods/article71817018.ece",
+     "published": "2026-12-15T07:41:25Z",
+     "official": false
+    },
+    {
+     "outlet": "New York Times",
+     "title": "Trump Announces Trade Deals With India and Vietnam, Easing Tariff Threats",
+     "url": "https://www.nytimes.com/2026/12/14/us/politics/trade-deal-india-vietnam-united-states.html",
+     "published": "2026-12-15T08:45:53Z",
+     "official": false
+    }
+   ]
+  },
+  {
+   "id": "8c7db559c039",
+   "title": "Nvidia Halts Shipments of Rules-Compliant AI Chips to China",
+   "summary": "Nvidia has instructed Chinese clients that it is halting deliveries of several processors, including the L20 and RTX Pro series, that previously adhered to US export restrictions. The unexpected pause signals a significant shift in the chipmaker's approach to the Chinese AI market.",
+   "importance": 4,
+   "label": "REPORTED",
+   "category": "World",
+   "published": "2026-12-15T09:19:55Z",
+   "outlet_count": 4,
+   "sources": [
+    {
+     "outlet": "The Straits Times",
+     "title": "Nvidia halts China shipments of AI chips that comply with US export rules, sources say",
+     "url": "https://www.straitstimes.com/world/united-states/nvidia-halts-china-shipments-of-ai-chips-that-comply-with-us-export-rules-sources-say",
+     "published": "2026-12-15T06:00:00Z",
+     "official": false
+    },
+    {
+     "outlet": "Reuters via Techmeme",
+     "title": "Sources: Nvidia tells Chinese customers it is halting shipments of L20, RTX Pro 5000, RTX Pro 5500, and RTX Pro 6000D, four chips compliant with US export rules",
+     "url": "https://www.reuters.com/world/china/nvidia-halts-china-shipments-ai-chips-that-comply-with-us-export-rules-sources-2026-12-15/",
+     "published": "2026-12-15T06:15:01Z",
+     "official": false
+    },
+    {
+     "outlet": "CNA (Singapore)",
+     "title": "Nvidia halts China shipments of several AI chips that meet US export rules, sources say",
+     "url": "https://www.channelnewsasia.com/east-asia/nvidia-halts-china-ai-chip-shipments-us-export-rulres-6716871",
+     "published": "2026-12-15T09:01:00Z",
+     "official": false
+    },
+    {
+     "outlet": "RTÉ News (Ireland)",
+     "title": "Nvidia halts China AI chip shipments that meet US rules",
+     "url": "https://www.rte.ie/news/business/2026/1215/1602957-nvidia-chip-exports/",
+     "published": "2026-12-15T09:19:55Z",
+     "official": false
+    }
+   ]
+  }
+ ],
+ "sections": [
+  {
+   "name": "AI",
+   "stories": [
+    {
+     "id": "b9eb9198d540",
+     "title": "Google Introduces Proactive Gemini Agent on iOS",
+     "summary": "Google has added an agentic continuous chat capability to its Gemini iOS app that can initiate messages, make phone calls to businesses, and handle shopping tasks.",
+     "importance": 4,
+     "label": "REPORTED",
+     "category": "AI",
+     "published": "2026-12-14T21:55:28Z",
+     "outlet_count": 6,
+     "sources": [
+      {
+       "outlet": "Wired",
+       "title": "Google Takes on Meta’s Muse With Gemini Agent",
+       "url": "https://www.wired.com/story/google-takes-on-metas-muse-with-gemini-agent/",
+       "published": "2026-12-14T17:01:57Z",
+       "official": false
+      },
+      {
+       "outlet": "TechCrunch",
+       "title": "Google’s new Gemini agent takes on Muse and Instinct",
+       "url": "https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct/",
+       "published": "2026-12-14T17:00:00Z",
+       "official": false
+      },
+      {
+       "outlet": "Ars Technica",
+       "title": "The free Gemini Agent begins rolling out in Gemini app today",
+       "url": "https://arstechnica.com/ai/2026/12/the-free-gemini-agent-begins-rolling-out-in-gemini-app-today/",
+       "published": "2026-12-14T17:00:04Z",
+       "official": false
+      },
+      {
+       "outlet": "9to5Mac",
+       "title": "‘Gemini agent’ in the Gemini app is a new continuous chat that proactively messages you",
+       "url": "https://9to5google.com/2026/12/14/gemini-app-agent/",
+       "published": "2026-12-14T17:01:44Z",
+       "official": false
+      },
+      {
+       "outlet": "Hacker News (100+ points)",
+       "title": "Gemini Agent",
+       "url": "https://gemini.google/overview/agent/",
+       "published": "2026-12-14T17:12:31Z",
+       "official": false
+      },
+      {
+       "outlet": "MacRumors",
+       "title": "Gemini for iPhone Gets an Agent That Shops, Calls Businesses, and More",
+       "url": "https://www.macrumors.com/2026/12/14/gemini-ios-agent/",
+       "published": "2026-12-14T21:55:28Z",
+       "official": false
+      }
+     ]
+    },
+    {
+     "id": "8dedc8fff854",
+     "title": "Xcode 27.3 Adds GitHub Copilot Integration and Agentic Tools",
+     "summary": "Apple released Xcode 27.3, bringing built-in support for GitHub Copilot alongside enhanced tooling for AI coding agents inside the IDE.",
+     "importance": 4,
+     "label": "REPORTED",
+     "category": "AI",
+     "published": "2026-12-14T21:02:11Z",
+     "outlet_count": 1,
+     "sources": [
+      {
+       "outlet": "9to5Mac",
+       "title": "Xcode 27.3 adds GitHub Copilot support, expands agentic coding tools and skills, more",
+       "url": "https://9to5mac.com/2026/12/14/xcode-27-3-adds-github-copilot-to-its-built-in-coding-assistant/",
+       "published": "2026-12-14T21:02:11Z",
+       "official": false
+      }
+     ]
+    },
+    {
+     "id": "c0e337154a08",
+     "title": "Claude Adds Support for Creating Mobile Home Screen Widgets",
+     "summary": "Anthropic updated Claude with the ability to generate customized iOS and Android home screen widgets from natural-language instructions.",
+     "importance": 3,
+     "label": "REPORTED",
+     "category": "AI",
+     "published": "2026-12-14T23:17:49Z",
+     "outlet_count": 3,
+     "sources": [
+      {
+       "outlet": "MacRumors",
+       "title": "Claude Can Now Build Custom Home Screen Widgets for iPhone and iPad",
+       "url": "https://www.macrumors.com/2026/12/14/claude-custom-home-screen-widgets-iphone/",
+       "published": "2026-12-14T23:17:49Z",
+       "official": false
+      },
+      {
+       "outlet": "9to5Mac",
+       "title": "Claude has a clever new trick for your iPhone Home Screen",
+       "url": "https://9to5mac.com/2026/12/14/claude-custom-iphone-home-screen-widgets/",
+       "published": "2026-12-14T17:58:12Z",
+       "official": false
+      },
+      {
+       "outlet": "Engadget",
+       "title": "Claude can build widgets for iOS and Android devices",
+       "url": "https://www.engadget.com/2345940/claude-can-build-widgets-for-ios-and-android-devices/",
+       "published": "2026-12-14T21:21:53Z",
+       "official": false
+      }
+     ]
+    },
+    {
+     "id": "1d79b8e6147c",
+     "title": "Cloudflare Signs $8.6B Infrastructure Deal With US AI Lab",
+     "summary": "Cloudflare agreed to provide dedicated compute infrastructure to an unnamed US AI developer under a seven-year contract primarily focused on CPU workloads.",
+     "importance": 3,
+     "label": "REPORTED",
+     "category": "AI",
+     "published": "2026-12-14T23:01:12Z",
+     "outlet_count": 1,
+     "sources": [
+      {
+       "outlet": "Bloomberg via Techmeme",
+       "title": "Cloudflare, in its first agreement dedicating hardware to one customer, signs a seven-year, $8.6B+ deal with an unnamed US AI lab, including $7.9B for CPU infra",
+       "url": "https://www.bloomberg.com/news/articles/2026-12-14/cloudflare-signs-8-6-billion-computing-deal-with-major-ai-lab",
+       "published": "2026-12-14T23:01:12Z",
+       "official": false
+      }
+     ]
+    },
+    {
+     "id": "38c6ddad3d13",
+     "title": "Anthropic Backs $5.25B Data Center Debt Financing",
+     "summary": "Anthropic has reportedly agreed to cover yield costs above 8.6 percent on a $5.25 billion junk bond issued by TeraWulf to fund data center facilities.",
+     "importance": 3,
+     "label": "REPORTED",
+     "category": "AI",
+     "published": "2026-12-14T23:50:14Z",
+     "outlet_count": 1,
+     "sources": [
+      {
+       "outlet": "Bloomberg via Techmeme",
+       "title": "Sources: in a first, Anthropic agreed to subsidize financing for a data center, covering interest costs above an 8.6% yield on a $5.25B TeraWulf junk bond",
+       "url": "https://www.bloomberg.com/news/articles/2026-12-14/terawulf-offers-5-25-billion-junk-bond-for-anthropic-ai-project",
+       "published": "2026-12-14T23:50:14Z",
+       "official": false
+      }
+     ]
+    },
+    {
+     "id": "7c95c58bcfac",
+     "title": "OpenAI Folds 'Work' Mode Directly Into Standard ChatGPT",
+     "summary": "OpenAI is deprecating its standalone Work agent tier, instead allowing the standard ChatGPT interface to dynamically trigger advanced reasoning for complex requests.",
+     "importance": 3,
+     "label": "REPORTED",
+     "category": "AI",
+     "published": "2026-12-14T19:48:19Z",
+     "outlet_count": 1,
+     "sources": [
+      {
+       "outlet": "The Decoder",
+       "title": "OpenAI is folding ChatGPT's \"Work\" agent mode into regular chat",
+       "url": "https://the-decoder.com/openai-is-folding-chatgpts-work-agent-mode-into-regular-chatopenai-merges-chatgpts-work-agent-features-into-regular-chat/",
+       "published": "2026-12-14T19:48:19Z",
+       "official": false
+      }
+     ]
+    },
+    {
+     "id": "2ed0237fb2dc",
+     "title": "Florida AG Opens Privacy Probe Into Meta's Muse Agent",
+     "summary": "Florida's Attorney General has initiated an investigation into whether Meta's Muse AI inappropriately accesses private communications that users did not intend to share.",
+     "importance": 3,
+     "label": "REPORTED",
+     "category": "AI",
+     "published": "2026-12-14T23:01:12Z",
+     "outlet_count": 1,
+     "sources": [
+      {
+       "outlet": "MediaPost via Techmeme",
+       "title": "Florida AG Uthmeier launches an investigation into Muse over allegations that it accesses info, like private messages, users had not intended to share with Meta",
+       "url": "https://www.mediapost.com/publications/article/420098/florida-ag-investigates-metas-muse-over-privacy.html",
+       "published": "2026-12-14T23:01:12Z",
+       "official": false
+      }
+     ]
+    },
+    {
+     "id": "1fcafb2e0784",
+     "title": "OpenAI Taps Chinese Ad Agencies Ahead of Anticipated 2027 IPO",
+     "summary": "OpenAI is partnering with advertising agencies that handle overseas marketing for Chinese brands in an effort to diversify revenue streams prior to an expected public listing.",
+     "importance": 2,
+     "label": "REPORTED",
+     "category": "AI",
+     "published": "2026-12-15T07:30:02Z",
+     "outlet_count": 1,
+     "sources": [
+      {
+       "outlet": "Bloomberg via Techmeme",
+       "title": "OpenAI taps Chinese ad agencies like BlueMedia, Meetsocial, and Tec-Do, which place ads for Chinese companies abroad, to boost revenue ahead of its 2027 IPO",
+       "url": "https://www.bloomberg.com/news/articles/2026-12-15/openai-taps-chinese-ad-firms-to-boost-revenue-ahead-of-ipo",
+       "published": "2026-12-15T07:30:02Z",
+       "official": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Tech",
+   "stories": [
+    {
+     "id": "f873ddea995e",
+     "title": "24 States Sue CFTC Over New Prediction Market Sports Betting Rules",
+     "summary": "A bipartisan coalition of attorneys general filed suit against the Commodity Futures Trading Commission, alleging its new rules circumvent state gambling laws by permitting sports wagering on prediction platforms.",
+     "importance": 4,
+     "label": "REPORTED",
+     "category": "Tech",
+     "published": "2026-12-15T01:15:00Z",
+     "outlet_count": 3,
+     "sources": [
+      {
+       "outlet": "CNN via Techmeme",
+       "title": "A bipartisan coalition of 24 states, led by Ohio and New York, sues the CFTC, claiming its new prediction market rules unlawfully permit sports betting",
+       "url": "https://www.cnn.com/2026/12/14/politics/trump-prediction-markets-republicans",
+       "published": "2026-12-15T01:15:00Z",
+       "official": false
+      },
+      {
+       "outlet": "The Verge",
+       "title": "State AGs sue to block federal rule governing sports betting on prediction markets",
+       "url": "https://www.theverge.com/policy/1056094/states-sue-cftc-block-federal-rule",
+       "published": "2026-12-14T23:29:12Z",
+       "official": false
+      },
+      {
+       "outlet": "Washington Examiner",
+       "title": "Red and blue states unite to sue Trump administration over prediction market rules",
+       "url": "https://www.washingtonexaminer.com/news/justice/4834272/red-blue-states-trump-lawsuit-prediction-market-rules/",
+       "published": "2026-12-15T00:47:08Z",
+       "official": false
+      }
+     ]
+    },
+    {
+     "id": "69fd3f5ed50d",
+     "title": "Apple Brings Siri AI to HomePod Mini 2 via Software 27.3",
+     "summary": "Apple released HomePod Software 27.3, delivering Apple Intelligence and Siri AI capabilities to the HomePod mini 2.",
+     "importance": 3,
+     "label": "REPORTED",
+     "category": "Tech",
+     "published": "2026-12-15T03:53:29Z",
+     "outlet_count": 2,
+     "sources": [
+      {
+       "outlet": "Engadget",
+       "title": "Apple's Siri AI is now on HomePod mini 2",
+       "url": "https://www.engadget.com/2346197/apple-siri-ai-homepod-mini-2/",
+       "published": "2026-12-15T03:53:29Z",
+       "official": false
+      },
+      {
+       "outlet": "MacRumors",
+       "title": "Apple Releases HomePod Software 27.3 With Siri AI for HomePod Mini 2",
+       "url": "https://www.macrumors.com/2026/12/14/homepod-27-3-software-siri-ai/",
+       "published": "2026-12-14T18:12:00Z",
+       "official": false
+      }
+     ]
+    },
+    {
+     "id": "638a887fc7be",
+     "title": "Microsoft Reassigns Oracle Cloud GPU Cluster Following Contract Wind-Down",
+     "summary": "Oracle disclosed that Microsoft scaled back a major cloud hosting deal, allowing Oracle to quickly resell the GPU capacity to another customer at a 12 percent markup.",
+     "importance": 3,
+     "label": "REPORTED",
+     "category": "Tech",
+     "published": "2026-12-15T06:05:01Z",
+     "outlet_count": 2,
+     "sources": [
+      {
+       "outlet": "TechCrunch",
+       "title": "Oracle said it immediately sold Microsoft’s abandoned GPUs",
+       "url": "https://techcrunch.com/2026/12/14/oracle-said-it-immediately-sold-microsofts-abandoned-gpus/",
+       "published": "2026-12-15T01:06:42Z",
+       "official": false
+      }
+     ]
+    },
+    {
+     "id": "42efeb3f60ef",
+     "title": "Hackers Exploit Microsoft .NET Vulnerability Across Dozens of Agencies",
+     "summary": "Security researchers report that an unpatched .NET flaw was leveraged to compromise networks across more than 80 federal, state, and local US government entities, including NASA and the Department of Energy.",
+     "importance": 4,
+     "label": "REPORTED",
+     "category": "Tech",
+     "published": "2026-12-15T02:45:01Z",
+     "outlet_count": 1,
+     "sources": [
+      {
+       "outlet": "Politico via Techmeme",
+       "title": "Researchers: hackers used a Microsoft .NET flaw to target 80+ federal, state, and municipal government agencies in recent days, including NASA, DOE, and USPTO",
+       "url": "https://www.politico.com/news/2026/12/14/hackers-microsoft-nemesiis-vulnerability-01210254",
+       "published": "2026-12-15T02:45:01Z",
+       "official": false
+      }
+     ]
+    },
+    {
+     "id": "1360db589b72",
+     "title": "Verizon Launches Cellular Handoff Across Multiple iPhones for $10 Monthly",
+     "summary": "Verizon is rolling out carrier support for Apple's iPhone Handoff feature, enabling subscribers to use a single phone number across two separate iPhones.",
+     "importance": 3,
+     "label": "REPORTED",
+     "category": "Tech",
+     "published": "2026-12-14T18:56:34Z",
+     "outlet_count": 2,
+     "sources": [
+      {
+       "outlet": "AppleInsider",
+       "title": "Verizon adds iPhone Handoff support for $10 per month",
+       "url": "https://appleinsider.com/articles/26/12/14/verizon-adds-iphone-handoff-support-for-10-per-month?utm_source=rss",
+       "published": "2026-12-14T18:56:34Z",
+       "official": false
+      },
+      {
+       "outlet": "9to5Mac",
+       "title": "iPhone Handoff now rolling out on Verizon for $10 per month",
+       "url": "https://9to5mac.com/2026/12/14/iphone-handoff-now-rolling-out-on-verizon-for-10-per-month/",
+       "published": "2026-12-14T18:29:50Z",
+       "official": false
+      }
+     ]
+    },
+    {
+     "id": "8c106f531851",
+     "title": "Apple Sanctions Enforcement Disrupts Expatriate Russian Developers",
+     "summary": "Apple's automated compliance procedures for European Union sanctions on Russia have mistakenly led to Developer Program account closures for engineers who relocated abroad years ago.",
+     "importance": 3,
+     "label": "REPORTED",
+     "category": "Tech",
+     "published": "2026-12-15T03:01:19Z",
+     "outlet_count": 2,
+     "sources": [
+      {
+       "outlet": "9to5Mac",
+       "title": "Report: Apple’s enforcement of EU sanctions hits developers who left Russia years ago [U]",
+       "url": "https://9to5mac.com/2026/12/14/report-apples-enforcement-of-eu-sanctions-hits-developers-who-left-russia-years-ago/",
+       "published": "2026-12-15T03:01:19Z",
+       "official": false
+      },
+      {
+       "outlet": "Ars Technica",
+       "title": "Apple’s messy compliance with Russia sanctions hits developers who left country",
+       "url": "https://arstechnica.com/tech-policy/2026/12/apples-messy-compliance-with-russia-sanctions-hits-developers-who-left-country/",
+       "published": "2026-12-14T21:18:21Z",
+       "official": false
+      }
+     ]
+    },
+    {
+     "id": "73e68ecc5c0b",
+     "title": "Safari Adds Global Privacy Control Toggle in OS Updates",
+     "summary": "Apple added an integrated Global Privacy Control switch across its latest browser updates, instructing sites automatically not to sell or share user behavioral data.",
+     "importance": 3,
+     "label": "REPORTED",
+     "category": "Tech",
+     "published": "2026-12-14T22:50:55Z",
+     "outlet_count": 1,
+     "sources": [
+      {
+       "outlet": "MacRumors",
+       "title": "Safari in iOS 27.3 Can Tell Websites Not to Sell Your Data",
+       "url": "https://www.macrumors.com/2026/12/14/ios-27-3-global-privacy-control/",
+       "published": "2026-12-14T22:50:55Z",
+       "official": false
+      }
+     ]
+    },
+    {
+     "id": "1704b1c03cb5",
+     "title": "European Outage Disrupts Microsoft 365, Teams, and SharePoint",
+     "summary": "Microsoft is troubleshooting an ongoing service degradation primarily impacting European enterprise customers accessing Teams, OneDrive, and SharePoint.",
+     "importance": 3,
+     "label": "REPORTED",
+     "category": "Tech",
+     "published": "2026-12-14T17:49:03Z",
+     "outlet_count": 2,
+     "sources": [
+      {
+       "outlet": "TechCrunch",
+       "title": "Microsoft is investigating a new outage affecting Microsoft 365 services, including Teams",
+       "url": "https://techcrunch.com/2026/12/14/microsoft-is-investigating-a-new-outage-affecting-microsoft-365-services-including-teams/",
+       "published": "2026-12-14T17:49:03Z",
+       "official": false
+      },
+      {
+       "outlet": "Hacker News (100+ points)",
+       "title": "Service Degradation on Microsoft 365",
+       "url": "https://status.cloud.microsoft/#2026-12-14",
+       "published": "2026-12-14T15:21:29Z",
+       "official": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Gaming",
+   "stories": [
+    {
+     "id": "315b4dcada3e",
+     "title": "Halo: Campaign Evolved Adds Free Firefight Mode and Theater",
+     "summary": "343 Industries and Xbox released a free winter update for Halo: Campaign Evolved, introducing the co-op PvE Firefight mode alongside Theater recording support.",
+     "importance": 4,
+     "label": "CONFIRMED",
+     "category": "Gaming",
+     "published": "2026-12-14T14:30:00Z",
+     "outlet_count": 3,
+     "sources": [
+      {
+       "outlet": "Xbox Wire",
+       "title": "Grab Your Fireteam – Firefight Is Back in Halo: Campaign Evolved on December 15",
+       "url": "https://news.xbox.com/en-us/2026/12/14/halo-campaign-evolved-firefight-release-date/",
+       "published": "2026-12-14T14:00:00Z",
+       "official": true
+      },
+      {
+       "outlet": "VGC",
+       "title": "Halo Campaign Evolved is getting a free co-op PvE Firefight update this week",
+       "url": "https://www.videogameschronicle.com/news/halo-campaign-evolved-is-getting-a-free-co-op-pve-firefight-update-this-week/",
+       "published": "2026-12-14T11:17:49Z",
+       "official": false
+      },
+      {
+       "outlet": "Pure Xbox",
+       "title": "Halo: Campaign Evolved Gets Free Firefight Winter Update This Week, Full Patch Notes Revealed",
+       "url": "https://www.purexbox.com/news/2026/12/halo-campaign-evolved-gets-free-firefight-winter-update-this-week-full-patch-notes-revealed",
+       "published": "2026-12-14T14:30:00Z",
+       "official": false
+      }
+     ]
+    },
+    {
+     "id": "29e9ae3f2601",
+     "title": "Xbox Fixes Moderation Bug Triggered by Grand Theft Auto 6 Achievement",
+     "summary": "Microsoft has resolved an issue where automated Xbox Network moderation systems mistakenly issued account bans to players who unlocked a GTA 6 achievement containing strong language.",
+     "importance": 3,
+     "label": "REPORTED",
+     "category": "Gaming",
+     "published": "2026-12-14T17:55:56Z",
+     "outlet_count": 3,
+     "sources": [
+      {
+       "outlet": "Pure Xbox",
+       "title": "Xbox Is Reversing Player Bans For Earning A GTA 6 Achievement",
+       "url": "https://www.purexbox.com/news/2026/12/xbox-is-reversing-player-bans-for-earning-a-gta-6-achievement",
+       "published": "2026-12-14T11:00:00Z",
+       "official": false
+      },
+      {
+       "outlet": "VGC",
+       "title": "Xbox says players are being ‘incorrectly suspended’ after earning GTA 6 achievement with swearing in its title",
+       "url": "https://www.videogameschronicle.com/news/xbox-says-players-are-being-incorrectly-suspended-after-earning-gta-6-achievement-with-swearing-in-its-title/",
+       "published": "2026-12-14T10:02:14Z",
+       "official": false
+      },
+      {
+       "outlet": "Ars Technica",
+       "title": "Trolls exploit Xbox moderation to get players suspended over GTA VI achievement",
+       "url": "https://arstechnica.com/gaming/2026/12/trolls-exploit-xbox-moderation-to-get-players-suspended-over-gta-vi-achievement/",
+       "published": "2026-12-14T17:55:56Z",
+       "official": false
+      }
+     ]
+    },
+    {
+     "id": "16b499d0f354",
+     "title": "Larian Schedules 90-Minute Divinity Gameplay Showcase for PAX East",
+     "summary": "Larian Studios announced plans to reveal extensive gameplay for its next Divinity title at PAX East, claiming its scope and branching systems surpass Baldur's Gate 3.",
+     "importance": 4,
+     "label": "REPORTED",
+     "category": "Gaming",
+     "published": "2026-12-14T17:06:04Z",
+     "outlet_count": 4,
+     "sources": [
+      {
+       "outlet": "VGC",
+       "title": "Larian sets Divinity gameplay reveal, says it ‘makes Baldur’s Gate 3 look like a linear game’",
+       "url": "https://www.videogameschronicle.com/news/larian-sets-divinity-gameplay-reveal-says-it-makes-baldurs-gate-3-look-like-a-linear-game/",
+       "published": "2026-12-14T17:06:04Z",
+       "official": false
+      },
+      {
+       "outlet": "Gematsu",
+       "title": "Divinity gameplay reveal set for PAX East 2027",
+       "url": "https://www.gematsu.com/2026/12/divinity-gameplay-reveal-set-for-pax-east-2027",
+       "published": "2026-12-14T14:05:36Z",
+       "official": false
+      },
+      {
+       "outlet": "Eurogamer",
+       "title": "After the runaway success of Baldur's Gate 3, we're finally getting our first look at Larian's Divinity gameplay.... in April 2027",
+       "url": "https://www.eurogamer.net/after-the-runaway-success-of-baldurs-gate-3-were-finally-getting-our-first-look-at-larians-divinity-gameplay-in-april-2027",
+       "published": "2026-12-14T14:47:00Z",
+       "official": false
+      },
+      {
+       "outlet": "PC Gamer",
+       "title": "Swen Vincke sniffs lizard semen and throws his dev team into a cauldron to announce Larian will reveal Divinity gameplay at PAX East",
+       "url": "https://www.pcgamer.com/games/rpg/swen-vinke-sniffs-lizard-semen-and-throws-his-dev-team-into-a-cauldron-to-announce-larian-will-reveal-divinity-gameplay-at-pax-east/",
+       "published": "2026-12-14T15:52:12Z",
+       "official": false
+      }
+     ]
+    },
+    {
+     "id": "f0eb32f3d31f",
+     "title": "Nintendo Updates eShop Guidelines to Filter Clones and Shovelware",
+     "summary": "Nintendo has revised its developer guidelines for the Switch and Switch 2 digital storefronts to crack down on low-effort shovelware, asset flips, and copycat titles.",
+     "importance": 3,
+     "label": "REPORTED",
+     "category": "Gaming",
+     "published": "2026-12-14T18:37:00Z",
+     "outlet_count": 2,
+     "sources": [
+      {
+       "outlet": "GoNintendo",
+       "title": "Nintendo updates eShop guidelines to fight back against copycat games and more",
+       "url": "https://gonintendo.com/contents/68206-nintendo-updates-eshop-guidelines-to-fight-back-against-copycat-games-and-more",
+       "published": "2026-12-14T18:37:00Z",
+       "official": false
+      },
+      {
+       "outlet": "Eurogamer",
+       "title": "Nintendo's updated guidelines seemingly aim to tackle low-effort shovelware and copycat games on the Switch and Switch 2 eShop",
+       "url": "https://www.eurogamer.net/nintendo-guidelines-switch-eshop-shovelware",
+       "published": "2026-12-14T18:31:00Z",
+       "official": false
+      }
+     ]
+    },
+    {
+     "id": "3e6db003ef70",
+     "title": "Nintendo Switch Online Adds Three SNES Classics",
+     "summary": "Nintendo has expanded its Super Nintendo digital library for Switch Online subscribers with Dragon View, Mr. Nutz, and Umihara Kawase.",
+     "importance": 2,
+     "label": "REPORTED",
+     "category": "Gaming",
+     "published": "2026-12-15T01:08:24Z",
+     "outlet_count": 3,
+     "sources": [
+      {
+       "outlet": "Gematsu",
+       "title": "SNES – Nintendo Classics adds Dragon View, Mr. Nutz, and Umihara Kawase",
+       "url": "https://www.gematsu.com/2026/12/snes-nintendo-classics-adds-dragon-view-mr-nutz-and-umihara-kawase",
+       "published": "2026-12-15T01:08:24Z",
+       "official": false
+      },
+      {
+       "outlet": "GoNintendo",
+       "title": "Dragon View, MR. Nutz & Umihara Kawase now available for Switch Online members",
+       "url": "https://gonintendo.com/contents/68222-dragon-view-mr-nutz-umihara-kawase-now-available-for-switch-online-members",
+       "published": "2026-12-15T01:02:00Z",
+       "official": false
+      },
+      {
+       "outlet": "Wario64",
+       "title": "Mr. Nutz, Dragon View, Umihara Kawase available on Super NES Nintendo Classics",
+       "url": "https://www.youtube.com/watch?v=zGwI1e2INY8",
+       "published": "2026-12-15T01:04:31Z",
+       "official": false
+      }
+     ]
+    },
+    {
+     "id": "50cacbd162dd",
+     "title": "Battle for the Grid Studio nWay Shuts Down",
+     "summary": "Game developer nWay has closed its operations following the recent digital delisting of Power Rangers: Battle for the Grid and an unsuccessful pivot into Web3 gaming projects.",
+     "importance": 3,
+     "label": "REPORTED",
+     "category": "Gaming",
+     "published": "2026-12-15T01:05:00Z",
+     "outlet_count": 2,
+     "sources": [
+      {
+       "outlet": "Nintendo Life",
+       "title": "Power Rangers: Battle For The Grid Developer nWay Shuts Down",
+       "url": "https://www.nintendolife.com/news/2026/12/power-rangers-battle-for-the-grid-developer-nway-shuts-down",
+       "published": "2026-12-15T01:05:00Z",
+       "official": false
+      },
+      {
+       "outlet": "PC Gamer",
+       "title": "After pivoting to Web3 gaming and NFTs, Power Rangers: Battle for the Grid developer nWay is shutting down",
+       "url": "https://www.pcgamer.com/games/fighting/after-pivoting-to-web3-gaming-and-nfts-power-rangers-battle-for-the-grid-developer-nway-is-shutting-down/",
+       "published": "2026-12-14T16:42:23Z",
+       "official": false
+      }
+     ]
+    },
+    {
+     "id": "89bcadaeb6e8",
+     "title": "Roblox Pilots Skippable Pre-Roll Video Ads on Mobile",
+     "summary": "Roblox has started testing skippable video ads before select free-to-play mobile experiences, offering participating experience creators a 70 percent cut of ad revenues.",
+     "importance": 2,
+     "label": "REPORTED",
+     "category": "Gaming",
+     "published": "2026-12-15T08:50:01Z",
+     "outlet_count": 2,
+     "sources": [
+      {
+       "outlet": "GamesIndustry.biz",
+       "title": "Roblox implements pre-roll ads in free-to-play games for small number of mobile users",
+       "url": "https://www.gamesindustry.biz/roblox-implements-pre-roll-ads-in-free-to-play-games-for-small-number-of-mobile-users",
+       "published": "2026-12-15T08:46:40Z",
+       "official": false
+      },
+      {
+       "outlet": "GamesBeat via Techmeme",
+       "title": "Roblox begins testing skippable pre-roll video ads for a small percentage of its mobile users on some free-to-play games, offering creators a 70% revenue share",
+       "url": "https://gamesbeat.com/roblox-to-begin-serving-pre-roll-ads-to-players-on-december-15/",
+       "published": "2026-12-15T08:50:01Z",
+       "official": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "US",
+   "stories": [
+    {
+     "id": "cf657de9356a",
+     "title": "Federal Judge Dismisses Classified Leak Indictment Against James Comey",
+     "summary": "A federal judge threw out the criminal case accusing former FBI Director James Comey of disclosing classified material to the press, ending the Justice Department's repeated efforts to prosecute him.",
+     "importance": 4,
+     "label": "REPORTED",
+     "category": "US",
+     "published": "2026-12-15T08:38:01Z",
+     "outlet_count": 11,
+     "sources": [
+      {
+       "outlet": "The Wall Street Journal",
+       "title": "Judge Dismisses Classified-Leak Case Against James Comey",
+       "url": "https://www.wsj.com/us-news/law/judge-dismisses-criminal-case-against-james-comey-alleging-classified-leaks-d0b2d8bf?mod=rss_usnews",
+       "published": "2026-12-14T22:36:00Z",
+       "official": false
+      },
+      {
+       "outlet": "Fox News",
+       "title": "Trump-nominated judge dismisses DOJ's third attempt to prosecute James Comey",
+       "url": "https://www.foxnews.com/politics/trump-nominated-judge-dismisses-dojs-third-attempt-prosecute-james-comey",
+       "published": "2026-12-14T21:01:28Z",
+       "official": false
+      },
+      {
+       "outlet": "CBC News",
+       "title": "U.S. federal judge throws out charges against James Comey related to alleged classified leak",
+       "url": "https://www.cbc.ca/news/world/james-comey-charges-thrown-out-classified-info-leak-9.7461339?cmp=rss",
+       "published": "2026-12-14T21:18:27Z",
+       "official": false
+      },
+      {
+       "outlet": "The Daily Caller",
+       "title": "Trump-Appointed Judge Throws Out Comey Charge",
+       "url": "https://dailycaller.com/2026/12/14/judge-throws-out-comey-charge",
+       "published": "2026-12-14T21:18:37Z",
+       "official": false
+      },
+      {
+       "outlet": "Axios",
+       "title": "Judge tosses charges against James Comey",
+       "url": "https://www.axios.com/2026/12/14/james-comey-charges-tossed-judge",
+       "published": "2026-12-14T21:23:58Z",
+       "official": false
+      },
+      {
+       "outlet": "Yahoo News",
+       "title": "Judge dismisses DOJ's latest prosecution of ex-FBI chief James Comey",
+       "url": "https://www.yahoo.com/news/politics/articles/us-judge-dismisses-trump-dojs-204324617.html",
+       "published": "2026-12-14T21:51:42Z",
+       "official": false
+      },
+      {
+       "outlet": "NBC News",
+       "title": "Judge dismisses D.C. criminal case against Comey alleging he helped leak classified information",
+       "url": "https://www.nbcnews.com/video/judge-dismisses-d-c-criminal-case-against-comey-alleging-he-helped-leak-classified-information-275255365682",
+       "published": "2026-12-14T22:27:33Z",
+       "official": false
+      },
+      {
+       "outlet": "The Washington Post",
+       "title": "Federal charges accusing James Comey of leaking to media are dismissed",
+       "url": "https://www.washingtonpost.com/national-security/2026/12/14/federal-charges-accusing-james-comey-leaking-media-are-dismissed/",
+       "published": "2026-12-14T23:55:40Z",
+       "official": false
+      },
+      {
+       "outlet": "CBS News",
+       "title": "Judge dismisses DOJ's latest attempt to charge James Comey",
+       "url": "https://www.cbsnews.com/news/judge-dismisses-doj-attempt-charge-james-comey/",
+       "published": "2026-12-15T01:51:16Z",
+       "official": false
+      },
+      {
+       "outlet": "BBC News",
+       "title": "Judge throws out classified leak case against former FBI boss James Comey",
+       "url": "https://www.bbc.co.uk/news/articles/c893rvrl5n29o?at_medium=RSS&at_campaign=rss",
+       "published": "2026-12-15T02:06:56Z",
+       "official": false
+      },
+      {
+       "outlet": "NPR News",
+       "title": "Judge dismisses classified leak case against ex-FBI director James Comey",
+       "url": "https://www.npr.org/2026/12/15/nx-s1-6079609/judge-dismisses-case-james-comey",
+       "published": "2026-12-15T08:38:01Z",
+       "official": false
+      }
+     ]
+    },
+    {
+     "id": "0ac435af3d6c",
+     "title": "Supreme Court Allows State Laws Mandating Classroom Ten Commandments Displays",
+     "summary": "The US Supreme Court declined to take up a legal challenge against state statutes that require public school classrooms to display the Ten Commandments, keeping the policies in effect.",
+     "importance": 4,
+     "label": "REPORTED",
+     "category": "US",
+     "published": "2026-12-15T00:35:00Z",
+     "outlet_count": 6,
+     "sources": [
+      {
+       "outlet": "HuffPost",
+       "title": "Supreme Court Rejects Challenge To Laws Requiring Ten Commandments In Public Schools",
+       "url": "https://www.huffpost.com/entry/supreme-court-ten-commandments-schools_n_6b200a2fe4b0a3b641e91510",
+       "published": "2026-12-14T15:30:15Z",
+       "official": false
+      },
+      {
+       "outlet": "Axios",
+       "title": "Supreme Court lets Louisiana, Texas mandate Ten Commandments in public schools",
+       "url": "https://www.axios.com/local/new-orleans/2026/12/14/supreme-court-ten-commandments-schools-texas-louisiana",
+       "published": "2026-12-14T16:27:56Z",
+       "official": false
+      },
+      {
+       "outlet": "The Federalist",
+       "title": "SCOTUS Rejects Challenge To Texas Law Requiring Ten Commandments In Classrooms",
+       "url": "https://thefederalist.com/2026/12/14/scotus-rejects-challenge-to-texas-law-requiring-ten-commandments-in-classrooms/?utm_source=rss&utm_medium=rss&utm_campaign=scotus-rejects-challenge-to-texas-law-requiring-ten-commandments-in-classrooms",
+       "published": "2026-12-14T17:47:18Z",
+       "official": false
+      },
+      {
+       "outlet": "NPR News",
+       "title": "Supreme Court leaves in place laws requiring Ten Commandments in public schools",
+       "url": "https://www.npr.org/2026/12/14/nx-s1-6078503/supreme-court-texas-ten-commandments",
+       "published": "2026-12-14T22:01:23Z",
+       "official": false
+      },
+      {
+       "outlet": "PBS NewsHour",
+       "title": "News Wrap: Supreme Court allows states to require Ten Commandments in classrooms",
+       "url": "https://www.pbs.org/newshour/show/news-wrap-supreme-court-allows-states-to-require-ten-commandments-in-classrooms",
+       "published": "2026-12-14T23:50:57Z",
+       "official": false
+      },
+      {
+       "outlet": "The Guardian",
+       "title": "‘We are devastated’: Texas plaintiffs in Ten Commandments in schools case condemn US supreme court decision",
+       "url": "https://www.theguardian.com/us-news/live/2026/dec/14/house-farm-bill-vote-nvidia-g20-politics-blog-latest-updates",
+       "published": "2026-12-15T00:35:00Z",
+       "official": false
+      }
+     ]
+    },
+    {
+     "id": "c6c8ae69e687",
+     "title": "Two Jetliners Collide on JFK Airport Taxiway",
+     "summary": "Two commercial aircraft suffered tail contact while taxiing on the tarmac at John F. Kennedy International Airport in New York, causing minor injuries to three people.",
+     "importance": 3,
+     "label": "REPORTED",
+     "category": "US",
+     "published": "2026-12-15T10:00:02Z",
+     "outlet_count": 8,
+     "sources": [
+      {
+       "outlet": "The Wall Street Journal",
+       "title": "Two Planes Collide on Taxiway at JFK Airport",
+       "url": "https://www.wsj.com/us-news/two-planes-collide-on-taxiway-at-jfk-airport-87a6d804?mod=rss_usnews",
+       "published": "2026-12-15T08:56:00Z",
+       "official": false
+      },
+      {
+       "outlet": "Yahoo News",
+       "title": "Passenger planes collide on ground at JFK airport, leaving at least 3 people injured",
+       "url": "https://nypost.com/2026/12/15/us-news/delta-el-al-passenger-planes-collide-at-jfk-airport/",
+       "published": "2026-12-15T07:31:53Z",
+       "official": false
+      },
+      {
+       "outlet": "The Hindu",
+       "title": "Two aircraft collide on taxiway at New York’s JFK airport: report",
+       "url": "https://www.thehindu.com/news/international/two-aircraft-collide-on-taxiway-at-new-yorks-jfk-airport-report/article71817061.ece",
+       "published": "2026-12-15T07:52:32Z",
+       "official": false
+      },
+      {
+       "outlet": "CBS News",
+       "title": "3 injured after 2 aircraft collide at John F. Kennedy airport",
+       "url": "https://www.cbsnews.com/news/plane-collision-jfk-airport-el-al-endeavor-tail-strike/",
+       "published": "2026-12-15T08:47:51Z",
+       "official": false
+      },
+      {
+       "outlet": "NBC News",
+       "title": "Two planes collide on JFK airport tarmac; minor injuries reported",
+       "url": "https://www.nbcnews.com/news/us-news/two-planes-collide-jfk-airport-tarmac-minor-injuries-el-al-endeavour-rcna614664",
+       "published": "2026-12-15T09:05:43Z",
+       "official": false
+      },
+      {
+       "outlet": "South China Morning Post",
+       "title": "Tails of 2 planes collide on tarmac at New York’s JFK Airport",
+       "url": "https://www.scmp.com/news/world/united-states-canada/article/3378161/tails-2-planes-collide-tarmac-new-yorks-jfk-airport",
+       "published": "2026-12-15T09:06:17Z",
+       "official": false
+      },
+      {
+       "outlet": "The Daily Beast",
+       "title": "Jets Collide at Major Airport Leaving Three Injured",
+       "url": "https://www.thedailybeast.com/two-planes-collide-at-new-yorks-john-f-kennedy-international-airport-leaving-three-injured",
+       "published": "2026-12-15T10:00:02Z",
+       "official": false
+      }
+     ]
+    },
+    {
+     "id": "120ab9180491",
+     "title": "California Supreme Court Poised to Reject Newsom's Death Row Commutations",
+     "summary": "Justices on California's Supreme Court signaled during arguments that Governor Gavin Newsom lacks the necessary judicial approval to issue blanket commutations for the state's condemned inmates.",
+     "importance": 3,
+     "label": "REPORTED",
+     "category": "US",
+     "published": "2026-12-15T09:12:28Z",
+     "outlet_count": 4,
+     "sources": [
+      {
+       "outlet": "NPR Politics",
+       "title": "California's Supreme Court set to reject Gov. Newsom's death penalty commutations",
+       "url": "https://www.npr.org/2026/12/15/nx-s1-6078549/californias-supreme-court-set-to-reject-gov-newsoms-death-penalty-commutations",
+       "published": "2026-12-15T09:12:28Z",
+       "official": false
+      },
+      {
+       "outlet": "Yahoo News",
+       "title": "California Supreme Court signals it will block Newsom's death penalty commutations",
+       "url": "https://www.yahoo.com/news/politics/articles/california-supreme-court-hears-arguments-223331012.html",
+       "published": "2026-12-14T22:33:31Z",
+       "official": false
+      },
+      {
+       "outlet": "Washington Examiner",
+       "title": "California Supreme Court signals Newsom one vote short of death row commutations",
+       "url": "https://www.washingtonexaminer.com/news/justice/4834350/california-supreme-court-newsom-vote-death-row/",
+       "published": "2026-12-15T03:49:55Z",
+       "official": false
+      },
+      {
+       "outlet": "The Washington Post",
+       "title": "California’s high court says it may reject Newsom’s death row mass commutation",
+       "url": "https://www.washingtonpost.com/nation/2026/12/14/california-supreme-court-weighs-legality-newsoms-death-row-commutations/",
+       "published": "2026-12-15T04:50:11Z",
+       "official": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "World",
+   "stories": [
+    {
+     "id": "035ee8293897",
+     "title": "Amazon Indigenous Rights Leader Chief Raoni Metuktire Dies at 94",
+     "summary": "Chief Raoni Metuktire, the internationally recognized Kayapo leader who spent decades campaigning against Amazon deforestation and defending Brazilian indigenous territory, has died following cancer treatment.",
+     "importance": 4,
+     "label": "REPORTED",
+     "category": "World",
+     "published": "2026-12-15T09:43:04Z",
+     "outlet_count": 5,
+     "sources": [
+      {
+       "outlet": "Times of India",
+       "title": "Brazilian indigenous leader Raoni who fought to protect Amazon, dies",
+       "url": "https://timesofindia.indiatimes.com/world/rest-of-world/brazilian-indigenous-leader-raoni-who-fought-to-protect-amazon-dies/articleshow/136753100.cms",
+       "published": "2026-12-15T09:43:04Z",
+       "official": false
+      },
+      {
+       "outlet": "NPR News",
+       "title": "Brazil's Chief Raoni, who took the fight for the Amazon global, dies at 94",
+       "url": "https://www.npr.org/2026/12/14/nx-s1-5884852/brazil-chief-raoni-dies",
+       "published": "2026-12-14T19:04:49Z",
+       "official": false
+      },
+      {
+       "outlet": "Deutsche Welle (Germany)",
+       "title": "Brazil: Indigenous Amazonian leader Raoni Metuktire dies",
+       "url": "https://www.dw.com/en/brazil-indigenous-amazonian-leader-raoni-metuktire-dies/a-80224308?maca=en-rss-en-all-1573-rdf",
+       "published": "2026-12-14T21:34:00Z",
+       "official": false
+      },
+      {
+       "outlet": "New York Times",
+       "title": "Raoni Metuktire, Amazonian Chief Who Defended Indigenous Rights, Has Died",
+       "url": "https://www.nytimes.com/2026/12/14/world/americas/raoni-metuktire-dead.html",
+       "published": "2026-12-14T23:23:23Z",
+       "official": false
+      },
+      {
+       "outlet": "BBC News",
+       "title": "'Guardian of the Amazon' - Chief Raoni Metuktire dies aged 94",
+       "url": "https://www.bbc.co.uk/news/videos/c6gqxw2g0gydo?at_medium=RSS&at_campaign=rss",
+       "published": "2026-12-15T04:14:31Z",
+       "official": false
+      }
+     ]
+    },
+    {
+     "id": "add091319504",
+     "title": "G20 Summit Navigates Diverging US and Chinese Diplomatic Postures",
+     "summary": "President Trump placed Chinese President Xi Jinping in prominent diplomatic settings at the G20 meeting while pressing allies on trade deficits and regional security commitments.",
+     "importance": 3,
+     "label": "REPORTED",
+     "category": "World",
+     "published": "2026-12-15T09:30:08Z",
+     "outlet_count": 5,
+     "sources": [
+      {
+       "outlet": "South China Morning Post",
+       "title": "Xi mingles with Google, Palantir and OpenAI chiefs at Trump’s Mar-a-Lago G20 banquet",
+       "url": "https://www.scmp.com/news/china/diplomacy/article/3378156/xi-mingles-witkoff-altman-and-pichai-trumps-mar-lago-g20-banquet",
+       "published": "2026-12-15T09:30:08Z",
+       "official": false
+      },
+      {
+       "outlet": "The Copenhagen Post (Denmark)",
+       "title": "Xi arrives in Miami for G20 summit",
+       "url": "https://cphpost.dk/2026-12-14/global/xi-arrives-in-miami-for-g20-summit/",
+       "published": "2026-12-14T16:30:32Z",
+       "official": false
+      },
+      {
+       "outlet": "CNA (Singapore)",
+       "title": "Xi, Trump split on tariffs ahead of trade talks at G20 summit",
+       "url": "https://www.channelnewsasia.com/world/us-china-tariffs-xi-trump-trade-talks-g20-summit-6715901",
+       "published": "2026-12-14T23:49:00Z",
+       "official": false
+      },
+      {
+       "outlet": "Bloomberg",
+       "title": "Trump Elevates Xi to G20 Spotlight While Sidelining US Allies",
+       "url": "https://www.bloomberg.com/news/videos/2026-12-15/daybreak-europe-12-15-2026-video",
+       "published": "2026-12-15T08:24:33Z",
+       "official": false,
+       "also": [
+        {
+         "title": "Trump Elevates Xi at G20 Summit",
+         "url": "https://www.bloomberg.com/news/videos/2026-12-15/trump-elevates-xi-at-g20-summit-video",
+         "published": "2026-12-15T06:55:04Z"
+        },
+        {
+         "title": "Trump Elevates Xi to G20 Spotlight While Sidelining US Allies",
+         "url": "https://www.bloomberg.com/news/articles/2026-12-15/trump-wraps-debut-g20-day-china-xi-miami-doral-florida-leaders",
+         "published": "2026-12-15T05:15:18Z"
+        }
+       ]
+      },
+      {
+       "outlet": "The Straits Times",
+       "title": "Trump elevates Xi to G20 spotlight while sidelining US allies",
+       "url": "https://www.straitstimes.com/world/trump-elevates-xi-to-g20-spotlight-while-sidelining-us-allies",
+       "published": "2026-12-15T08:01:01Z",
+       "official": false
+      }
+     ]
+    },
+    {
+     "id": "3603eccbfbc8",
+     "title": "Colombia Severs Diplomatic Relations With Cuba and Nicaragua",
+     "summary": "Colombian President Abelardo de la Espriella has broken formal ties with the governments in Havana and Managua, following through on key conservative foreign policy pledges.",
+     "importance": 3,
+     "label": "REPORTED",
+     "category": "World",
+     "published": "2026-12-15T10:16:00Z",
+     "outlet_count": 2,
+     "sources": [
+      {
+       "outlet": "Deutsche Welle (Germany)",
+       "title": "Colombia cuts diplomatic ties with Cuba and Nicaragua",
+       "url": "https://www.dw.com/en/colombia-cuts-diplomatic-ties-with-cuba-and-nicaragua/a-80226434?maca=en-rss-en-all-1573-rdf",
+       "published": "2026-12-15T10:16:00Z",
+       "official": false
+      },
+      {
+       "outlet": "Euronews",
+       "title": "Colombia cuts diplomatic ties with Cuba and Nicaragua, president de la Espriella says",
+       "url": "https://www.euronews.com/2026/12/15/colombia-cuts-diplomatic-ties-with-cuba-and-nicaragua-president-de-la-espriella-says",
+       "published": "2026-12-15T10:08:40Z",
+       "official": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Europe",
+   "stories": [
+    {
+     "id": "405e75bc84a7",
+     "title": "Russia Declares Holiday Ceasefires as G20 Debate on Ukraine Continues",
+     "summary": "Moscow confirmed temporary ceasefires across Christmas and New Year periods in Ukraine as Donald Trump urged European leaders at the G20 to temper negotiating demands and pursue terms with Vladimir Putin.",
+     "importance": 5,
+     "label": "REPORTED",
+     "category": "Europe",
+     "published": "2026-12-15T09:07:23Z",
+     "outlet_count": 12,
+     "sources": [
+      {
+       "outlet": "MercoPress (South Atlantic)",
+       "title": "Putin tells G20 the war in Ukraine is 'not an illegal invasion'",
+       "url": "https://en.mercopress.com/2026/12/14/putin-tells-g20-the-war-in-ukraine-is-not-an-illegal-invasion?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
+       "published": "2026-12-14T22:10:00Z",
+       "official": false
+      },
+      {
+       "outlet": "France 24",
+       "title": "Putin denies Russian 'invasion' of Ukraine in speech to G20",
+       "url": "https://www.france24.com/en/putin-denies-russian-invasion-of-ukraine-in-speech-to-g20",
+       "published": "2026-12-14T20:07:37Z",
+       "official": false,
+       "also": [
+        {
+         "title": "Russia confirms three holiday ceasefires in Ukraine",
+         "url": "https://www.france24.com/en/europe/20261214-russia-pledges-three-holiday-ceasefires-in-ukraine",
+         "published": "2026-12-14T15:12:51Z"
+        }
+       ]
+      },
+      {
+       "outlet": "BBC News",
+       "title": "Trump says 'it takes two to tango' to end war in Ukraine after Putin addresses G20",
+       "url": "https://www.bbc.co.uk/news/articles/c5y4jzjxy7wko?at_medium=RSS&at_campaign=rss",
+       "published": "2026-12-15T08:08:27Z",
+       "official": false,
+       "also": [
+        {
+         "title": "Russia confirms Christmas and New Year ceasefires in Ukraine",
+         "url": "https://www.bbc.co.uk/news/articles/ckq6e3jy6gv5o?at_medium=RSS&at_campaign=rss",
+         "published": "2026-12-14T16:23:19Z"
+        }
+       ]
+      },
+      {
+       "outlet": "Axios",
+       "title": "Trump: Putin agrees to extend holiday ceasefire with Ukraine",
+       "url": "https://www.axios.com/2026/12/14/ukraine-war-ceasefire-putin-zelensky-trump",
+       "published": "2026-12-14T17:25:20Z",
+       "official": false
+      },
+      {
+       "outlet": "The Kyiv Independent (Ukraine)",
+       "title": "Ukraine war latest: Russia confirms ceasefire for Christmas, New Year holidays",
+       "url": "https://kyivindependent.com/ukraine-war-latest-russia-confirms-ceasefire-for-christmas-new-year-holidays/",
+       "published": "2026-12-14T18:54:11Z",
+       "official": false
+      },
+      {
+       "outlet": "CBC News",
+       "title": "Putin tells G20 his war against Ukraine is not an invasion",
+       "url": "https://www.cbc.ca/news/world/g20-summit-trump-putin-russia-ukraine-war-invasion-9.7461020?cmp=rss",
+       "published": "2026-12-14T19:12:28Z",
+       "official": false
+      },
+      {
+       "outlet": "Yahoo News",
+       "title": "Western leaders press Putin to end the war in Ukraine at Trump's G20",
+       "url": "https://www.yahoo.com/news/politics/articles/trump-gathers-world-leaders-south-063403553.html",
+       "published": "2026-12-15T03:16:46Z",
+       "official": false
+      },
+      {
+       "outlet": "CBS News",
+       "title": "Europeans challenge Putin on Ukraine invasion at G20 summit",
+       "url": "https://www.cbsnews.com/news/trump-g20-european-leaders-russia-putin-ukraine-invasion-g20/",
+       "published": "2026-12-15T04:27:50Z",
+       "official": false
+      },
+      {
+       "outlet": "Al Jazeera",
+       "title": "Full speech: Putin tells G20 Ukraine war was not an ‘invasion’",
+       "url": "https://www.aljazeera.com/news/2026/12/15/full-speech-putin-tells-g20-ukraine-war-was-not-an-invasion?traffic_source=rss",
+       "published": "2026-12-15T07:03:02Z",
+       "official": false
+      },
+      {
+       "outlet": "TheJournal.ie (Ireland)",
+       "title": "Trump pushes back on Putin criticism at G20 and says ‘it takes two to tango’ to end Ukraine war",
+       "url": "https://www.thejournal.ie/trump-pushes-back-on-putin-criticism-says-it-takes-two-to-tango-t-7258837-Dec2026/",
+       "published": "2026-12-15T07:42:09Z",
+       "official": false
+      },
+      {
+       "outlet": "Meduza (Russia)",
+       "title": "Trump tells European leaders Zelensky’s demands are ‘too radical,’ insists ‘it takes two to tango’ to end Ukraine war, Washington Post reports",
+       "url": "https://meduza.io/en/news/2026/12/15/trump-tells-european-leaders-zelensky-s-demands-are-too-radical-insists-it-takes-two-to-tango-to-end-ukraine-war-washington-post-reports",
+       "published": "2026-12-15T08:24:21Z",
+       "official": false
+      },
+      {
+       "outlet": "Times of India",
+       "title": "Putin tells G20 Russia is ready for Ukraine peace deal; Europe says he can end war today",
+       "url": "https://timesofindia.indiatimes.com/world/europe/putin-tells-g20-russia-is-ready-for-ukraine-peace-deal-europe-says-he-can-end-war-today/articleshow/136752460.cms",
+       "published": "2026-12-15T09:07:23Z",
+       "official": false
+      }
+     ]
+    },
+    {
+     "id": "862cccd59549",
+     "title": "European Central Bank Chooses Birds and Rivers for Redesigned Euro Banknotes",
+     "summary": "The ECB announced that upcoming euro currency notes entering circulation in 2030 will feature European wildlife and natural waterways, representing the currency's first comprehensive visual redesign.",
+     "importance": 3,
+     "label": "REPORTED",
+     "category": "Europe",
+     "published": "2026-12-15T10:15:14Z",
+     "outlet_count": 5,
+     "sources": [
+      {
+       "outlet": "DutchNews.nl (Netherlands)",
+       "title": "Birds and rivers chosen for new euro banknotes",
+       "url": "https://www.dutchnews.nl/2026/12/birds-and-rivers-chosen-for-new-euro-banknotes/",
+       "published": "2026-12-15T10:15:14Z",
+       "official": false
+      },
+      {
+       "outlet": "The Guardian",
+       "title": "Storks and kingfishers to feature on redesigned euro banknotes",
+       "url": "https://www.theguardian.com/environment/2026/dec/14/storks-kingfishers-european-wildlife-redesigned-new-euro-banknotes",
+       "published": "2026-12-14T18:13:02Z",
+       "official": false
+      },
+      {
+       "outlet": "Helsinki Times (Finland)",
+       "title": "New euro banknotes to feature rivers and birds in first major redesign since 2002",
+       "url": "https://www.helsinkitimes.com/world-int/29607-new-euro-banknotes-to-feature-rivers-and-birds-in-first-major-redesign-since-2002.html",
+       "published": "2026-12-14T19:23:05Z",
+       "official": false
+      },
+      {
+       "outlet": "BBC News",
+       "title": "First major redesign of euro banknotes revealed",
+       "url": "https://www.bbc.co.uk/news/articles/cxdd1v8p9844o?at_medium=RSS&at_campaign=rss",
+       "published": "2026-12-15T02:21:05Z",
+       "official": false
+      },
+      {
+       "outlet": "The Copenhagen Post (Denmark)",
+       "title": "New euro banknotes featuring birds and rivers set to enter circulation in 2030",
+       "url": "https://cphpost.dk/2026-12-15/global/new-euro-banknotes-featuring-birds-and-rivers-set-to-enter-circulation-in-2030/",
+       "published": "2026-12-15T05:35:57Z",
+       "official": false
+      }
+     ]
+    },
+    {
+     "id": "197506c03e59",
+     "title": "Multinational Law Enforcement Operation Disrupts Akira Ransomware",
+     "summary": "Police agencies across Europe and Asia arrested a key affiliate in Romania and seized operational servers linked to Akira, a cybercrime syndicate responsible for hitting thousands of organizations globally.",
+     "importance": 4,
+     "label": "REPORTED",
+     "category": "Europe",
+     "published": "2026-12-15T09:16:36Z",
+     "outlet_count": 3,
+     "sources": [
+      {
+       "outlet": "The Kyiv Independent (Ukraine)",
+       "title": "International operation disrupts prolific Russian ransomware group Akira",
+       "url": "https://kyivindependent.com/international-operation-disrupts-prolific-russian-ransomware-group-akira/",
+       "published": "2026-12-15T09:16:36Z",
+       "official": false
+      },
+      {
+       "outlet": "CNA (Singapore)",
+       "title": "Singapore police seize infrastructure believed to be linked to Akira ransomware group in international operation",
+       "url": "https://www.channelnewsasia.com/singapore/akira-ransomware-cybercrime-police-operation-infrastructure-6716701",
+       "published": "2026-12-15T05:13:00Z",
+       "official": false
+      },
+      {
+       "outlet": "Romania Insider",
+       "title": "Key member of global ransomware group Akira arrested in Romania during international operation",
+       "url": "https://www.romania-insider.com/key-member-global-ransomware-group-akira-arrested-romania",
+       "published": "2026-12-15T08:50:47Z",
+       "official": false
+      }
+     ]
+    },
+    {
+     "id": "741015c570e9",
+     "title": "Fatal Explosion at Serbian Munitions Plant Strains European TNT Supplies",
+     "summary": "A major blast at a factory near Belgrade killed 14 individuals and damaged surrounding infrastructure, raising concerns about raw explosive supplies across the continent.",
+     "importance": 3,
+     "label": "REPORTED",
+     "category": "Europe",
+     "published": "2026-12-15T09:46:52Z",
+     "outlet_count": 3,
+     "sources": [
+      {
+       "outlet": "France 24",
+       "title": "Serbian explosives factory blast threatens Europe's tight TNT supply",
+       "url": "https://www.france24.com/en/europe/20261215-serbian-explosives-plant-blast-threatens-already-tight-european-tnt-supply",
+       "published": "2026-12-15T09:46:52Z",
+       "official": false,
+       "also": [
+        {
+         "title": "Ruins smoulder in Serbian town, two days after blast",
+         "url": "https://www.france24.com/en/video/20261214-ruins-smoulder-in-serbian-town-two-days-after-blast",
+         "published": "2026-12-14T13:17:20Z"
+        },
+        {
+         "title": "Suspicions of Russian sabotage: What caused the deadly Serbian factory blast?",
+         "url": "https://www.france24.com/en/tv-shows/press-review/20261214-suspicions-of-russian-sabotage-what-caused-the-deadly-serbian-factory-blast",
+         "published": "2026-12-14T11:05:10Z"
+        }
+       ]
+      },
+      {
+       "outlet": "The Guardian",
+       "title": "Serbians return to devastated homes to collect belongings after deadly factory blasts",
+       "url": "https://www.theguardian.com/world/2026/dec/14/serbia-explosives-factory-baric-blasts-residents-return",
+       "published": "2026-12-14T18:18:03Z",
+       "official": false,
+       "also": [
+        {
+         "title": "Ruins of Serbian explosives factory still smouldering days after fatal blast",
+         "url": "https://www.theguardian.com/world/video/2026/dec/14/ruins-of-serbian-explosives-factory-still-smouldering-days-after-fatal-blast-video",
+         "published": "2026-12-14T14:08:43Z"
+        }
+       ]
+      },
+      {
+       "outlet": "CBC News",
+       "title": "Sabotage not ruled out in deadly Serbian explosives factory blast",
+       "url": "https://www.cbc.ca/news/world/serbia-explosives-factory-blast-investigation-9.7460939?cmp=rss",
+       "published": "2026-12-14T18:11:00Z",
+       "official": false
+      }
+     ]
+    },
+    {
+     "id": "562da1a174fb",
+     "title": "Saxony-Anhalt AfD State Government Moves to Defund Public Broadcaster",
+     "summary": "The newly installed Alternative for Germany-led administration in the eastern German state began legislative steps to cancel its contract with regional public media networks.",
+     "importance": 3,
+     "label": "REPORTED",
+     "category": "Europe",
+     "published": "2026-12-15T09:34:00Z",
+     "outlet_count": 2,
+     "sources": [
+      {
+       "outlet": "Deutsche Welle (Germany)",
+       "title": "Saxony-Anhalt's AfD government moves to defund public broadcaster",
+       "url": "https://www.dw.com/en/saxony-anhalt-s-afd-government-moves-to-defund-public-broadcaster/a-80227523?maca=en-rss-en-all-1573-rdf",
+       "published": "2026-12-15T09:34:00Z",
+       "official": false
+      },
+      {
+       "outlet": "The Guardian",
+       "title": "Saxony-Anhalt’s far-right government moves to exit German public broadcaster",
+       "url": "https://www.theguardian.com/world/2026/dec/15/saxony-anhalts-far-right-government-moves-to-exit-german-public-broadcaster",
+       "published": "2026-12-15T06:00:14Z",
+       "official": false
+      }
+     ]
+    },
+    {
+     "id": "0d36bafdcfef",
+     "title": "Netherlands Pushes EU for Broader Visa Bans on Russian Citizens",
+     "summary": "Dutch officials urged member states at the G20 summit to adopt a comprehensive European Union-wide suspension of tourist visas for Russian nationals following the latest sanctions package.",
+     "importance": 2,
+     "label": "REPORTED",
+     "category": "Europe",
+     "published": "2026-12-15T10:10:00Z",
+     "outlet_count": 2,
+     "sources": [
+      {
+       "outlet": "NL Times (Netherlands)",
+       "title": "Netherlands seeks EU-wide ban on Russian tourists",
+       "url": "https://nltimes.nl/2026/12/15/netherlands-seeks-eu-wide-ban-russian-tourists",
+       "published": "2026-12-15T10:10:00Z",
+       "official": false
+      },
+      {
+       "outlet": "DutchNews.nl (Netherlands)",
+       "title": "Netherlands calls for EU to ban Russian tourists at G20 summit",
+       "url": "https://www.dutchnews.nl/2026/12/netherlands-calls-for-eu-to-ban-russian-tourists-at-g20-summit/",
+       "published": "2026-12-15T08:42:31Z",
+       "official": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Japan",
+   "stories": [
+    {
+     "id": "d2716fd6914d",
+     "title": "Japanese Defense Minister Acknowledges Protocol Failures in Officer Death",
+     "summary": "Japan's defense minister conceded that officials mishandled the internal investigation into an officer's death following training drills, while denying allegations of an intentional cover-up.",
+     "importance": 3,
+     "label": "REPORTED",
+     "category": "Japan",
+     "published": "2026-12-15T10:18:49Z",
+     "outlet_count": 2,
+     "sources": [
+      {
+       "outlet": "South China Morning Post",
+       "title": "Japan’s defence minister denies ‘cover-up’ over officer’s death after ‘training’",
+       "url": "https://www.scmp.com/week-asia/people/article/3378172/japans-defence-minister-denies-cover-over-officers-death-after-training",
+       "published": "2026-12-15T09:40:11Z",
+       "official": false
+      },
+      {
+       "outlet": "Nikkei Asia",
+       "title": "Japan's defense minister admits 'issues' in handling of officer's death",
+       "url": "https://asia.nikkei.com/politics/japan-s-defense-minister-admits-issues-in-handling-of-officer-s-death",
+       "published": "2026-12-15T10:18:49Z",
+       "official": false
+      }
+     ]
+    },
+    {
+     "id": "99048749c658",
+     "title": "Intel Partners With Toray on Advanced Semiconductor Packaging",
+     "summary": "Intel is collaborating with Japan's Toray Industries to resolve manufacturing and materials bottlenecks in next-generation high-density chip packaging.",
+     "importance": 3,
+     "label": "REPORTED",
+     "category": "Japan",
+     "published": "2026-12-15T10:18:49Z",
+     "outlet_count": 1,
+     "sources": [
+      {
+       "outlet": "Nikkei Asia",
+       "title": "Intel works with Japan's Toray to solve chip-packaging bottleneck",
+       "url": "https://asia.nikkei.com/business/tech/semiconductors/intel-works-with-japan-s-toray-to-solve-chip-packaging-bottleneck",
+       "published": "2026-12-15T10:18:49Z",
+       "official": false
+      }
+     ]
+    },
+    {
+     "id": "32f02e095f76",
+     "title": "Singapore's Bridge Data Centres Builds Infrastructure Footprint in Japan",
+     "summary": "Regional operator Bridge Data Centres is opening facilities in Japan to support rising local computing demands fueled by regional artificial intelligence workloads.",
+     "importance": 2,
+     "label": "REPORTED",
+     "category": "Japan",
+     "published": "2026-12-15T10:18:49Z",
+     "outlet_count": 1,
+     "sources": [
+      {
+       "outlet": "Nikkei Asia",
+       "title": "Singapore's Bridge Data Centres enters Japan amid US chip curbs",
+       "url": "https://asia.nikkei.com/business/technology/singapore-s-bridge-data-centres-enters-japan-amid-us-chip-curbs",
+       "published": "2026-12-15T10:18:49Z",
+       "official": false
+      }
+     ]
+    },
+    {
+     "id": "7649c7eae325",
+     "title": "Prime Minister Takaichi Flags Chinese Trade Policies at G20",
+     "summary": "Sanae Takaichi pressed G20 summit participants regarding persistent Chinese market and trade practices, amid broader focus on regional conflicts and tariffs.",
+     "importance": 3,
+     "label": "REPORTED",
+     "category": "Japan",
+     "published": "2026-12-15T09:45:00Z",
+     "outlet_count": 1,
+     "sources": [
+      {
+       "outlet": "Japan Forward",
+       "title": "G20 Leaders Focus on Ukraine and US Tariffs as China Concerns Take a Back Seat",
+       "url": "https://japan-forward.com/g20-leaders-focus-ukraine-us-tariffs-china-trade-practices/",
+       "published": "2026-12-15T09:45:00Z",
+       "official": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Korea",
+   "stories": [
+    {
+     "id": "5dafb0b69a4c",
+     "title": "Supreme Court Sets December 24 Verdict for Ex-President Yoon's Polling Case",
+     "summary": "South Korea's top court scheduled its final ruling next week on accusations that former President Yoon Suk Yeol received unauthorized opinion surveys ahead of his 2022 campaign.",
+     "importance": 4,
+     "label": "REPORTED",
+     "category": "Korea",
+     "published": "2026-12-15T10:18:49Z",
+     "outlet_count": 3,
+     "sources": [
+      {
+       "outlet": "Yonhap News",
+       "title": "Supreme Court to rule on ex-President Yoon's 'free opinion polls' case Dec. 24",
+       "url": "https://en.yna.co.kr/view/AEN20261215008700315",
+       "published": "2026-12-15T07:50:33Z",
+       "official": false
+      },
+      {
+       "outlet": "KBS World",
+       "title": "Top Court to Rule Dec. 24 in Ex-President Yoon’s Free Polling Case",
+       "url": "https://world.kbs.co.kr/service/news_view.htm?lang=e&Seq_Code=206216",
+       "published": "2026-12-15T08:48:04Z",
+       "official": false
+      },
+      {
+       "outlet": "The Korea Times",
+       "title": "Supreme Court to rule on ex-President Yoon's 'free opinion polls' case Dec. 24",
+       "url": "https://www.koreatimes.co.kr/southkorea/law-crime/20261215/supreme-court-to-rule-on-ex-president-yoons-free-opinion-polls-case-dec-24?utm_source=rss",
+       "published": "2026-12-15T10:18:49Z",
+       "official": false
+      }
+     ]
+    },
+    {
+     "id": "dad771590675",
+     "title": "Judicial Pushback and Campus Protests Grow Over Chief Justice Impeachment",
+     "summary": "Judges across specialized regional courts and student organizations have voiced vocal opposition to the National Assembly's impeachment of Supreme Court Chief Justice Jo Hee-de, citing threats to judicial independence.",
+     "importance": 4,
+     "label": "REPORTED",
+     "category": "Korea",
+     "published": "2026-12-15T10:18:49Z",
+     "outlet_count": 4,
+     "sources": [
+      {
+       "outlet": "The Korea Herald",
+       "title": "Judges express regret over chief justice’s impeachment",
+       "url": "https://www.koreaherald.com/article/10970443",
+       "published": "2026-12-15T10:10:35Z",
+       "official": false
+      },
+      {
+       "outlet": "Yonhap News",
+       "title": "Judges at rehabilitation, patent, Jeju courts express regret over chief justice's impeachment",
+       "url": "https://en.yna.co.kr/view/AEN20261215010700315",
+       "published": "2026-12-15T09:56:09Z",
+       "official": false
+      },
+      {
+       "outlet": "KBS World",
+       "title": "Seoul Bankruptcy Court Judges Oppose Chief Justice's Impeachment Motion",
+       "url": "https://world.kbs.co.kr/service/news_view.htm?lang=e&Seq_Code=206221",
+       "published": "2026-12-15T10:09:12Z",
+       "official": false
+      },
+      {
+       "outlet": "The Korea Times",
+       "title": "Campus protests spread against impeachment of chief justice",
+       "url": "https://www.koreatimes.co.kr/southkorea/society/20261215/campus-protests-spread-against-impeachment-of-chief-justice?utm_source=rss",
+       "published": "2026-12-15T10:18:49Z",
+       "official": false
+      }
+     ]
+    },
+    {
+     "id": "4cb0569f296e",
+     "title": "Opposition Denounces President Lee's Interior Minister Appointment",
+     "summary": "The People Power Party criticized President Lee Jae Myung for confirming Interior Minister Han Jun-ho despite allegations regarding his professional and academic credentials.",
+     "importance": 3,
+     "label": "REPORTED",
+     "category": "Korea",
+     "published": "2026-12-15T10:18:49Z",
+     "outlet_count": 3,
+     "sources": [
+      {
+       "outlet": "Yonhap News",
+       "title": "New interior minister vows to prove himself through 'day-to-day performance' following contentious hearing",
+       "url": "https://en.yna.co.kr/view/AEN20261215002551315",
+       "published": "2026-12-15T09:19:10Z",
+       "official": false
+      },
+      {
+       "outlet": "The Korea Herald",
+       "title": "New interior minister vows to prove himself on the job",
+       "url": "https://www.koreaherald.com/article/10970444",
+       "published": "2026-12-15T10:13:19Z",
+       "official": false,
+       "also": [
+        {
+         "title": "Main opposition party slams Lee's appointment of interior minister",
+         "url": "https://www.koreaherald.com/article/10970009",
+         "published": "2026-12-15T04:33:59Z"
+        }
+       ]
+      },
+      {
+       "outlet": "The Korea Times",
+       "title": "New interior minister vows to prove himself through 'day-to-day performance' following contentious hearing",
+       "url": "https://www.koreatimes.co.kr/southkorea/politics/20261215/new-interior-minister-vows-to-prove-himself-through-day-to-day-performance-following-contentious-hearing?utm_source=rss",
+       "published": "2026-12-15T10:18:49Z",
+       "official": false,
+       "also": [
+        {
+         "title": "Main opposition party slams Lee's appointment of interior minister",
+         "url": "https://www.koreatimes.co.kr/southkorea/politics/20261215/main-opposition-party-slams-lees-appointment-of-interior-minister?utm_source=rss",
+         "published": "2026-12-15T10:18:49Z"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "f1af9d646007",
+     "title": "Joint Chiefs Nominee States Conditions Ready for US Wartime OPCON Transfer",
+     "summary": "South Korea's nominee for Chairman of the Joint Chiefs of Staff stated that requirements for retaking wartime operational command from the United States have sufficiently matured, as defense officials evaluate new joint command structures.",
+     "importance": 3,
+     "label": "REPORTED",
+     "category": "Korea",
+     "published": "2026-12-15T10:18:49Z",
+     "outlet_count": 2,
+     "sources": [
+      {
+       "outlet": "Yonhap News",
+       "title": "Conditions for OPCON transfer 'sufficiently matured': JCS chief nominee",
+       "url": "https://en.yna.co.kr/view/AEN20261215003151315",
+       "published": "2026-12-15T09:03:05Z",
+       "official": false
+      },
+      {
+       "outlet": "The Korea Times",
+       "title": "Conditions for OPCON transfer 'sufficiently matured': JCS chief nominee",
+       "url": "https://www.koreatimes.co.kr/southkorea/defense/20261215/conditions-for-opcon-transfer-sufficiently-matured-jcs-chief-nominee?utm_source=rss",
+       "published": "2026-12-15T10:18:49Z",
+       "official": false,
+       "also": [
+        {
+         "title": "Seoul weighs possible joint command ahead of OPCON talks with US",
+         "url": "https://www.koreatimes.co.kr/southkorea/defense/20261215/seoul-weighs-possible-joint-command-ahead-of-opcon-talks-with-us?utm_source=rss",
+         "published": "2026-12-15T10:18:49Z"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "0f7b524e72d8",
+     "title": "South Korean Air Force Receives First Brazilian Embraer C-390 Transport",
+     "summary": "The military took delivery of its initial C-390 Millennium cargo aircraft under a contract with Brazil to modernize long-range strategic airlift capabilities.",
+     "importance": 3,
+     "label": "REPORTED",
+     "category": "Korea",
+     "published": "2026-12-15T10:18:49Z",
+     "outlet_count": 2,
+     "sources": [
+      {
+       "outlet": "The Korea Herald",
+       "title": "Air Force receives 1st C-390 transport jet under procurement deal with Brazil",
+       "url": "https://www.koreaherald.com/article/10969891",
+       "published": "2026-12-15T02:41:01Z",
+       "official": false
+      },
+      {
+       "outlet": "The Korea Times",
+       "title": "Air Force receives 1st C-390 transport jet under procurement deal with Brazil",
+       "url": "https://www.koreatimes.co.kr/southkorea/defense/20261215/air-force-receives-1st-c-390-transport-jet-under-procurement-deal-with-brazil?utm_source=rss",
+       "published": "2026-12-15T10:18:49Z",
+       "official": false
+      }
+     ]
+    },
+    {
+     "id": "d201ac4d527e",
+     "title": "Bank of Korea Warns Consumer Price Inflation Will Exceed 2% Target",
+     "summary": "The central bank indicated that consumer inflation is likely to remain persistently above its baseline target rate for a considerable period.",
+     "importance": 3,
+     "label": "REPORTED",
+     "category": "Korea",
+     "published": "2026-12-15T07:04:12Z",
+     "outlet_count": 2,
+     "sources": [
+      {
+       "outlet": "Yonhap News",
+       "title": "BOK sees inflation staying above target for considerable period",
+       "url": "https://en.yna.co.kr/view/AEN20261215004551320",
+       "published": "2026-12-15T07:04:12Z",
+       "official": false
+      },
+      {
+       "outlet": "KBS World",
+       "title": "BOK Sees Inflation Staying Above 2% Target for Extended Period",
+       "url": "https://world.kbs.co.kr/service/news_view.htm?lang=e&Seq_Code=206214",
+       "published": "2026-12-15T07:01:22Z",
+       "official": false
+      }
+     ]
+    },
+    {
+     "id": "c019b3e95118",
+     "title": "Supreme Court to Conclude SK Group Chairman's Divorce Settlement Next Week",
+     "summary": "The Supreme Court will announce its ruling on December 24 regarding the multi-billion-dollar asset division between SK Group Chairman Chey Tae-won and Roh Soh-yeong.",
+     "importance": 3,
+     "label": "REPORTED",
+     "category": "Korea",
+     "published": "2026-12-15T10:18:49Z",
+     "outlet_count": 1,
+     "sources": [
+      {
+       "outlet": "The Korea Times",
+       "title": "Court to rule on property settlement between SK Group chief, ex-wife on Dec. 24",
+       "url": "https://www.koreatimes.co.kr/southkorea/law-crime/20261215/court-to-rule-on-property-settlement-between-sk-group-chief-ex-wife-on-dec-24?utm_source=rss",
+       "published": "2026-12-15T10:18:49Z",
+       "official": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Deals",
+   "stories": [
+    {
+     "id": "da3fb33fe6a7",
+     "title": "JSAUX Switch 2 Hard Carrying Case Discounted to $7.19",
+     "summary": "Woot has dropped the price of the JSAUX protective travel hard case for Nintendo Switch 2 to $7.19 with promo code PCGAMING.",
+     "importance": 2,
+     "label": "DEAL",
+     "category": "Deals",
+     "published": "2026-12-15T06:07:27Z",
+     "outlet_count": 1,
+     "sources": [
+      {
+       "outlet": "Wario64",
+       "title": "JSAUX Protective Case for Switch 2, Hard Carrying Case is $7.19 on Woot w/ code PCGAMING",
+       "url": "https://buff.ly/i5BYEga",
+       "published": "2026-12-15T06:07:27Z",
+       "official": false
+      }
+     ]
+    },
+    {
+     "id": "816f516f6de7",
+     "title": "Stellar Blade Complete SteelBook Edition Restocked at VGP",
+     "summary": "Video Games Plus has replenished stock of the Stellar Blade Complete SteelBook Edition for Switch 2 priced at approximately $63.",
+     "importance": 2,
+     "label": "DEAL",
+     "category": "Deals",
+     "published": "2026-12-14T22:19:57Z",
+     "outlet_count": 1,
+     "sources": [
+      {
+       "outlet": "Wario64",
+       "title": "Stellar Blade Complete SteelBook Edition (Switch 2) restocked at VGP ($63 US Dollars)",
+       "url": "https://buff.ly/773S8bu",
+       "published": "2026-12-14T22:19:57Z",
+       "official": false
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "date": "2026-12-15",
+ "generated_at": "2026-12-15T10:18:49Z",
+ "timezone": "America/New_York",
+ "window_hours": 26,
+ "mode": "ai",
+ "model": "gemini-3.8-flash",
+ "stats": {
+  "items": 1152,
+  "clusters": 964,
+  "feeds_ok": 175,
+  "feeds_failed": 1
+ },
+ "feed_health": [
+  {
+   "key": "metaai",
+   "title": "Meta AI (mirror)",
+   "status": "stale",
+   "detail": "no new items since 2026-07-27 (unofficial mirror; it may have broken)"
+  },
+  {
+   "key": "san",
+   "title": "Straight Arrow News",
+   "status": "error",
+   "detail": "ValueError: not a feed: the site answered with a web page (often a bot check)"
+  },
+  {
+   "key": "dring",
+   "title": "Christopher Dring",
+   "status": "stale",
+   "detail": "no new items since 2026-11-20"
+  }
+ ]
+}
