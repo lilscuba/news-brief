@@ -1,393 +1,357 @@
 {
  "version": 1,
- "headline": "G20 summits wrap up with diplomatic friction over Ukraine as AI labs unveil aggressive new agent capabilities and hardware expansions.",
+ "headline": "AI labs and tech giants face intense regulatory and legal pressure over safety standards and privacy, while global political tensions flare and major game release dates lock in.",
  "top": [
   {
-   "id": "8be069ba1429",
-   "title": "ICE Agent Charged with Murder Following Fatal Shooting of Alex Pretti",
-   "summary": "An immigration agent has been indicted for murder over the fatal shooting of Alex Pretti, an event that sparked widespread national outrage during Operation Metro Surge.",
+   "id": "465b3410fd3e",
+   "title": "Four US states sue OpenAI, Anthropic, and other AI labs over frontier safety risks",
+   "summary": "Attorneys general from Rhode Island, New Mexico, Kentucky, and New Hampshire filed a lawsuit against major AI companies over the risks of frontier models. Meanwhile, former researchers alleged that both OpenAI and Anthropic compromised safety standards to maintain a competitive edge.",
    "importance": 5,
    "label": "REPORTED",
-   "category": "US",
-   "published": "2026-12-16T05:47:00Z",
-   "outlet_count": 21,
+   "category": "AI",
+   "published": "2026-12-17T07:20:02Z",
+   "outlet_count": 5,
    "sources": [
     {
-     "outlet": "Al Jazeera",
-     "title": "US Border Patrol agent charged with murder of Alex Pretti",
-     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/16/us-border-patrol-agent-charged-with-murder-of-alex-pretti?traffic_source=rss",
-     "published": "2026-12-16T02:56:01Z",
+     "outlet": "TechCrunch",
+     "title": "Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive",
+     "url": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/",
+     "published": "2026-12-17T00:21:58Z",
      "official": false
     },
     {
-     "outlet": "HuffPost",
-     "title": "Immigration Officer Charged In Shooting Death Of Alex Pretti In Minnesota",
-     "url": "https://www.huffpost.com/entry/immigration-officer-charged-in-shooting-death-alex-pretti_n_6b2197a3e4b06df78a828a5d",
-     "published": "2026-12-15T19:57:24Z",
-     "official": false
-    },
-    {
-     "outlet": "Wired",
-     "title": "Border Patrol Agent Charged With Murder in Alex Pretti’s Killing",
-     "url": "https://www.wired.com/story/border-patrol-agent-charged-with-murder-in-alex-prettis-killing/",
-     "published": "2026-12-15T20:01:22Z",
+     "outlet": "The Verge AI",
+     "title": "States sue AI giants to halt ‘ultrahazardous’ AI development",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1057364/states-sue-ai-companies-over-ai-ultrahazardous-activity",
+     "published": "2026-12-16T13:13:06Z",
      "official": false
     },
     {
      "outlet": "Axios",
-     "title": "Minnesota prosecutors charge federal agent in Alex Pretti's killing",
-     "url": "https://www.axios.com/local/twin-cities/2026/12/15/alex-pretti-federal-agent-shooting-charges-metro-surge",
-     "published": "2026-12-15T20:05:05Z",
+     "title": "States sue OpenAI, Anthropic, other labs to halt frontier AI development",
+     "url": "https://www.axios.com/2026/12/16/state-lawsuit-openai-anthropic-ai",
+     "published": "2026-12-16T19:25:04Z",
      "official": false
     },
     {
-     "outlet": "CBC News",
-     "title": "U.S. federal officer charged in fatal shooting of Alex Pretti during ICE crackdown in Minneapolis",
-     "url": "https://www.cbc.ca/news/world/federal-officer-charged-death-alex-pretti-9.7462754?cmp=rss",
-     "published": "2026-12-15T20:09:05Z",
-     "official": false
-    },
-    {
-     "outlet": "Euronews",
-     "title": "US immigration officer charged over fatal shooting of nurse Alex Pretti",
-     "url": "https://www.euronews.com/2026/12/15/us-immigration-officer-charged-over-fatal-shooting-of-nurse-alex-pretti",
-     "published": "2026-12-15T21:05:12Z",
-     "official": false
-    },
-    {
-     "outlet": "The Daily Caller",
-     "title": "Border Patrol Agent Charged With Murder In Killing Of Alex Pretti",
-     "url": "https://dailycaller.com/2026/12/15/border-patrol-agent-charged-murder-killing-alex-pretti-jesus-och",
-     "published": "2026-12-15T21:07:55Z",
-     "official": false
-    },
-    {
-     "outlet": "TheBlaze",
-     "title": "Border Patrol agent charged with murder in Alex Pretti shooting",
-     "url": "https://www.theblaze.com/news/minnesota-alex-pretti-murder-charges",
-     "published": "2026-12-15T21:52:00Z",
-     "official": false
-    },
-    {
-     "outlet": "TheJournal.ie (Ireland)",
-     "title": "US immigration agent charged with murder of Alex Pretti, whose shooting sparked Minnesota protests",
-     "url": "https://www.thejournal.ie/ice-agent-charged-alex-pretti-murder-7260147-Dec2026/",
-     "published": "2026-12-15T22:04:12Z",
-     "official": false
-    },
-    {
-     "outlet": "Mother Jones",
-     "title": "Border Patrol Agent Charged With Murder of Alex Pretti",
-     "url": "https://www.motherjones.com/politics/2026/12/alex-pretti-murder-cbp-jesus-ochoa-charges/",
-     "published": "2026-12-15T22:09:51Z",
-     "official": false
-    },
-    {
-     "outlet": "The Guardian",
-     "title": "Minnesota prosecutors charge federal agent with murder of Alex Pretti",
-     "url": "https://www.theguardian.com/us-news/2026/dec/15/alex-pretti-jesus-ochoa-charge-murder",
-     "published": "2026-12-15T22:18:24Z",
-     "official": false
-    },
-    {
-     "outlet": "Slate",
-     "title": "Trump Lied to Protect the ICE Agent Charged With Alex Pretti’s Murder. He’s Not Done Yet.",
-     "url": "https://slate.com/news-and-politics/2026/12/jesus-ochoa-charged-alex-pretti-murder-trump-plans.html?via=rss",
-     "published": "2026-12-15T22:42:38Z",
-     "official": false
-    },
-    {
-     "outlet": "PBS NewsHour",
-     "title": "News Wrap: Immigration officer charged in death of Alex Pretti",
-     "url": "https://www.pbs.org/newshour/show/news-wrap-immigration-officer-charged-in-death-of-alex-pretti",
-     "published": "2026-12-15T23:45:02Z",
-     "official": false
-    },
-    {
-     "outlet": "NBC News",
-     "title": "Immigration agent charged with Alex Pretti’s murder referred to protests as ‘a well-funded criminal conspiracy’",
-     "url": "https://www.nbcnews.com/news/us-news/immigration-agent-alex-pretti-murder-jesus-ochoa-rcna614837",
-     "published": "2026-12-16T03:33:56Z",
-     "official": false,
-     "also": [
-      {
-       "title": "State prosecutors charge immigration agent with murder in shooting of Alex Pretti",
-       "url": "https://www.nbcnews.com/nightly-news/video/state-prosecutors-charge-immigration-agent-with-murder-in-shooting-of-alex-pretti-275337797637",
-       "published": "2026-12-15T23:45:58Z"
-      }
-     ]
-    },
-    {
-     "outlet": "The Wall Street Journal",
-     "title": "Minnesota Charges Federal Agent With Murder in Alex Pretti Shooting",
-     "url": "https://www.wsj.com/us-news/minnesota-charges-federal-agent-with-murder-in-alex-pretti-shooting-42f2af87?mod=rss_usnews",
-     "published": "2026-12-16T01:01:00Z",
-     "official": false
-    },
-    {
-     "outlet": "SRF News (Switzerland)",
-     "title": "The Alex Pretti case – US official indicted following fatal ICE operation in Minnesota",
-     "url": "https://www.srf.ch/news/international/usa/fall-alex-pretti-nach-toedlichem-ice-einsatz-in-minnesota-us-beamter-angeklagt",
-     "published": "2026-12-16T01:11:59Z",
-     "translated_from": "de",
-     "original_title": "Fall Alex Pretti – Nach tödlichem ICE-Einsatz in Minnesota: US-Beamter angeklagt",
-     "official": false
-    },
-    {
-     "outlet": "CBS News",
-     "title": "Border Patrol agent charged with murder in Alex Pretti's death",
-     "url": "https://www.cbsnews.com/news/border-patrol-agent-charged-alex-pretti-shooting-death-minneapolis/",
-     "published": "2026-12-16T02:01:01Z",
-     "official": false
-    },
-    {
-     "outlet": "Le Monde (France)",
-     "title": "United States: Border Patrol agent indicted for the January murder of Alex Pretti in Minneapolis",
-     "url": "https://www.lemonde.fr/international/article/2026/12/16/etats-unis-un-agent-de-la-police-aux-frontieres-inculpe-pour-le-meurtre-d-alex-pretti-en-janvier-a-minneapolis_6822028_3210.html",
-     "published": "2026-12-16T02:25:57Z",
-     "translated_from": "fr",
-     "original_title": "Etats-Unis : un agent de la police aux frontières inculpé pour le meurtre d’Alex Pretti, en janvier, à Minneapolis",
-     "official": false
-    },
-    {
-     "outlet": "Tagesschau (Germany)",
-     "title": "USA: ICE agent indicted over fatal shooting of Alex Pretti",
-     "url": "https://www.tagesschau.de/ausland/amerika/ice-anklage-pretti-100.html",
-     "published": "2026-12-16T03:55:34Z",
-     "translated_from": "de",
-     "original_title": "USA: ICE-Beamter angeklagt, der tödliche Schüsse auf Alex Pretti abgab",
-     "official": false
-    },
-    {
-     "outlet": "The Bulwark",
-     "title": "Alex Pretti’s Killer Is Charged",
-     "url": "https://www.thebulwark.com/p/emergency-triad-alex-pretti-killer-charged",
-     "published": "2026-12-16T04:23:48Z",
-     "official": false
-    },
-    {
-     "outlet": "Deutsche Welle (Germany)",
-     "title": "US: ICE agent who killed Alex Pretti charged with murder",
-     "url": "https://www.dw.com/en/us-ice-agent-who-killed-alex-pretti-charged-with-murder/a-80235612?maca=en-rss-en-all-1573-rdf",
-     "published": "2026-12-16T05:47:00Z",
+     "outlet": "MacRumors",
+     "title": "Four States Sue OpenAI, Anthropic and More Over 'Catastrophic' AI Risks",
+     "url": "https://www.macrumors.com/2026/12/16/ai-risk-lawsuit-states/",
+     "published": "2026-12-16T22:01:38Z",
      "official": false
     }
    ]
   },
   {
-   "id": "f6d77036bdbd",
-   "title": "Russia and Ukraine Begin Largest Prisoner Exchange of the War",
-   "summary": "Russia and Ukraine have kicked off their largest prisoner swap to date, exchanging 500 prisoners of war in the border region of Belarus.",
+   "id": "7df2261b845a",
+   "title": "Google agrees to $1 billion FTC settlement over mandatory school AI mode and privacy",
+   "summary": "Google will pay a record $1 billion penalty following an FTC settlement over children's online privacy violations. Under the settlement, the company must allow schools and parents to opt out of AI-powered search features.",
    "importance": 5,
    "label": "REPORTED",
-   "category": "Europe",
-   "published": "2026-12-15T22:42:20Z",
+   "category": "Tech",
+   "published": "2026-12-17T10:49:51Z",
+   "outlet_count": 4,
+   "sources": [
+    {
+     "outlet": "The Decoder",
+     "title": "Google pays $1 billion and finally lets schools opt out of AI search after FTC privacy settlement",
+     "url": "https://the-decoder.com/google-pays-1-billion-and-finally-lets-schools-opt-out-of-ai-search-after-ftc-privacy-settlement/",
+     "published": "2026-12-17T10:49:51Z",
+     "official": false
+    },
+    {
+     "outlet": "TechCrunch",
+     "title": "Google will let schools switch off AI in Search after $1B FTC settlement",
+     "url": "https://techcrunch.com/2026/12/16/google-will-let-schools-switch-off-ai-in-search-after-1b-ftc-settlement/",
+     "published": "2026-12-16T17:39:53Z",
+     "official": false
+    },
+    {
+     "outlet": "AppleInsider",
+     "title": "Google agrees to $1B FTC settlement over mandatory school AI Mode",
+     "url": "https://appleinsider.com/articles/26/12/16/google-agrees-to-1b-ftc-settlement-over-mandatory-school-ai-mode?utm_source=rss",
+     "published": "2026-12-16T18:21:15Z",
+     "official": false
+    },
+    {
+     "outlet": "Kotaku",
+     "title": "Google Says It Won’t Force Schools To Use AI That Can Spy On Kids After Agreeing To $1 Billion FTC Settlement",
+     "url": "https://kotaku.com/google-says-it-wont-force-schools-to-use-ai-that-can-spy-on-kids-after-agreeing-to-1-billion-ftc-settlement-2001010014",
+     "published": "2026-12-16T21:30:35Z",
+     "official": false
+    }
+   ]
+  },
+  {
+   "id": "3fb4ffdd1ae2",
+   "title": "Saudi Arabia's Public Investment Fund consolidates EA into Savvy Games Group",
+   "summary": "Following its acquisition of Electronic Arts earlier this year, the Saudi Public Investment Fund is merging the publisher into Savvy Games Group under a new parent entity named Savvy Entertainment.",
+   "importance": 5,
+   "label": "REPORTED",
+   "category": "Gaming",
+   "published": "2026-12-16T16:45:20Z",
    "outlet_count": 5,
    "sources": [
     {
-     "outlet": "BBC News",
-     "title": "Russia and Ukraine begin largest prisoner exchange of the war",
-     "url": "https://www.bbc.co.uk/news/articles/cm4gn138dl9wo?at_medium=RSS&at_campaign=rss",
-     "published": "2026-12-15T21:32:38Z",
+     "outlet": "Push Square",
+     "title": "EA to Merge with Saudi Arabia's Savvy Games Group",
+     "url": "https://www.pushsquare.com/news/2026/12/ea-to-merge-with-saudi-arabias-savvy-games-group",
+     "published": "2026-12-16T14:00:00Z",
      "official": false
     },
     {
-     "outlet": "CBC News",
-     "title": "Russia, Ukraine begin what is expected to be largest POW exchange of the war",
-     "url": "https://www.cbc.ca/news/world/russia-ukraine-2-day-prisoner-exchange-9.7461961?cmp=rss",
-     "published": "2026-12-15T13:37:14Z",
+     "outlet": "Nintendo Life",
+     "title": "EA Is Set To Merge With Saudi Arabia's Savvy Games Group",
+     "url": "https://www.nintendolife.com/news/2026/12/ea-is-set-to-merge-with-saudi-arabias-savvy-games-group",
+     "published": "2026-12-16T14:30:00Z",
      "official": false
     },
     {
-     "outlet": "France 24",
-     "title": "Russia, Ukraine exchange 500 prisoners of war each in first leg of major swap",
-     "url": "https://www.france24.com/en/europe/20261215-russia-and-ukraine-begin-largest-prisoner-swap-of-war-russian-state-media-says",
-     "published": "2026-12-15T14:38:06Z",
+     "outlet": "Eurogamer",
+     "title": "Saudi Arabia's Public Investment Fund confirms EA merger with Savvy Games Group",
+     "url": "https://www.eurogamer.net/saudi-arabia-public-investment-fund-savvy-games-group-ea-merger",
+     "published": "2026-12-16T15:01:40Z",
      "official": false
     },
     {
-     "outlet": "The Copenhagen Post (Denmark)",
-     "title": "Russia and Ukraine begin prisoner exchange expected to bring more than 3,000 home",
-     "url": "https://cphpost.dk/2026-12-15/global/russia-and-ukraine-begin-prisoner-exchange-expected-to-bring-more-than-3000-home/",
-     "published": "2026-12-15T14:51:15Z",
+     "outlet": "Pure Xbox",
+     "title": "Electronic Arts Set To Merge With Saudi Arabia's Savvy Games Group",
+     "url": "https://www.purexbox.com/news/2026/12/electronic-arts-set-to-merge-with-saudi-arabias-savvy-games-group",
+     "published": "2026-12-16T15:30:00Z",
      "official": false
     },
     {
-     "outlet": "TheJournal.ie (Ireland)",
-     "title": "Russia and Ukraine exchange 500 prisoners of war, kicking off largest prisoner swap so far",
-     "url": "https://www.thejournal.ie/prisoner-of-war-swap-russia-ukraine-7260183-Dec2026/",
-     "published": "2026-12-15T22:42:20Z",
+     "outlet": "Rock Paper Shotgun",
+     "title": "Following its purchase, the Saudi Public Investment Fund is consolidating EA into their Savvy Games Group to form the merged Savvy Entertainment",
+     "url": "https://www.rockpapershotgun.com/following-its-purchase-the-saudi-public-investment-fund-is-consolidating-ea-into-their-savvy-games-group-to-form-the-merged-savvy-entertainment",
+     "published": "2026-12-16T16:45:20Z",
      "official": false
     }
    ]
   },
   {
-   "id": "f46c46b6f5f0",
-   "title": "G20 Declaration Omits Ukraine Reference for the First Time Since Full-Scale War Began",
-   "summary": "The G20 summit concluded in Miami with a final declaration that made no direct mention of the war in Ukraine, drawing sharp contrasts between leaders on peace talks.",
+   "id": "fda6311193cf",
+   "title": "Trump vetoes bill to release more Epstein files, triggering congressional push to override",
+   "summary": "President Trump vetoed a bipartisan bill aimed at releasing additional Epstein files moments before it was set to become law. The move drew swift bipartisan backlash and pushed the House to pursue a veto override.",
    "importance": 5,
    "label": "REPORTED",
    "category": "US",
-   "published": "2026-12-16T05:53:15Z",
-   "outlet_count": 9,
+   "published": "2026-12-17T10:55:00Z",
+   "outlet_count": 21,
    "sources": [
     {
-     "outlet": "The Washington Post",
-     "title": "Trump says Putin wants to end Ukraine war and Zelensky doesn’t",
-     "url": "https://www.washingtonpost.com/politics/2026/12/15/trump-says-zelensky-doesnt-want-end-ukraine-war/",
-     "published": "2026-12-16T01:19:24Z",
-     "official": false
-    },
-    {
-     "outlet": "Deutsche Welle (Germany)",
-     "title": "G20: No mention of Ukraine in final 'Doral Declaration'",
-     "url": "https://www.dw.com/en/g20-no-mention-of-ukraine-in-final-doral-declaration/live-80214236?maca=en-rss-en-all-1573-rdf",
-     "published": "2026-12-15T17:16:00Z",
-     "official": false
-    },
-    {
-     "outlet": "The Guardian",
-     "title": "Trump says he thinks Putin, not Zelenskyy, wants a deal to end Russia-Ukraine war; US-China to discuss possible AI guardrails",
-     "url": "https://www.theguardian.com/us-news/live/2026/dec/15/donald-trump-g20-energy-ai-fisa-bbc-china-latest-news-updates",
-     "published": "2026-12-16T02:59:30Z",
-     "official": false,
-     "also": [
-      {
-       "title": "G20 declaration makes no mention of Ukraine war after Lavrov controversy",
-       "url": "https://www.theguardian.com/world/2026/dec/15/trump-g20-speeches",
-       "published": "2026-12-15T21:00:08Z"
-      }
-     ]
-    },
-    {
-     "outlet": "The Kyiv Independent (Ukraine)",
-     "title": "Trump claims Putin wants peace deal to end Russia's war, Zelensky does not as G20 summit concludes",
-     "url": "https://kyivindependent.com/trump-claims-putin-wants-a-peace-deal-zelensky-doesnt-as-g20-summit-concludes/",
-     "published": "2026-12-16T00:26:43Z",
-     "official": false
-    },
-    {
-     "outlet": "Politico Europe",
-     "title": "G20 declaration fails to mention ‘Ukraine’ for first time since full-scale war began",
-     "url": "https://www.politico.eu/article/g20-declaration-fails-mention-ukraine/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
-     "published": "2026-12-16T00:37:55Z",
-     "official": false
-    },
-    {
-     "outlet": "Yahoo News",
-     "title": "Trump says his 'gut' tells him Putin wants a peace deal but Zelensky doesn't",
-     "url": "https://abcnews.com/Politics/trump-xi-bilateral-dinner-planned-2nd-day-g20/story?id=138940363",
-     "published": "2026-12-16T02:12:43Z",
-     "official": false
-    },
-    {
-     "outlet": "Corriere della Sera (Italy)",
-     "title": "Lavrov: «US rejects references to Ukraine in G20 final declaration». Trump: «Putin wants a deal, Zelensky doesn't because he has EU money»",
-     "url": "https://www.corriere.it/esteri/diretta-live/26_dicembre_15/g20-miami-notizie-diretta-trump.shtml",
-     "published": "2026-12-16T05:29:58Z",
-     "translated_from": "it",
-     "original_title": "Lavrov: «No di Usa a riferimenti sull'Ucraina nella dichiarazione finale del G20». Trump: «Putin vuole l'accordo, Zelensky no perché ha i soldi dalla Ue»",
-     "official": false
-    },
-    {
-     "outlet": "BBC News",
-     "title": "Trump closes G20 summit saying Putin wants a deal, but Zelensky does not",
-     "url": "https://www.bbc.co.uk/news/articles/cqkgr5yeze9po?at_medium=RSS&at_campaign=rss",
-     "published": "2026-12-16T05:53:15Z",
-     "official": false
-    }
-   ]
-  },
-  {
-   "id": "3d389311005c",
-   "title": "Nvidia CEO Jensen Huang Admits to Multiple Affairs with Foreign Nationals",
-   "summary": "Reports revealed that Nvidia CEO Jensen Huang admitted during a classified congressional hearing to having multiple affairs with foreign nationals, prompting legal and political scrutiny.",
-   "importance": 5,
-   "label": "REPORTED",
-   "category": "US",
-   "published": "2026-12-16T05:46:09Z",
-   "outlet_count": 5,
-   "sources": [
-    {
-     "outlet": "The Japan Times",
-     "title": "Nvidia’s Huang admitted to sex with more foreign women, report says",
-     "url": "https://www.japantimes.co.jp/business/2026/12/16/tech/nvidia-huang-sex-foreign-women/",
-     "published": "2026-12-16T05:31:00Z",
-     "official": false
-    },
-    {
-     "outlet": "New York Times",
-     "title": "Jensen Huang, Nvidia CEO, Admitted Sex With More Foreign Women, Prompting Concerns",
-     "url": "https://www.nytimes.com/2026/12/15/us/politics/nvidia-chief-affairs-testimony.html",
-     "published": "2026-12-16T00:12:24Z",
-     "official": false
-    },
-    {
-     "outlet": "Bloomberg",
-     "title": "Nvidia’s Huang Admits Sex With More Foreign Women, NYT Says",
-     "url": "https://www.bloomberg.com/news/articles/2026-12-16/nvidia-s-huang-admitted-to-sex-with-more-foreign-women-nyt-says",
-     "published": "2026-12-16T00:31:30Z",
+     "outlet": "RTÉ News (Ireland)",
+     "title": "Trump vetoes Epstein files transparency bill",
+     "url": "https://www.rte.ie/news/us/2026/1217/1603194-trump-epstein/",
+     "published": "2026-12-17T06:48:36Z",
      "official": false
     },
     {
      "outlet": "The Hill",
-     "title": "Jensen Huang admitted to sex with more foreign women: Report",
-     "url": "https://thehill.com/homenews/6283730-jensen-huang-other-affairs-foreign-women/",
-     "published": "2026-12-16T02:09:45Z",
+     "title": "Trump vetoes Epstein files bill at the last minute",
+     "url": "https://thehill.com/homenews/administration/6285690-trump-vetoes-epstein-files-act/",
+     "published": "2026-12-17T04:42:32Z",
      "official": false
     },
     {
      "outlet": "Yahoo News",
-     "title": "Nvidia CEO Jensen Huang admitted to sex with more foreign women, sources says",
-     "url": "https://finance.yahoo.com/news/nvidia-ceo-huang-disclosed-more-004536234.html",
-     "published": "2026-12-16T05:46:09Z",
+     "title": "Trump vetoes new Epstein files bill moments before it would have become law",
+     "url": "https://www.usatoday.com/story/news/politics/2026/12/16/epstein-files-bill-donald-trump/93244646007/",
+     "published": "2026-12-17T04:44:58Z",
+     "official": false
+    },
+    {
+     "outlet": "Axios",
+     "title": "Trump vetoes bill calling for release of more Epstein files",
+     "url": "https://www.axios.com/2026/12/17/trump-epstein-files-bill-veto",
+     "published": "2026-12-17T04:49:58Z",
+     "official": false
+    },
+    {
+     "outlet": "The Guardian",
+     "title": "Trump faces congressional showdown as House moves to override veto on Epstein bill",
+     "url": "https://www.theguardian.com/us-news/live/2026/dec/17/donald-trump-vote-epstein-files-congress-reaction-howard-lutnick-ai-latest-news-updates",
+     "published": "2026-12-17T10:51:48Z",
+     "official": false,
+     "also": [
+      {
+       "title": "Trump vetoes bill requiring release of more Epstein files minutes before it was due to become law",
+       "url": "https://www.theguardian.com/us-news/2026/dec/16/epstein-files-transparency-act-ii-deadline-trump-veto",
+       "published": "2026-12-17T04:53:54Z"
+      }
+     ]
+    },
+    {
+     "outlet": "ABC News",
+     "title": "Trump vetoes 2nd Epstein Files Transparency Act",
+     "url": "https://abcnews.com/Politics/trump-vetoes-2nd-epstein-files-transparency-act/story?id=138991561",
+     "published": "2026-12-17T05:00:00Z",
+     "official": false
+    },
+    {
+     "outlet": "HuffPost",
+     "title": "Trump Vetoes Epstein Files Transparency Bill",
+     "url": "https://www.huffpost.com/entry/trump-vetoes-epstein-transparency-bill_n_6b2353cae4b0be1abaf0fa4f",
+     "published": "2026-12-17T05:04:50Z",
+     "official": false
+    },
+    {
+     "outlet": "Washington Examiner",
+     "title": "Trump vetoes Epstein bill, setting up dramatic congressional override",
+     "url": "https://www.washingtonexaminer.com/news/white-house/4837341/trump-veto-epstein-bill-congressional-override/",
+     "published": "2026-12-17T05:08:55Z",
+     "official": false
+    },
+    {
+     "outlet": "The Copenhagen Post (Denmark)",
+     "title": "Trump vetoes bill demanding release of more Epstein files",
+     "url": "https://cphpost.dk/2026-12-17/global/trump-vetoes-bill-demanding-release-of-more-epstein-files/",
+     "published": "2026-12-17T05:22:24Z",
+     "official": false
+    },
+    {
+     "outlet": "CNA (Singapore)",
+     "title": "Trump vetoes new Bill requiring release of Epstein files",
+     "url": "https://www.channelnewsasia.com/world/donald-trump-veto-jeffrey-epstein-files-release-bill-6722316",
+     "published": "2026-12-17T05:25:00Z",
+     "official": false
+    },
+    {
+     "outlet": "Fox News",
+     "title": "Trump vetoes Epstein files bill, calls legislation 'unconstitutional'",
+     "url": "https://www.foxnews.com/politics/trump-vetoes-epstein-files-bill-calls-legislation-unconstitutional",
+     "published": "2026-12-17T05:25:34Z",
+     "official": false
+    },
+    {
+     "outlet": "NPR News",
+     "title": "Trump vetoes Epstein transparency bill, as lawmakers look to override",
+     "url": "https://www.npr.org/2026/12/17/nx-s1-6070704/donald-trump-veto-jeffrey-epstein",
+     "published": "2026-12-17T05:26:09Z",
+     "official": false
+    },
+    {
+     "outlet": "CBS News",
+     "title": "Trump vetoes Epstein files bill minutes before midnight deadline",
+     "url": "https://www.cbsnews.com/news/trump-vetoes-epstein-bill-ahead-of-midnight-deadline/",
+     "published": "2026-12-17T05:52:57Z",
+     "official": false
+    },
+    {
+     "outlet": "The Washington Post",
+     "title": "Read Trump’s message vetoing bill to release more Epstein files",
+     "url": "https://www.washingtonpost.com/politics/2026/12/17/read-trumps-message-vetoing-bill-release-more-epstein-files/",
+     "published": "2026-12-17T09:41:09Z",
+     "official": false,
+     "also": [
+      {
+       "title": "Trump vetoes new Epstein files measure, risking override by Congress",
+       "url": "https://www.washingtonpost.com/politics/2026/12/16/trump-vetoes-epstein-files-disclosure-bill/",
+       "published": "2026-12-17T06:12:51Z"
+      }
+     ]
+    },
+    {
+     "outlet": "Deutsche Welle (Germany)",
+     "title": "US President Donald Trump vetoes Epstein files bill",
+     "url": "https://www.dw.com/en/us-president-donald-trump-vetoes-epstein-files-bill/a-80246739?maca=en-rss-en-all-1573-rdf",
+     "published": "2026-12-17T07:06:00Z",
+     "official": false
+    },
+    {
+     "outlet": "BBC News",
+     "title": "Trump vetoes Epstein files bill minutes before deadline",
+     "url": "https://www.bbc.co.uk/news/articles/c6x2wvzz2ez1o?at_medium=RSS&at_campaign=rss",
+     "published": "2026-12-17T09:31:08Z",
+     "official": false,
+     "also": [
+      {
+       "title": "Watch: Moment Trump's Epstein files veto comes minutes before deadline",
+       "url": "https://www.bbc.co.uk/news/videos/cv0l33067j22o?at_medium=RSS&at_campaign=rss",
+       "published": "2026-12-17T07:52:54Z"
+      }
+     ]
+    },
+    {
+     "outlet": "New York Times",
+     "title": "Trump Announces Veto of Epstein Files Bill Minutes Before It Was to Become Law",
+     "url": "https://www.nytimes.com/2026/12/16/us/politics/trump-epstein-bill.html",
+     "published": "2026-12-17T10:13:08Z",
+     "official": false,
+     "also": [
+      {
+       "title": "Trump’s Veto of Epstein Files Bill Draws Immediate Bipartisan Condemnation",
+       "url": "https://www.nytimes.com/2026/12/17/us/politics/trump-epstein-files-veto-reaction.html",
+       "published": "2026-12-17T08:37:04Z"
+      }
+     ]
+    },
+    {
+     "outlet": "Helsinki Times (Finland)",
+     "title": "Trump vetoes bill requiring release of more Epstein files",
+     "url": "https://www.helsinkitimes.com/world-int/29616-trump-vetoes-bill-requiring-release-of-more-epstein-files.html",
+     "published": "2026-12-17T08:55:42Z",
+     "official": false
+    },
+    {
+     "outlet": "Al Jazeera",
+     "title": "Trump vetoes Epstein files bill: What happens next?",
+     "url": "https://www.aljazeera.com/news/2026/12/17/trump-vetoes-epstein-files-bill-what-happens-next?traffic_source=rss",
+     "published": "2026-12-17T09:22:55Z",
+     "official": false
+    },
+    {
+     "outlet": "CBC News",
+     "title": "Trump vetoes new bill requiring release of Epstein files minutes before deadline",
+     "url": "https://www.cbc.ca/news/world/epstein-trump-files-veto-9.7465054?cmp=rss",
+     "published": "2026-12-17T09:37:04Z",
+     "official": false
+    },
+    {
+     "outlet": "TheJournal.ie (Ireland)",
+     "title": "Trump's veto of bill to release more Epstein files met with bipartisan backlash",
+     "url": "https://www.thejournal.ie/trump-vetoes-new-epstein-files-bill-7261715-Dec2026/",
+     "published": "2026-12-17T10:55:00Z",
      "official": false
     }
    ]
   },
   {
-   "id": "4d3340b148c3",
-   "title": "FDA Approves First Multi-Cancer Detection Blood Test for Healthy Adults",
-   "summary": "The US FDA has approved the first blood test capable of screening for multiple cancers in healthy adults aged 50 and older, though medical experts have urged caution.",
+   "id": "8630b154a391",
+   "title": "Russia and Ukraine conduct largest prisoner swap of the war with US envoys watching",
+   "summary": "Russia and Ukraine exchanged hundreds of prisoners in the largest swap of the conflict to date, overseen by U.S. envoys Steve Witkoff and Jared Kushner. The move came amid heightened diplomatic friction following criticism from Ukrainian leadership.",
    "importance": 5,
    "label": "REPORTED",
-   "category": "US",
-   "published": "2026-12-16T04:14:00Z",
-   "outlet_count": 5,
+   "category": "Europe",
+   "published": "2026-12-17T02:44:49Z",
+   "outlet_count": 4,
    "sources": [
     {
-     "outlet": "CBC News",
-     "title": "U.S. FDA approves first multi-cancer blood test",
-     "url": "https://www.cbc.ca/news/health/u-s-fda-approves-multi-cancer-blood-test-liquid-biopsy-9.7462604?cmp=rss",
-     "published": "2026-12-15T18:55:00Z",
+     "outlet": "PBS NewsHour",
+     "title": "Russia and Ukraine conduct their biggest prisoner swap of the war as U.S. envoys watch",
+     "url": "https://www.pbs.org/newshour/world/russia-and-ukraine-conduct-their-biggest-prisoner-swap-of-the-war-as-us-envoys-watch",
+     "published": "2026-12-16T22:19:44Z",
      "official": false
     },
     {
-     "outlet": "The Daily Beast",
-     "title": "FDA Approves First Multi-Cancer Detection Blood Test",
-     "url": "https://www.thedailybeast.com/fda-approves-galleri-multi-cancer-detection-blood-test-galleri",
-     "published": "2026-12-15T21:33:24Z",
+     "outlet": "Foreign Policy",
+     "title": "Russia and Ukraine Conduct Their Biggest Prisoner Swap to Date",
+     "url": "https://foreignpolicy.com/2026/12/16/russia-ukraine-prisoner-swap-diplomacy-zelensky-putin-trump-g20/",
+     "published": "2026-12-16T20:34:13Z",
      "official": false
     },
     {
-     "outlet": "Semafor",
-     "title": "US approves blood test to detect cancer",
-     "url": "https://www.semafor.com/article/12/15/2026/us-approves-blood-test-to-detect-cancer",
-     "published": "2026-12-15T22:12:24Z",
+     "outlet": "The Hill",
+     "title": "Trump thanks Putin, Zelensky, envoys for largest prisoner swap of Ukraine war",
+     "url": "https://thehill.com/policy/international/6286587-trump-largest-russia-ukraine-prisoner-swap/",
+     "published": "2026-12-17T01:57:39Z",
      "official": false
     },
     {
-     "outlet": "Ars Technica",
-     "title": "FDA approves unproven blood test for multiple cancers; experts wary",
-     "url": "https://arstechnica.com/health/2026/12/fda-approves-unproven-blood-test-for-multiple-cancers-experts-wary/",
-     "published": "2026-12-15T23:33:33Z",
-     "official": false
-    },
-    {
-     "outlet": "The Straits Times",
-     "title": "US FDA approves blood test that can look for cancer in healthy people",
-     "url": "https://www.straitstimes.com/world/united-states/us-fda-approves-blood-test-that-can-look-for-cancer-in-healthy-people",
-     "published": "2026-12-16T04:14:00Z",
+     "outlet": "CNA (Singapore)",
+     "title": "Ukraine, Russia exchange hundreds of POWs as US envoys watch",
+     "url": "https://www.channelnewsasia.com/world/ukraine-russia-exchange-hundreds-pows-us-envoys-watch-6721971",
+     "published": "2026-12-17T02:44:49Z",
      "official": false
     }
    ]
@@ -398,214 +362,174 @@
    "name": "AI",
    "stories": [
     {
-     "id": "6b619ddc782c",
-     "title": "Google Gemini Computer Use Feature Becomes Free on Mac",
-     "summary": "Google has made Gemini's 'Computer Use' feature available to free users on Mac without requiring a paid subscription.",
+     "id": "6d1aade10c4e",
+     "title": "Google DeepMind launches Gemini Titanium cybersecurity model",
+     "summary": "Google DeepMind has introduced Gemini Titanium, a specialized AI model designed for cyber defense that security researchers used to discover over 100 zero-day vulnerabilities in critical systems within 48 hours.",
      "importance": 4,
-     "label": "REPORTED",
+     "label": "CONFIRMED",
      "category": "AI",
-     "published": "2026-12-16T03:15:56Z",
-     "outlet_count": 6,
+     "published": "2026-12-16T19:02:15Z",
+     "outlet_count": 4,
      "sources": [
       {
-       "outlet": "The Verge AI",
-       "title": "Gemini’s computer use is now free on Mac",
-       "url": "https://www.theverge.com/ai-artificial-intelligence/1057060/google-gemini-mac-computer-use-free",
-       "published": "2026-12-15T21:45:14Z",
-       "official": false
+       "outlet": "Google AI",
+       "title": "Advancing frontier cyber defense with Gemini Titanium",
+       "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+       "published": "2026-12-16T16:00:00Z",
+       "official": true
       },
       {
-       "outlet": "9to5Mac",
-       "title": "Gemini for Mac gets Messages, Mail, & other Apple integrations as computer use goes free",
-       "url": "https://9to5google.com/2026/12/15/gemini-mac-messages-mail/",
-       "published": "2026-12-15T17:36:59Z",
-       "official": false
-      },
-      {
-       "outlet": "AppleInsider",
-       "title": "Google Gemini for Mac makes computer use features free for all",
-       "url": "https://appleinsider.com/articles/26/12/15/google-gemini-for-mac-makes-computer-use-features-free-for-all?utm_source=rss",
-       "published": "2026-12-15T18:33:08Z",
-       "official": false
+       "outlet": "Google DeepMind",
+       "title": "Advancing frontier cyber defense with Gemini Titanium",
+       "url": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
+       "published": "2026-12-16T16:00:35Z",
+       "official": true
       },
       {
        "outlet": "The Decoder",
-       "title": "Google opens background Computer Use to free Gemini Mac users",
-       "url": "https://the-decoder.com/google-opens-background-computer-use-to-free-gemini-mac-users/",
-       "published": "2026-12-15T19:20:13Z",
-       "official": false
-      },
-      {
-       "outlet": "MacRumors",
-       "title": "Gemini's Mac Computer Use Feature is Now Free",
-       "url": "https://www.macrumors.com/2026/12/15/gemini-mac-computer-use-free/",
-       "published": "2026-12-16T00:04:58Z",
-       "official": false
-      },
-      {
-       "outlet": "Engadget",
-       "title": "Google makes Gemini's ability to do 'repetitive tasks' on Mac available to free users",
-       "url": "https://www.engadget.com/2347493/google-gemini-computer-use-mac-app-free-users/",
-       "published": "2026-12-16T03:15:56Z",
+       "title": "Google Deepmind bringt Gemini Titanium: Neues Cybersecurity-Modell findet über 100 Zero-Days in 48 Stunden",
+       "url": "https://the-decoder.com/google-deepmind-bringt-gemini-titanium-neues-cybersecurity-modell-findet-uber-100-zero-days-in-48-stunden/",
+       "published": "2026-12-16T19:02:15Z",
        "official": false
       }
      ]
     },
     {
-     "id": "4474ad40f155",
-     "title": "OpenAI Details Dynamic Weird Machine Programming and Cyber Execution",
-     "summary": "OpenAI outlined its new dynamic weird machine programming framework, reporting that its GPT-6 Cyber model achieved code execution in every trial.",
+     "id": "057414f2b5dc",
+     "title": "Google DeepMind unveils Gemini Live 1 and Gemini Live Duplex 1",
+     "summary": "Google DeepMind announced the release of Gemini Live 1 and Gemini Live Duplex 1 to push the boundaries of natural conversational artificial intelligence.",
      "importance": 4,
      "label": "CONFIRMED",
      "category": "AI",
-     "published": "2026-12-16T02:55:01Z",
-     "outlet_count": 2,
-     "sources": [
-      {
-       "outlet": "OpenAI News",
-       "title": "Dynamic Weird Machine Programming",
-       "url": "https://openai.com/index/dynamic-weird-machine-programming",
-       "published": "2026-12-15T18:00:00Z",
-       "official": true
-      }
-     ]
-    },
-    {
-     "id": "547eb3e54a83",
-     "title": "Google DeepMind Announces Gemini Decision 2 Model",
-     "summary": "Google DeepMind has officially launched Gemini Decision 2, a new frontier decision model designed for complex analytical tasks.",
-     "importance": 4,
-     "label": "CONFIRMED",
-     "category": "AI",
-     "published": "2026-12-15T22:07:20Z",
+     "published": "2026-12-16T20:07:25Z",
      "outlet_count": 2,
      "sources": [
       {
        "outlet": "Google DeepMind",
-       "title": "Gemini Decision 2: A frontier decision model",
-       "url": "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/",
-       "published": "2026-12-15T09:55:26Z",
+       "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
+       "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
+       "published": "2026-12-16T20:03:38Z",
        "official": true
       },
       {
        "outlet": "Hacker News (100+ points)",
-       "title": "Gemini Decision 2",
-       "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
-       "published": "2026-12-15T22:07:20Z",
+       "title": "Gemini Live 1 and Gemini Live Duplex 1",
+       "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
+       "published": "2026-12-16T20:07:25Z",
        "official": false
       }
      ]
     },
     {
-     "id": "a50fc9bb62cf",
-     "title": "Former Microsoft Exec Joe Belfiore Launches Galileo AI Chat Organizer",
-     "summary": "Joe Belfiore and his son have launched Galileo, an experimental application designed to organize chats across Gemini, ChatGPT, Claude, and Copilot.",
+     "id": "8173df42b08e",
+     "title": "Anthropic reports mixed economic impact from AI on US jobs",
+     "summary": "An economic analysis from Anthropic reveals that four years after large language models surged, productivity is growing faster in high-AI-exposure industries while national unemployment and wages remain relatively stable.",
      "importance": 3,
      "label": "REPORTED",
      "category": "AI",
-     "published": "2026-12-15T17:12:16Z",
-     "outlet_count": 2,
-     "sources": [
-      {
-       "outlet": "The Verge AI",
-       "title": "Former Microsoft exec Joe Belfiore is back with a new AI app",
-       "url": "https://www.theverge.com/ai-artificial-intelligence/1056001/joe-belfiore-galileo-ai-chat-launch",
-       "published": "2026-12-15T16:30:00Z",
-       "official": false
-      }
-     ]
-    },
-    {
-     "id": "b4a7dbed6aa8",
-     "title": "Meta Brings Muse AI Agent to India on WhatsApp",
-     "summary": "Meta has launched its AI agent Muse on WhatsApp in India, targeting the platform's massive user base following earlier rollouts.",
-     "importance": 3,
-     "label": "REPORTED",
-     "category": "AI",
-     "published": "2026-12-16T05:20:35Z",
-     "outlet_count": 2,
-     "sources": [
-      {
-       "outlet": "TechCrunch",
-       "title": "Meta brings Muse to India after forcing Instinct off WhatsApp",
-       "url": "https://techcrunch.com/2026/12/15/meta-brings-muse-to-india-after-forcing-instinct-off-whatsapp/",
-       "published": "2026-12-16T03:42:00Z",
-       "official": false
-      }
-     ]
-    },
-    {
-     "id": "3ac45d207461",
-     "title": "Wikimedia Foundation Reports Tripled Hardware Costs Driven by AI Bot Traffic",
-     "summary": "The Wikimedia Foundation announced that its annual hardware expenses have surged to $13 million due to component shortages and heavy AI bot traffic.",
-     "importance": 3,
-     "label": "REPORTED",
-     "category": "AI",
-     "published": "2026-12-15T23:55:02Z",
-     "outlet_count": 2,
-     "sources": [
-      {
-       "outlet": "The Verge AI",
-       "title": "Wikimedia says its hardware costs have ‘tripled,’ and AI bot traffic isn’t helping",
-       "url": "https://www.theverge.com/ai-artificial-intelligence/1056516/wikimedia-wikipedia-hardware-costs-ai-bots",
-       "published": "2026-12-15T16:46:04Z",
-       "official": false
-      }
-     ]
-    },
-    {
-     "id": "f751980b5111",
-     "title": "Anthropic, OpenAI, and Meta Disrupt Russian AI-Powered Recruiting Operation",
-     "summary": "Major AI labs revealed they successfully disrupted a covert Russian network using AI to lure men from Africa and Latin America into the war against Ukraine.",
-     "importance": 4,
-     "label": "REPORTED",
-     "category": "AI",
-     "published": "2026-12-15T22:14:07Z",
-     "outlet_count": 1,
-     "sources": [
-      {
-       "outlet": "Semafor",
-       "title": "Anthropic, OpenAI, and Meta reveal Russian recruiting operation",
-       "url": "https://www.semafor.com/article/12/15/2026/anthropic-openai-and-meta-reveal-russian-recruiting-operation",
-       "published": "2026-12-15T22:14:07Z",
-       "official": false
-      }
-     ]
-    },
-    {
-     "id": "040068d22eec",
-     "title": "Anthropic Launches Explore Page for Sharing Claude Creations",
-     "summary": "Anthropic has introduced a dedicated Explore page allowing users to showcase and discover custom dashboards and tools built with Claude.",
-     "importance": 3,
-     "label": "REPORTED",
-     "category": "AI",
-     "published": "2026-12-15T20:23:05Z",
-     "outlet_count": 1,
-     "sources": [
-      {
-       "outlet": "9to5Mac",
-       "title": "Anthropic launches Explore for sharing Claude creations, claim your username [U]",
-       "url": "https://9to5mac.com/2026/12/15/anthropic-launches-explore-for-sharing-claude-tools-at-work/",
-       "published": "2026-12-15T20:23:05Z",
-       "official": false
-      }
-     ]
-    },
-    {
-     "id": "b68be167f188",
-     "title": "Anthropic Declines UK Parliament's Second Request for Unredacted Safety Report",
-     "summary": "Anthropic has once again turned down a request by the UK Parliament to provide an unredacted copy of METR's safety evaluation report.",
-     "importance": 3,
-     "label": "REPORTED",
-     "category": "AI",
-     "published": "2026-12-15T19:56:35Z",
+     "published": "2026-12-16T17:18:58Z",
      "outlet_count": 1,
      "sources": [
       {
        "outlet": "The Decoder",
-       "title": "Anthropic rejects UK Parliament's second request for unredacted AI safety report",
-       "url": "https://the-decoder.com/anthropic-rejects-uk-parliaments-second-request-for-unredacted-ai-safety-report/",
-       "published": "2026-12-15T19:56:35Z",
+       "title": "AI isn't killing US jobs yet, Anthropic says",
+       "url": "https://the-decoder.com/ai-isnt-killing-us-jobs-yet-anthropic-says/",
+       "published": "2026-12-16T17:18:58Z",
+       "official": false
+      }
+     ]
+    },
+    {
+     "id": "dbde044a9fb0",
+     "title": "OpenAI warns that excessive AI reliance could erode human agency",
+     "summary": "In a new policy paper, OpenAI warned that reliance on artificial intelligence could gradually diminish human cognitive capabilities and called for slower industry progress to preserve true understanding.",
+     "importance": 4,
+     "label": "REPORTED",
+     "category": "AI",
+     "published": "2026-12-16T16:19:42Z",
+     "outlet_count": 1,
+     "sources": [
+      {
+       "outlet": "The Decoder",
+       "title": "OpenAI warns AI could erode human agency and calls for slower progress to preserve understanding",
+       "url": "https://the-decoder.com/openai-warns-ai-could-erode-human-agency-and-calls-for-slower-progress-to-preserve-understanding/",
+       "published": "2026-12-16T16:19:42Z",
+       "official": false
+      }
+     ]
+    },
+    {
+     "id": "65bcd918dd67",
+     "title": "Researchers find LLMs struggle to honor user requests to delete personal data",
+     "summary": "A benchmarking study using MemCtrl found that ChatGPT and Claude fail to delete personal data following user requests in 40 to 65 percent of cases.",
+     "importance": 3,
+     "label": "REPORTED",
+     "category": "AI",
+     "published": "2026-12-16T11:42:54Z",
+     "outlet_count": 1,
+     "sources": [
+      {
+       "outlet": "The Decoder",
+       "title": "ChatGPT and Claude often keep using personal details after agreeing to forget them",
+       "url": "https://the-decoder.com/chatgpt-and-claude-often-keep-using-personal-details-after-agreeing-to-forget-them/",
+       "published": "2026-12-16T11:42:54Z",
+       "official": false
+      }
+     ]
+    },
+    {
+     "id": "eac79efaf805",
+     "title": "Anthropic introduces Sign in with Claude for third-party apps",
+     "summary": "Anthropic has launched Sign in with Claude, providing users with a unified authentication option for external plugins, apps, and websites.",
+     "importance": 3,
+     "label": "REPORTED",
+     "category": "AI",
+     "published": "2026-12-16T16:59:25Z",
+     "outlet_count": 1,
+     "sources": [
+      {
+       "outlet": "9to5Mac",
+       "title": "Claude has a new way to give you fewer logins to remember",
+       "url": "https://9to5mac.com/2026/12/16/sign-in-with-claude-apps-websites-plugins/",
+       "published": "2026-12-16T16:59:25Z",
+       "official": false
+      }
+     ]
+    },
+    {
+     "id": "2412e4c9c7ec",
+     "title": "Google mandates MCP servers for third-party AI agents accessing Workspace",
+     "summary": "Starting February 1, Google will require external AI tools to utilize its MCP servers to access Workspace data, capping technical information retention at 30 days.",
+     "importance": 3,
+     "label": "REPORTED",
+     "category": "AI",
+     "published": "2026-12-17T06:35:01Z",
+     "outlet_count": 1,
+     "sources": [
+      {
+       "outlet": "Android Authority via Techmeme",
+       "title": "From Feb. 1, Google will require third-party AI agents to use its MCP servers to access Workspace and cap \"Google Technical Information\" retention at 30 days",
+       "url": "https://www.androidauthority.com/google-ai-agent-rules-gmail-drive-mcp-30-day-limit-3747088/",
+       "published": "2026-12-17T06:35:01Z",
+       "official": false
+      }
+     ]
+    },
+    {
+     "id": "c72a22ae8aa7",
+     "title": "Smuggling network reportedly funnels banned Nvidia Blackwell chips to China",
+     "summary": "Internal US documents reveal a $1.2 billion Taiwanese pipeline that allegedly diverted restricted Nvidia Blackwell Ultra chips to China in violation of strict export controls.",
+     "importance": 4,
+     "label": "REPORTED",
+     "category": "AI",
+     "published": "2026-12-17T10:27:01Z",
+     "outlet_count": 1,
+     "sources": [
+      {
+       "outlet": "The Decoder",
+       "title": "Reports detail a $1.2 billion Taiwan pipeline funneling banned Nvidia Blackwell Ultra chips to China",
+       "url": "https://the-decoder.com/reports-detail-a-1-2-billion-taiwan-pipeline-funneling-banned-nvidia-blackwell-ultra-chips-to-china/",
+       "published": "2026-12-17T10:27:01Z",
        "official": false
       }
      ]
@@ -616,250 +540,136 @@
    "name": "Tech",
    "stories": [
     {
-     "id": "f12b63044de0",
-     "title": "Apple Releases First Developer Betas for iOS 27.4 and macOS 27.4",
-     "summary": "Apple has commenced its new developer testing cycle, releasing initial beta builds of iOS 27.4 and macOS 27.4 featuring Siri voice updates and Safari search tweaks.",
-     "importance": 4,
-     "label": "REPORTED",
-     "category": "Tech",
-     "published": "2026-12-16T00:25:10Z",
-     "outlet_count": 3,
-     "sources": [
-      {
-       "outlet": "9to5Mac",
-       "title": "iOS 27.4 adds new Image Search feature to Safari",
-       "url": "https://9to5mac.com/2026/12/15/ios-27-4-adds-new-image-search-feature-to-safari/",
-       "published": "2026-12-15T19:00:46Z",
-       "official": false,
-       "also": [
-        {
-         "title": "Everything new in iOS 27.4 beta 1 so far",
-         "url": "https://9to5mac.com/2026/12/15/everything-new-in-ios-27-4-beta-1-so-far/",
-         "published": "2026-12-15T20:16:31Z"
-        },
-        {
-         "title": "iOS 27.4 expands Siri AI voice customization to more users",
-         "url": "https://9to5mac.com/2026/12/15/ios-27-4-expands-siri-ai-voice-customization-to-more-users/",
-         "published": "2026-12-15T19:15:30Z"
-        },
-        {
-         "title": "Apple releases macOS 27.4 beta 1 for developers, here’s what to expect",
-         "url": "https://9to5mac.com/2026/12/15/apple-releases-macos-27-4-beta-1-for-developers-heres-what-to-expect/",
-         "published": "2026-12-15T18:07:20Z"
-        },
-        {
-         "title": "Apple releases first iOS 27.4 developer beta for iPhone",
-         "url": "https://9to5mac.com/2026/12/15/apple-releases-ios-27-4-beta-1-for-iphone/",
-         "published": "2026-12-15T18:06:28Z"
-        }
-       ]
-      },
-      {
-       "outlet": "MacRumors",
-       "title": "Everything New in iOS 27.4 Beta 1",
-       "url": "https://www.macrumors.com/guide/ios-27-4-beta-features/",
-       "published": "2026-12-16T00:25:10Z",
-       "official": false,
-       "also": [
-        {
-         "title": "iOS 27.4 Beta Adds Image Search to Safari",
-         "url": "https://www.macrumors.com/2026/12/15/ios-27-4-safari-image-search/",
-         "published": "2026-12-15T18:50:32Z"
-        },
-        {
-         "title": "Apple Releases First macOS Golden Gate 27.4 Beta",
-         "url": "https://www.macrumors.com/2026/12/15/apple-first-macos-golden-gate-27-4-beta/",
-         "published": "2026-12-15T18:07:52Z"
-        },
-        {
-         "title": "First iOS 27.4 Beta Now Available",
-         "url": "https://www.macrumors.com/2026/12/15/first-ios-27-4-beta-now-available/",
-         "published": "2026-12-15T18:07:13Z"
-        }
-       ]
-      },
-      {
-       "outlet": "AppleInsider",
-       "title": "New in iOS 27.4 beta 1: Safari image search, Siri AI expressive voice options",
-       "url": "https://appleinsider.com/articles/26/12/15/new-in-ios-274-beta-1-safari-image-search-siri-ai-expressive-voice-options?utm_source=rss",
-       "published": "2026-12-15T19:59:18Z",
-       "official": false,
-       "also": [
-        {
-         "title": "First developer betas of iOS 27.4, macOS 27.4 arrive for testing",
-         "url": "https://appleinsider.com/articles/26/12/15/first-developer-betas-of-ios-274-macos-274-arrive-for-testing?utm_source=rss",
-         "published": "2026-12-15T18:18:52Z"
-        }
-       ]
-      }
-     ]
-    },
-    {
-     "id": "111c2626c587",
-     "title": "iCloud Private Relay Leaks IP Address Again in iOS 27.3",
-     "summary": "The public release of iOS 27.3 has inadvertently re-introduced an older bug in iCloud Private Relay that leaks user IP addresses.",
-     "importance": 3,
-     "label": "REPORTED",
-     "category": "Tech",
-     "published": "2026-12-15T13:24:37Z",
-     "outlet_count": 2,
-     "sources": [
-      {
-       "outlet": "AppleInsider",
-       "title": "iCloud Private Relay is leaky again in iOS 27.3",
-       "url": "https://appleinsider.com/articles/26/12/15/icloud-private-relay-is-leaky-again-in-ios-273?utm_source=rss",
-       "published": "2026-12-15T13:24:37Z",
-       "official": false
-      },
-      {
-       "outlet": "9to5Mac",
-       "title": "iCloud Private Relay privacy failure is back in iOS 27.3",
-       "url": "https://9to5mac.com/2026/12/15/icloud-private-relay-privacy-failure-is-back-in-ios-27-3/",
-       "published": "2026-12-15T12:18:56Z",
-       "official": false
-      }
-     ]
-    },
-    {
-     "id": "8b208ab8a2fc",
-     "title": "Apple Savings Account Interest Rate Rises to 3.75% APY",
-     "summary": "Following Federal Reserve rate hikes, Apple has increased the yield on its Apple Savings account to 3.75% APY.",
+     "id": "d454583ac73b",
+     "title": "Apple adds LG smart home accessories to official Home Collection",
+     "summary": "Following a gradual rollout, Apple has made a full range of LG smart home accessories available for purchase directly through its online and retail channels.",
      "importance": 2,
      "label": "REPORTED",
      "category": "Tech",
-     "published": "2026-12-16T03:37:57Z",
+     "published": "2026-12-16T14:57:30Z",
+     "outlet_count": 3,
+     "sources": [
+      {
+       "outlet": "MacRumors",
+       "title": "Apple Home Collection: All LG Accessories Now Available",
+       "url": "https://www.macrumors.com/2026/12/16/apple-home-collection-all-lg-products-available/",
+       "published": "2026-12-16T14:57:30Z",
+       "official": false
+      },
+      {
+       "outlet": "9to5Mac",
+       "title": "Seven ‘Apple Home Collection’ products now available, including smart lock",
+       "url": "https://9to5mac.com/2026/12/16/seven-apple-home-collection-products-now-available-including-smart-lock/",
+       "published": "2026-12-16T14:25:43Z",
+       "official": false
+      },
+      {
+       "outlet": "AppleInsider",
+       "title": "Apple Home Collection hardware is now on sale",
+       "url": "https://appleinsider.com/articles/26/12/16/apple-home-collection-hardware-is-now-on-sale?utm_source=rss",
+       "published": "2026-12-16T14:34:20Z",
+       "official": false
+      }
+     ]
+    },
+    {
+     "id": "ba5b8aec619a",
+     "title": "Apple Store employees reportedly consider Vision Pro a dead product",
+     "summary": "Reports indicate that only 3 of Apple's 269 retail stores continue to stock the Vision Pro, with staff describing the spatial computer as feeling inactive.",
+     "importance": 3,
+     "label": "REPORTED",
+     "category": "Tech",
+     "published": "2026-12-17T01:25:21Z",
      "outlet_count": 2,
      "sources": [
       {
-       "outlet": "AppleInsider",
-       "title": "Apple Savings interest rate increases to 3.75% APY",
-       "url": "https://appleinsider.com/articles/26/12/16/apple-savings-interest-rate-increases-to-375-apy?utm_source=rss",
-       "published": "2026-12-16T03:37:57Z",
+       "outlet": "TechCrunch",
+       "title": "Apple’s Vision Pro “feels like a dead product” to its own retail staff",
+       "url": "https://techcrunch.com/2026/12/16/apples-vision-pro-feels-like-a-dead-product-to-its-own-retail-staff/",
+       "published": "2026-12-17T01:25:21Z",
        "official": false
       },
       {
        "outlet": "MacRumors",
-       "title": "Apple Savings Account Interest Rate Increased to 3.75% APY",
-       "url": "https://www.macrumors.com/2026/12/15/apple-savings-interest-rate-3-75-apy/",
-       "published": "2026-12-16T03:00:46Z",
+       "title": "Apple Store Employees Say Vision Pro 'Feels Like a Dead Product'",
+       "url": "https://www.macrumors.com/2026/12/16/vision-pro-in-store-sales-dead/",
+       "published": "2026-12-16T18:49:55Z",
        "official": false
       }
      ]
     },
     {
-     "id": "ae4ebdd8f217",
-     "title": "TSMC Selects Brazos County for $22.6B Texas Semiconductor Plant",
-     "summary": "Texas Governor Greg Abbott announced that TSMC has chosen Brazos County for a massive $22.6 billion manufacturing campus backed by state grants.",
+     "id": "994f0f278750",
+     "title": "Physical Intelligence raises $1.5 billion at $20.6 billion valuation",
+     "summary": "AI robotics startup Physical Intelligence has secured $1.5 billion in funding to expand its real-world data collection efforts, bringing its total capital raised past $3.5 billion.",
      "importance": 4,
      "label": "REPORTED",
      "category": "Tech",
-     "published": "2026-12-16T01:00:57Z",
+     "published": "2026-12-17T10:55:53Z",
      "outlet_count": 1,
      "sources": [
       {
-       "outlet": "Bloomberg via Techmeme",
-       "title": "Texas Gov. Greg Abbott says TSMC has picked Brazos County for a $22.6B semiconductor manufacturing campus; the state will provide grants of more than $260M",
-       "url": "https://www.bloomberg.com/news/articles/2026-12-16/tsmc-picks-site-for-22-6-billion-chipmaking-plant-in-texas?accessToken=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzb3VyY2UiOiJTdWJzY3JpYmVyR2lmdGVkQXJ0aWNsZSIsImlhdCI6MTc5NzM4MTY4NCwiZXhwIjoxNzk3OTg2NDg0LCJhcnRpY2xlSWQiOiJUUTQxVElUOTZPU0gwMCIsImJjb25uZWN0SWQiOiI4OUM4OTNDMDhGOTQ0NThDQkQwQTQyREY1RDFCOTY0QyJ9.m9hXcRUl3Y3xZld813OQ4nSK_tH0OvjNWxIL-D3itOI",
-       "published": "2026-12-16T01:00:57Z",
+       "outlet": "New York Times via Techmeme",
+       "title": "AI robotics startup Physical Intelligence raised $1.5B at a $20.6B valuation to grow its physical real-world data collection, taking its total funding to $3.5B+",
+       "url": "https://www.nytimes.com/2026/12/17/science/intelligent-robots-ai.html?unlocked_article_code=1.YlE.KyFK.fxN6_E-RFCyH&smid=url-share",
+       "published": "2026-12-17T10:55:53Z",
        "official": false
       }
      ]
     },
     {
-     "id": "c48fbc2b0237",
-     "title": "Bluesky Introduces Post Editing Support",
-     "summary": "Bluesky has rolled out an edit button enabling users to modify post text and alt text, though media attachments remain locked.",
-     "importance": 3,
-     "label": "REPORTED",
-     "category": "Tech",
-     "published": "2026-12-15T21:26:22Z",
-     "outlet_count": 2,
-     "sources": [
-      {
-       "outlet": "Engadget",
-       "title": "You can now edit your Bluesky posts",
-       "url": "https://www.engadget.com/2347301/you-can-now-edit-your-bluesky-posts/",
-       "published": "2026-12-15T21:26:22Z",
-       "official": false
-      },
-      {
-       "outlet": "The Verge",
-       "title": "Bluesky gets an edit button",
-       "url": "https://www.theverge.com/tech/1056900/bluesky-post-edit-button",
-       "published": "2026-12-15T19:15:36Z",
-       "official": false
-      }
-     ]
-    },
-    {
-     "id": "28400d434e2d",
-     "title": "New York Times Enters Multi-Year AI Licensing Deal with Google",
-     "summary": "The New York Times has agreed to an AI content licensing pact allowing Google to train its models on publisher articles and summaries.",
+     "id": "6287277b1b86",
+     "title": "Microsoft traces Azure outage to internal security scan triggering dormant bug",
+     "summary": "Microsoft confirmed that a routine internal security scan accidentally activated a dormant software bug, causing a widespread Azure cloud outage that impacted flights and schools.",
      "importance": 4,
      "label": "REPORTED",
      "category": "Tech",
-     "published": "2026-12-15T21:09:49Z",
-     "outlet_count": 2,
+     "published": "2026-12-17T08:50:02Z",
+     "outlet_count": 1,
      "sources": [
       {
-       "outlet": "The Verge",
-       "title": "The New York Times reaches AI licensing deal with Google",
-       "url": "https://www.theverge.com/tech/1056950/nyt-google-ai-licensing-deal",
-       "published": "2026-12-15T21:09:49Z",
-       "official": false
-      },
-      {
-       "outlet": "Engadget",
-       "title": "New York Times enters AI content partnership with Google",
-       "url": "https://www.engadget.com/2347115/new-york-times-enters-ai-content-partnership-with-google/",
-       "published": "2026-12-15T19:30:36Z",
+       "outlet": "GeekWire via Techmeme",
+       "title": "Microsoft says an internal security scan triggered a dormant bug that caused Sunday's Azure outage, disrupting flights, school software, and business apps",
+       "url": "https://www.geekwire.com/2026/microsoft-says-its-own-security-scan-set-off-sundays-azure-storage-outage/",
+       "published": "2026-12-17T08:50:02Z",
        "official": false
       }
      ]
     },
     {
-     "id": "cbae7f4df43c",
-     "title": "Tesla Wins EU Approval to Rename and Deploy Assisted Driving Software",
-     "summary": "Tesla has secured preliminary EU approval for its driver assistance software, which will be rebranded as 'Assisted Driving' in the region.",
+     "id": "99048749c658",
+     "title": "Intel partners with Japan's Toray Engineering to ease chip packaging constraints",
+     "summary": "Intel is collaborating with Toray Engineering on bespoke bonding machines to improve production quality and expand advanced chip packaging capacity.",
      "importance": 3,
      "label": "REPORTED",
      "category": "Tech",
-     "published": "2026-12-15T19:03:50Z",
-     "outlet_count": 5,
+     "published": "2026-12-17T07:15:02Z",
+     "outlet_count": 1,
      "sources": [
       {
-       "outlet": "Wired",
-       "title": "Tesla Driver Assistance Gets the Green Light in Europe—With a More Honest Name",
-       "url": "https://www.wired.com/story/tesla-driver-assistance-gets-the-green-light-in-europe-with-a-more-honest-name/",
-       "published": "2026-12-15T19:03:50Z",
+       "outlet": "Nikkei Asia via Techmeme",
+       "title": "Sources: Intel is working with Japan's Toray to improve chip substrate production quality, a key constraint on Intel's ability to expand chip packaging capacity",
+       "url": "https://asia.nikkei.com/business/tech/semiconductors/intel-works-with-japan-s-toray-to-solve-chip-packaging-bottleneck",
+       "published": "2026-12-17T07:15:02Z",
        "official": false
-      },
+      }
+     ]
+    },
+    {
+     "id": "37f84565b416",
+     "title": "China's CXMT acquires stake in telecom supplier ZTE",
+     "summary": "Filing disclosures show that memory maker CXMT has agreed to acquire a roughly 3% stake in ZTE for approximately $340 million, highlighting tightening ties across China's semiconductor supply chain.",
+     "importance": 3,
+     "label": "REPORTED",
+     "category": "Tech",
+     "published": "2026-12-17T11:00:48Z",
+     "outlet_count": 2,
+     "sources": [
       {
-       "outlet": "Deutsche Welle (Germany)",
-       "title": "EU greenlights assisted driving software for Musk's Tesla",
-       "url": "https://www.dw.com/en/eu-greenlights-assisted-driving-software-for-musk-s-tesla/a-80229749?maca=en-rss-en-all-1573-rdf",
-       "published": "2026-12-15T13:30:00Z",
-       "official": false
-      },
-      {
-       "outlet": "The Copenhagen Post (Denmark)",
-       "title": "Tesla gets EU approval for advanced driver assistance software",
-       "url": "https://cphpost.dk/2026-12-15/news/round-up/tesla-gets-eu-approval-for-advanced-driver-assistance-software/",
-       "published": "2026-12-15T14:50:57Z",
-       "official": false
-      },
-      {
-       "outlet": "France 24",
-       "title": "Tesla surges forward in EV battle as its assisted driving system wins EU approval",
-       "url": "https://www.france24.com/en/europe/20261215-tesla-surges-forward-in-ev-battle-as-its-assisted-driving-system-wins-eu-approval",
-       "published": "2026-12-15T15:59:43Z",
-       "official": false
-      },
-      {
-       "outlet": "Engadget",
-       "title": "Tesla wins preliminary approval to deploy assisted driving in the EU",
-       "url": "https://www.engadget.com/2346897/tesla-wins-preliminary-approval-to-deploy-assisted-driving-in-the-eu/",
-       "published": "2026-12-15T17:36:52Z",
+       "outlet": "Nikkei Asia via Techmeme",
+       "title": "Filing: CXMT agrees to acquire a ~3% stake in ZTE for ~$340M, a sign that companies across China's chip supply chain are forging closer ties",
+       "url": "https://asia.nikkei.com/business/china-tech/china-s-cxmt-to-buy-3-stake-in-telecom-supplier-zte",
+       "published": "2026-12-17T06:45:02Z",
        "official": false
       }
      ]
@@ -870,171 +680,267 @@
    "name": "Gaming",
    "stories": [
     {
-     "id": "17db83be1bb7",
-     "title": "Metroid Ravenous Direct Announced for January 7, 2027",
-     "summary": "Nintendo has officially scheduled a dedicated partner showcase focusing entirely on Metroid Ravenous for early next month.",
+     "id": "903d8ea56b25",
+     "title": "Squadron 42 finally locks in a June 30, 2027 release date",
+     "summary": "Star Citizen's long-awaited single-player cinematic campaign, Squadron 42, is officially scheduled to launch on PC via Steam and RSI after nearly 15 years in development.",
      "importance": 4,
-     "label": "CONFIRMED",
+     "label": "REPORTED",
      "category": "Gaming",
-     "published": "2026-12-15T17:46:00Z",
+     "published": "2026-12-16T18:20:39Z",
+     "outlet_count": 5,
+     "sources": [
+      {
+       "outlet": "Gematsu",
+       "title": "Squadron 42 launches June 30, 2027",
+       "url": "https://www.gematsu.com/2026/12/squadron-42-launches-june-30-2027",
+       "published": "2026-12-16T16:04:56Z",
+       "official": false
+      },
+      {
+       "outlet": "PC Gamer",
+       "title": "Squadron 42, Star Citizen's singleplayer campaign, is finally set to launch in June 2027—15 years after it was announced",
+       "url": "https://www.pcgamer.com/games/sim/squadron-42-star-citizens-singleplayer-campaign-is-finally-set-to-launch-in-june-2027-15-years-after-it-was-announced/",
+       "published": "2026-12-16T16:06:15Z",
+       "official": false
+      },
+      {
+       "outlet": "Eurogamer",
+       "title": "11 years later, Star Citizen spin-off Squadron 42 gets a release date, but it's struggling to hide its age",
+       "url": "https://www.eurogamer.net/star-citizen-squadron-42-release-date-hollywood-actors",
+       "published": "2026-12-16T16:56:40Z",
+       "official": false
+      },
+      {
+       "outlet": "Rock Paper Shotgun",
+       "title": "Star Citizen spinoff Squadron 42 and its budget-inflating cast of famous faces finally has a release date, almost a decade and a half after it was first announced",
+       "url": "https://www.rockpapershotgun.com/star-citizen-spinoff-squadron-42-and-its-budget-inflating-cast-of-famous-faces-finally-has-a-release-date-almost-a-decade-and-a-half-after-it-was-first-announced",
+       "published": "2026-12-16T17:30:00Z",
+       "official": false
+      },
+      {
+       "outlet": "Insider Gaming",
+       "title": "Squadron 42 Sets June 30, 2027 Release Date on PC",
+       "url": "https://insider-gaming.com/squadron-42-june-30-2027-release-date-pc/",
+       "published": "2026-12-16T18:20:39Z",
+       "official": false
+      }
+     ]
+    },
+    {
+     "id": "ef5ca9f9cc31",
+     "title": "Bungie announces free 'Starter Edition' for Marathon",
+     "summary": "Bungie has revealed that its upcoming extraction shooter Marathon will feature a free 'Starter Edition' to provide an accessible entry point when it launches in early 2027.",
+     "importance": 3,
+     "label": "REPORTED",
+     "category": "Gaming",
+     "published": "2026-12-16T21:00:09Z",
      "outlet_count": 5,
      "sources": [
       {
        "outlet": "Insider Gaming",
-       "title": "Metroid Ravenous Direct Coming January 7",
-       "url": "https://insider-gaming.com/metroid-ravenous-direct-coming-january-7/",
-       "published": "2026-12-15T15:55:57Z",
+       "title": "Marathon Free Starter Edition Launches March 2027",
+       "url": "https://insider-gaming.com/bungie-announces-marathon-free-starter-edition-march/",
+       "published": "2026-12-16T19:12:26Z",
+       "official": false
+      },
+      {
+       "outlet": "Gematsu",
+       "title": "Marathon ‘Free Starter Edition’ announced",
+       "url": "https://www.gematsu.com/2026/12/marathon-free-starter-edition-announced",
+       "published": "2026-12-16T18:35:18Z",
+       "official": false
+      },
+      {
+       "outlet": "Eurogamer",
+       "title": "Marathon's Free Starter Edition launches next year and gives players an \"easy entry point,\" Bungie reveals",
+       "url": "https://www.eurogamer.net/marathon-free-starter-edition-reveal",
+       "published": "2026-12-16T18:56:30Z",
+       "official": false
+      },
+      {
+       "outlet": "PC Gamer",
+       "title": "Marathon is getting a free 'Starter Edition' in early 2027",
+       "url": "https://www.pcgamer.com/games/fps/marathon-is-getting-a-free-starter-edition-in-early-2027/",
+       "published": "2026-12-16T20:25:45Z",
+       "official": false
+      },
+      {
+       "outlet": "Kotaku",
+       "title": "Marathon Is Getting A Free Starter Edition For Its One-Year Anniversary",
+       "url": "https://kotaku.com/marathon-is-getting-a-free-starter-edition-for-its-one-year-anniversary-2001010008",
+       "published": "2026-12-16T21:00:09Z",
+       "official": false
+      }
+     ]
+    },
+    {
+     "id": "72beea7ccc5d",
+     "title": "The Game Awards reportedly asked KOTOR remake publisher to pay for leaked trailer slot",
+     "summary": "According to reports, event organizers asked Saber Interactive to pay for keeping its leaked Star Wars: Knights of the Old Republic Remake trailer in the show after a Microsoft Store leak.",
+     "importance": 3,
+     "label": "RUMOR-CREDIBLE",
+     "category": "Gaming",
+     "published": "2026-12-16T18:00:00Z",
+     "outlet_count": 5,
+     "sources": [
+      {
+       "outlet": "Rock Paper Shotgun",
+       "title": "Star Wars: Knights of the Old Republic remake devs Saber were reportedly asked to pay to keep their trailer in the Game Awards after it leaked",
+       "url": "https://www.rockpapershotgun.com/star-wars-knights-of-the-old-republic-remake-devs-saber-were-reportedly-asked-to-pay-to-keep-their-trailer-in-the-game-awards-after-it-leaked",
+       "published": "2026-12-16T18:00:00Z",
+       "official": false
+      },
+      {
+       "outlet": "Jason Schreier",
+       "title": "NEW: When the Star Wars: Knights of the Old Republic trailer leaked last week, Geoff Keighley said he was pulling it from the Game Awards, then asked publisher Saber Interactive to pay to keep it…",
+       "url": "https://www.bloomberg.com/news/articles/2026-12-16/new-star-wars-title-was-nearly-pulled-from-the-game-awards-after-leak?accessToken=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzb3VyY2UiOiJTdWJzY3JpYmVyR2lmdGVkQXJ0aWNsZSIsImlhdCI6MTc5NzQzMTI1MCwiZXhwIjoxNzk4MDM2MDUwLCJhcnRpY2xlSWQiOiJUUTU2T1RSMjRVOVowMCIsImJjb25uZWN0SWQiOiJCMUVBQkI5NjQ2QUM0REZFQTJBRkI4MjI1MzgyQTJFQSJ9.TWgMhV3VokiOQZQB8CIRdveiZel4iLVtCTZuxxeYCrE",
+       "published": "2026-12-16T14:28:31Z",
+       "official": false
+      },
+      {
+       "outlet": "Kotaku",
+       "title": "Report: Geoff Keighley Asked Saber To Pay To Keep The KOTOR Remake In The Game Awards After Leak",
+       "url": "https://kotaku.com/star-wars-knights-of-the-old-republic-remake-game-awards-saber-geoff-keighley-2001009926",
+       "published": "2026-12-16T15:10:39Z",
        "official": false
       },
       {
        "outlet": "Nintendo Life",
-       "title": "Metroid Ravenous Nintendo Direct January 2027",
-       "url": "https://www.nintendolife.com/news/2026/12/metroid-ravenous-nintendo-direct-january-2027-time-date-how-to-watch",
-       "published": "2026-12-15T13:52:00Z",
+       "title": "Report Claims Geoff Keighley Almost Pulled Star Wars: KOTOR Remake From The Game Awards",
+       "url": "https://www.nintendolife.com/news/2026/12/report-claims-geoff-keighley-almost-pulled-star-wars-kotor-remake-from-the-game-awards",
+       "published": "2026-12-16T16:00:00Z",
        "official": false
       },
       {
-       "outlet": "VGC",
-       "title": "A new Nintendo Direct focused on Metroid Ravenous is coming early next month",
-       "url": "https://www.videogameschronicle.com/news/a-new-nintendo-direct-focused-on-metroid-ravenous-is-coming-early-next-month/",
-       "published": "2026-12-15T13:53:49Z",
-       "official": false
-      },
-      {
-       "outlet": "Gematsu",
-       "title": "Metroid Ravenous Direct set for January 7, 2027",
-       "url": "https://www.gematsu.com/2026/12/metroid-ravenous-direct-set-for-january-7-2027",
-       "published": "2026-12-15T14:03:01Z",
-       "official": false
-      },
-      {
-       "outlet": "GoNintendo",
-       "title": "Metroid Ravenous Direct announced for Jan. 7th, 2027",
-       "url": "https://gonintendo.com/contents/68225-metroid-ravenous-direct-announced-for-jan-7th-2027",
-       "published": "2026-12-15T17:46:00Z",
+       "outlet": "Eurogamer",
+       "title": "The Game Awards reportedly asked Star Wars: Knights of the Old Republic's publisher to pay for a trailer slot after the RPG remake leaked early",
+       "url": "https://www.eurogamer.net/game-awards-star-wars-knights-of-the-old-republic-remake-leak",
+       "published": "2026-12-16T17:34:30Z",
        "official": false
       }
      ]
     },
     {
-     "id": "e33c46f308f3",
-     "title": "Monster Jam Mania Announced for Multiplatform Release",
-     "summary": "An arcade-style racing game titled Monster Jam Mania has been announced for release across current and next-generation consoles, including Switch 2 and PS5.",
-     "importance": 3,
-     "label": "REPORTED",
+     "id": "f99328614dda",
+     "title": "Mega Man: Dual Override launches April 23, 2027, with eight returning robot masters",
+     "summary": "Capcom's Mega Man: Dual Override is officially coming to Xbox Series X|S, PS5, and Switch systems on April 23, 2027, bringing back eight classic robot masters alongside new amiibo figures.",
+     "importance": 4,
+     "label": "CONFIRMED",
      "category": "Gaming",
-     "published": "2026-12-16T02:00:00Z",
-     "outlet_count": 3,
+     "published": "2026-12-17T01:39:42Z",
+     "outlet_count": 7,
      "sources": [
       {
+       "outlet": "PlayStation Blog",
+       "title": "Mega Man: Dual Override launches April 23 on PS5 & PS4",
+       "url": "https://blog.playstation.com/2026/12/16/mega-man-dual-override-launches-april-23-on-ps5-ps4/",
+       "published": "2026-12-16T22:31:16Z",
+       "official": true
+      },
+      {
+       "outlet": "Xbox Wire",
+       "title": "Mega Man: Dual Override Launches April 23, 2027, for XBOX Series X|S",
+       "url": "https://news.xbox.com/en-us/2026/12/16/mega-man-dual-override-launches-april-23-2027-for-xbox/",
+       "published": "2026-12-17T00:30:00Z",
+       "official": true
+      },
+      {
        "outlet": "Gematsu",
-       "title": "Monster Jam Mania announced for PS5, Xbox Series, Switch 2, Switch, and PC",
-       "url": "https://www.gematsu.com/2026/12/monster-jam-mania-announced-for-ps5-xbox-series-switch-2-switch-and-pc",
-       "published": "2026-12-15T16:02:33Z",
+       "title": "Mega Man: Dual Override launches April 23, 2027",
+       "url": "https://www.gematsu.com/2026/12/mega-man-dual-override-launches-april-23-2027",
+       "published": "2026-12-16T22:11:50Z",
+       "official": false
+      },
+      {
+       "outlet": "IGN",
+       "title": "Mega Man: Dual Override Gets April 23, 2027 Release Date",
+       "url": "https://www.ign.com/articles/mega-man-dual-override-gets-april-23-2027-release-date",
+       "published": "2026-12-16T22:15:49Z",
+       "official": false
+      },
+      {
+       "outlet": "Nintendo Life",
+       "title": "Mega Man: Dual Override Sees The Return Of Eight Robot Masters",
+       "url": "https://www.nintendolife.com/news/2026/12/mega-man-dual-override-sees-the-return-of-eight-robot-masters",
+       "published": "2026-12-17T00:55:00Z",
+       "official": false,
+       "also": [
+        {
+         "title": "Mega Man: Dual Override English Voice Actors Officially Revealed",
+         "url": "https://www.nintendolife.com/news/2026/12/mega-man-dual-override-english-voice-actors-officially-revealed",
+         "published": "2026-12-17T00:00:00Z"
+        },
+        {
+         "title": "Mega Man: Dual Override Gets A Final Release Date In New Trailer",
+         "url": "https://www.nintendolife.com/news/2026/12/mega-man-dual-override-gets-a-final-release-date-in-new-trailer",
+         "published": "2026-12-16T22:30:00Z"
+        }
+       ]
+      },
+      {
+       "outlet": "Push Square",
+       "title": "Mega Man: Dual Override's PS5, PS4 Release Date Has Been Set",
+       "url": "https://www.pushsquare.com/news/2026/12/mega-man-dual-overrides-ps5-ps4-release-date-has-been-set",
+       "published": "2026-12-17T00:00:00Z",
        "official": false
       },
       {
        "outlet": "Wario64",
-       "title": "Monster Jam Mania (PS5/Switch 2 KC) up for preorder on Amazon ($49.99)",
-       "url": "https://amzn.to/4AvBCL0",
-       "published": "2026-12-16T01:50:36Z",
-       "official": false
-      },
-      {
-       "outlet": "Push Square",
-       "title": "Monster Jam Mania Looks Like Goofy PS5 Fun",
-       "url": "https://www.pushsquare.com/news/2026/12/monster-jam-mania-looks-like-goofy-ps5-fun",
-       "published": "2026-12-16T02:00:00Z",
-       "official": false
+       "title": "Mega Man Dual Override amiibo up for preorder at GameStop ($29.99 each)",
+       "url": "https://buff.ly/ZIwLPvC",
+       "published": "2026-12-17T01:39:42Z",
+       "official": false,
+       "also": [
+        {
+         "title": "Mega Man: Dual Override & amiibo (PS5/Switch 2 KC/XSX) up for preorder at GameStop ($39.99 / Deluxe Steelbook $49.99) amiibo Bundle Switch 2 KC $99.99",
+         "url": "https://buff.ly/xrg9Xqu",
+         "published": "2026-12-17T01:38:24Z"
+        }
+       ]
       }
      ]
     },
     {
-     "id": "1bea00f9c706",
-     "title": "Astro Bot Joins PlayStation Plus Game Catalog",
-     "summary": "Sony has added Astro Bot to the PlayStation Plus Game Catalog for Extra and Premium members as part of its year-end lineup update.",
-     "importance": 3,
-     "label": "CONFIRMED",
-     "category": "Gaming",
-     "published": "2026-12-15T12:00:35Z",
-     "outlet_count": 1,
-     "sources": [
-      {
-       "outlet": "PlayStation Blog",
-       "title": "Astro Bot joins the Game Catalog today as we look back at PlayStation Plus in 2026",
-       "url": "https://blog.playstation.com/2026/12/15/astro-bot-joins-the-game-catalog-today-as-we-look-back-at-playstation-plus-in-2026/",
-       "published": "2026-12-15T12:00:35Z",
-       "official": true
-      }
-     ]
-    },
-    {
-     "id": "017ccf207a2a",
-     "title": "Power Rangers Developer nWay Announces Studio Closure After 15 Years",
-     "summary": "Studio nWay has announced it is closing its doors after 15 years in operation, coinciding with the delisting of Power Rangers: Battle for the Grid.",
+     "id": "eaa3db509a91",
+     "title": "Falcom announces remakes for Trails in the Sky the 3rd and Trails from Zero",
+     "summary": "At a recent shareholder meeting, Falcom leadership confirmed that the studio's ongoing series of classic 'Trails' remakes will continue with two new entries.",
      "importance": 3,
      "label": "REPORTED",
      "category": "Gaming",
-     "published": "2026-12-15T10:54:33Z",
-     "outlet_count": 2,
+     "published": "2026-12-17T10:15:00Z",
+     "outlet_count": 3,
      "sources": [
       {
-       "outlet": "VGC",
-       "title": "As Power Rangers: Battle for the Grid prepares to be delisted, its studio is closing down",
-       "url": "https://www.videogameschronicle.com/news/as-power-rangers-battle-for-the-grid-prepares-to-be-delisted-its-studio-is-closing-down/",
-       "published": "2026-12-15T10:54:33Z",
+       "outlet": "Gematsu",
+       "title": "The Legend of Heroes: Trails in the Sky the 3rd and The Legend of Heroes: Trails from Zero remakes announced",
+       "url": "https://www.gematsu.com/2026/12/the-legend-of-heroes-trails-in-the-sky-the-3rd-and-the-legend-of-heroes-trails-from-zero-remakes-announced",
+       "published": "2026-12-17T05:01:32Z",
        "official": false
       },
       {
-       "outlet": "GamesIndustry.biz",
-       "title": "Power Rangers: Battle for the Grid and ChronoBlade studio nWay announces closure",
-       "url": "https://www.gamesindustry.biz/power-rangers-battle-for-the-grid-and-chronoblade-studio-nway-announces-closure",
-       "published": "2026-12-15T10:52:20Z",
+       "outlet": "Nintendo Life",
+       "title": "The Next Two 'Trails' Remakes Have Been Announced",
+       "url": "https://www.nintendolife.com/news/2026/12/the-next-two-trails-remakes-have-been-announced",
+       "published": "2026-12-17T10:15:00Z",
        "official": false
       }
      ]
     },
     {
-     "id": "c4ff4f8ac9a3",
-     "title": "Final Fantasy 7 Revelation Requires Over 250GB of Storage Space",
-     "summary": "Square Enix's upcoming Final Fantasy 7 Revelation requires an extensive 250GB or more of SSD space when it launches in April 2027.",
+     "id": "86f6aee46346",
+     "title": "World of Warcraft: Forever implements massive raid nerfs following high failure rates",
+     "summary": "Developers have heavily reduced health and damage values across all bosses in the Barrow Deeps and Hyjal Summit raids because the vast majority of players were unable to clear them.",
      "importance": 3,
      "label": "REPORTED",
      "category": "Gaming",
-     "published": "2026-12-15T11:07:40Z",
+     "published": "2026-12-17T10:38:40Z",
      "outlet_count": 1,
      "sources": [
       {
        "outlet": "Eurogamer",
-       "title": "Final Fantasy 7 Revelation specs reveal the game needs \"250GB or more\" SSD space, 40GB more than even GTA 6",
-       "url": "https://www.eurogamer.net/final-fantasy-7-revelation-specs-250gb-or-more-ssd-gta-6",
-       "published": "2026-12-15T11:07:40Z",
-       "official": false
-      }
-     ]
-    },
-    {
-     "id": "1ca2b0e1a017",
-     "title": "Ubisoft Hires Former Total War Boss for Franchise Division",
-     "summary": "Ubisoft has brought on a former head of Total War to oversee major historical and arcade franchises including Rayman and Prince of Persia.",
-     "importance": 3,
-     "label": "REPORTED",
-     "category": "Gaming",
-     "published": "2026-12-15T18:07:40Z",
-     "outlet_count": 2,
-     "sources": [
-      {
-       "outlet": "Rock Paper Shotgun",
-       "title": "Ubisoft have brought aboard a former head of Total War to oversee the likes of Rayman, Beyond Good & Evil, and Prince of Persia",
-       "url": "https://www.rockpapershotgun.com/ubisoft-have-brought-aboard-a-former-head-of-total-war-to-oversee-the-likes-of-rayman-beyond-good-evil-and-prince-of-persia",
-       "published": "2026-12-15T18:07:40Z",
-       "official": false
-      },
-      {
-       "outlet": "VGC",
-       "title": "Ubisoft hires Total War boss for Beyond Good & Evil, Rayman, and Prince of Persia division",
-       "url": "https://www.videogameschronicle.com/news/ubisoft-hires-total-war-boss-for-beyond-good-evil-rayman-and-prince-of-persia-division/",
-       "published": "2026-12-15T16:45:21Z",
+       "title": "World of Warcraft: Forever's raids have been made significantly easier after the vast majority of players couldn't handle them",
+       "url": "https://www.eurogamer.net/world-of-warcraft-forever-raids-nerfed",
+       "published": "2026-12-17T10:38:40Z",
        "official": false
       }
      ]
@@ -1045,182 +951,121 @@
    "name": "US",
    "stories": [
     {
-     "id": "bf71daad4a9e",
-     "title": "US House Passes Protect College Sports Act Capping International Athletes",
-     "summary": "The US House approved an amended sports bill that places a 20% cap on international athletes in collegiate sports, sending the measure back to the Senate.",
-     "importance": 3,
-     "label": "REPORTED",
-     "category": "US",
-     "published": "2026-12-16T04:25:24Z",
-     "outlet_count": 7,
-     "sources": [
-      {
-       "outlet": "The Hill",
-       "title": "House passes Protect College Sports Act, sending bill back to Senate",
-       "url": "https://thehill.com/homenews/house/6283784-house-passes-protect-college-sports-ncaa/",
-       "published": "2026-12-16T01:49:47Z",
-       "official": false
-      },
-      {
-       "outlet": "Roll Call",
-       "title": "College sports bill finds House end zone — but Senate clock is ticking",
-       "url": "https://rollcall.com/2026/12/15/college-sports-bill-finds-house-end-zone-but-senate-clock-is-ticking",
-       "published": "2026-12-15T21:25:26Z",
-       "official": false
-      },
-      {
-       "outlet": "Yahoo News",
-       "title": "House passes amended college sports bill as time runs short for Senate approval",
-       "url": "https://sports.yahoo.com/college-football/breaking-news/article/house-of-representatives-approves-amended-protect-college-sports-act-bill-senate-passage-still-awaits-014311103.html",
-       "published": "2026-12-16T01:43:11Z",
-       "official": false
-      },
-      {
-       "outlet": "CBS News",
-       "title": "House passes sweeping college sports overhaul on 2nd try",
-       "url": "https://www.cbsnews.com/news/house-passes-protect-college-sports-act/",
-       "published": "2026-12-16T01:47:23Z",
-       "official": false
-      },
-      {
-       "outlet": "The Guardian",
-       "title": "US House passes college sports bill capping international athletes at 20%",
-       "url": "https://www.theguardian.com/sport/2026/dec/15/us-house-passes-sweeping-overhaul-college-sports",
-       "published": "2026-12-16T02:16:08Z",
-       "official": false
-      },
-      {
-       "outlet": "Washington Examiner",
-       "title": "House sends Trump-backed college sports overhaul back to Senate",
-       "url": "https://www.washingtonexaminer.com/news/house/4835602/house-trump-college-sports-overhaul-senate/",
-       "published": "2026-12-16T02:55:43Z",
-       "official": false
-      },
-      {
-       "outlet": "Newsweek",
-       "title": "List of House Republicans Who Voted Against Trump-Backed College Sports Act",
-       "url": "https://www.newsweek.com/list-of-house-republicans-who-voted-against-trump-backed-college-sports-act-12829420",
-       "published": "2026-12-16T04:25:24Z",
-       "official": false
-      }
-     ]
-    },
-    {
-     "id": "e4c0edac8e56",
-     "title": "Supreme Court Denies Washington Teen's Request to Restrict Trans Athletes",
-     "summary": "The Supreme Court has declined to intervene in a legal challenge aiming to upend Washington state's rules allowing transgender athletes to compete based on gender identity.",
+     "id": "dffe2693af9d",
+     "title": "Supreme Court to hear appeal on E. Jean Carroll defamation judgment",
+     "summary": "The U.S. Supreme Court has agreed to hear President Trump's appeal challenging the $83 million defamation judgment owed to writer E. Jean Carroll.",
      "importance": 4,
      "label": "REPORTED",
      "category": "US",
-     "published": "2026-12-16T02:03:40Z",
-     "outlet_count": 5,
-     "sources": [
-      {
-       "outlet": "NPR News",
-       "title": "Supreme Court denies Washington teen's request to ban trans athletes in school sports",
-       "url": "https://www.npr.org/2026/12/15/nx-s1-6001818/supreme-court-transgender-sports-wrestling-washington-state",
-       "published": "2026-12-16T02:03:40Z",
-       "official": false
-      },
-      {
-       "outlet": "Yahoo News",
-       "title": "Supreme Court denies high school wrestler's bid to avoid trans opponents",
-       "url": "https://www.yahoo.com/news/us/articles/us-supreme-court-denies-female-002625748.html",
-       "published": "2026-12-16T00:26:25Z",
-       "official": false
-      },
-      {
-       "outlet": "The Wall Street Journal",
-       "title": "Supreme Court Rules Against Teen Who Doesn’t Want to Compete Against Trans Athletes",
-       "url": "https://www.wsj.com/us-news/law/supreme-court-rules-against-teen-who-doesnt-want-to-compete-against-trans-athletes-1daae9b6?mod=rss_usnews",
-       "published": "2026-12-16T00:43:00Z",
-       "official": false
-      },
-      {
-       "outlet": "PBS NewsHour",
-       "title": "Supreme Court won't intervene in lawsuit over Washington state's trans athlete rules",
-       "url": "https://www.pbs.org/newshour/politics/supreme-court-wont-intervene-in-lawsuit-over-washington-states-trans-athlete-rules",
-       "published": "2026-12-16T00:58:57Z",
-       "official": false
-      },
-      {
-       "outlet": "The Washington Post",
-       "title": "Supreme Court declines teen’s request to upend Wash. rules for trans athletes",
-       "url": "https://www.washingtonpost.com/politics/2026/12/15/supreme-court-declines-teenagers-request-upend-wash-rules-trans-athletes/",
-       "published": "2026-12-16T01:05:10Z",
-       "official": false
-      }
-     ]
-    },
-    {
-     "id": "c7dc69e67e10",
-     "title": "Federal Grand Jury Declines to Indict James Comey on Leak Charges",
-     "summary": "A federal grand jury reportedly rejected an indictment against former FBI Director James Comey regarding allegations of leaking classified information.",
-     "importance": 3,
-     "label": "RUMOR-CREDIBLE",
-     "category": "US",
-     "published": "2026-12-16T02:24:49Z",
+     "published": "2026-12-16T23:50:12Z",
      "outlet_count": 4,
      "sources": [
       {
-       "outlet": "The Hill",
-       "title": "Grand jury rejected Comey indictment in classified leak case",
-       "url": "https://thehill.com/regulation/court-battles/6283812-grand-jury-rejects-comey-indictment/",
-       "published": "2026-12-16T02:24:49Z",
+       "outlet": "NPR Politics",
+       "title": "Supreme Court to hear Trump's appeal of E. Jean Carroll defamation verdict",
+       "url": "https://www.npr.org/2026/12/16/nx-s1-6081351/e-jean-carroll-trump-defamation-supreme-court",
+       "published": "2026-12-16T21:52:47Z",
        "official": false
       },
       {
-       "outlet": "The Wall Street Journal",
-       "title": "Grand Jury Didn’t Approve James Comey Indictment on Leak Charges",
-       "url": "https://www.wsj.com/us-news/law/grand-jury-didnt-approve-james-comey-indictment-on-leak-charges-3ecdb4e9?mod=rss_usnews",
-       "published": "2026-12-15T22:57:00Z",
-       "official": false
-      },
-      {
-       "outlet": "The Guardian",
-       "title": "Federal grand jury declined to indict James Comey over alleged leak",
-       "url": "https://www.theguardian.com/us-news/2026/dec/15/james-comey-federal-grand-jury",
-       "published": "2026-12-15T23:40:41Z",
-       "official": false
-      },
-      {
-       "outlet": "PBS NewsHour",
-       "title": "Grand jury refused to indict Comey in classified leak case, prosecutor says",
-       "url": "https://www.pbs.org/newshour/politics/grand-jury-refused-to-indict-comey-in-classified-leak-case-prosecutor-says",
-       "published": "2026-12-16T00:38:30Z",
-       "official": false
-      }
-     ]
-    },
-    {
-     "id": "88352b0b48cf",
-     "title": "US Military Plans Troop Deployment to Guantanamo Bay for Training Exercises",
-     "summary": "U.S. defense officials confirmed plans to send additional troops to Guantanamo Bay for training exercises amid an ongoing pressure campaign against Cuba.",
-     "importance": 3,
-     "label": "REPORTED",
-     "category": "US",
-     "published": "2026-12-16T04:26:47Z",
-     "outlet_count": 4,
-     "sources": [
-      {
-       "outlet": "CBS News",
-       "title": "U.S. planning to send troops to Guantanamo Bay for training",
-       "url": "https://www.cbsnews.com/news/u-s-troops-guantanamo-bay-training-cuba/",
-       "published": "2026-12-16T01:28:00Z",
-       "official": false
-      },
-      {
-       "outlet": "NBC News",
-       "title": "NBC News exclusive: U.S. military plans to send troops to Guantanamo Bay in Cuba",
-       "url": "https://www.nbcnews.com/video/u-s-military-plans-to-send-troops-to-guantanamo-bay-in-cuba-275338309714",
-       "published": "2026-12-16T00:00:30Z",
+       "outlet": "The Federalist",
+       "title": "SCOTUS To Hear Cases On Trump’s E. Jean Carroll Dispute, Gun Magazine Restrictions",
+       "url": "https://thefederalist.com/2026/12/16/scotus-to-hear-cases-on-trumps-e-jean-carroll-dispute-gun-magazine-restrictions/?utm_source=rss&utm_medium=rss&utm_campaign=scotus-to-hear-cases-on-trumps-e-jean-carroll-dispute-gun-magazine-restrictions",
+       "published": "2026-12-16T17:31:21Z",
        "official": false
       },
       {
        "outlet": "ABC News",
-       "title": "US plans to send additional troops to Guantanamo Bay for exercises: Sources",
-       "url": "https://abcnews.com/International/us-plans-send-additional-troops-guantanamo-bay-exercises/story?id=138962713",
-       "published": "2026-12-16T04:26:47Z",
+       "title": "SCOTUS will hear Trump administration's appeal of E. Jean Carroll defamation suit",
+       "url": "https://abcnews.com/US/supreme-court-hear-trumps-appeal-83-million-jean/story?id=138974069",
+       "published": "2026-12-16T20:13:20Z",
+       "official": false
+      },
+      {
+       "outlet": "PBS NewsHour",
+       "title": "News Wrap: Supreme Court will hear Trump's appeal of E. Jean Carroll judgment",
+       "url": "https://www.pbs.org/newshour/show/news-wrap-supreme-court-will-hear-trumps-appeal-of-e-jean-carroll-judgment",
+       "published": "2026-12-16T23:50:12Z",
+       "official": false
+      }
+     ]
+    },
+    {
+     "id": "6af1ceb4b38d",
+     "title": "Trump administration moves to end temporary deportation protections for Sudanese nationals",
+     "summary": "The administration announced plans to terminate temporary deportation protections for nationals from Sudan starting in February, despite ongoing civil conflict and humanitarian crises in the region.",
+     "importance": 4,
+     "label": "REPORTED",
+     "category": "US",
+     "published": "2026-12-17T02:00:21Z",
+     "outlet_count": 4,
+     "sources": [
+      {
+       "outlet": "CBC News",
+       "title": "Trump administration ending deportation protection for Sudanese nationals in U.S.",
+       "url": "https://www.cbc.ca/news/world/trump-administration-tps-sudan-9.7464914?cmp=rss",
+       "published": "2026-12-17T01:19:40Z",
+       "official": false
+      },
+      {
+       "outlet": "HuffPost",
+       "title": "Trump Administration Is Ending Temporary Deportation Protections For Sudanese Nationals",
+       "url": "https://www.huffpost.com/entry/sudan-tps_n_6b230b08e4b0405441010c7b",
+       "published": "2026-12-16T22:09:33Z",
+       "official": false
+      },
+      {
+       "outlet": "Vox",
+       "title": "The Trump administration is ending deportation protections for Sudan",
+       "url": "https://www.vox.com/the-logoff-newsletter-trump/514714/sudan-temporary-protected-status-civil-war-famine",
+       "published": "2026-12-16T23:25:00Z",
+       "official": false
+      },
+      {
+       "outlet": "BBC News",
+       "title": "US plans to end deportation protections for Sudanese nationals",
+       "url": "https://www.bbc.co.uk/news/articles/cwe899ypnm4qo?at_medium=RSS&at_campaign=rss",
+       "published": "2026-12-17T02:00:21Z",
+       "official": false
+      }
+     ]
+    },
+    {
+     "id": "ae758a978e8d",
+     "title": "The Russo Brothers defend Avengers: Doomsday amid mixed critical reception",
+     "summary": "Following polarized reviews and critical consensus pointing toward franchise fatigue, the directors of Avengers: Doomsday asserted that the blockbuster was designed to take creative risks rather than play it safe.",
+     "importance": 3,
+     "label": "REPORTED",
+     "category": "US",
+     "published": "2026-12-17T02:28:21Z",
+     "outlet_count": 4,
+     "sources": [
+      {
+       "outlet": "The Bulwark",
+       "title": "‘Avengers: Doomsday’ Review",
+       "url": "https://www.thebulwark.com/p/avengers-doomsday-review",
+       "published": "2026-12-16T17:05:53Z",
+       "official": false
+      },
+      {
+       "outlet": "CBC News",
+       "title": "Avengers: Doomsday reviews are out, and most agree the franchise is tired",
+       "url": "https://www.cbc.ca/news/entertainment/critic-review-avengers-doomsday-9.7464032?cmp=rss",
+       "published": "2026-12-16T17:28:26Z",
+       "official": false
+      },
+      {
+       "outlet": "The New Yorker",
+       "title": "“Avengers: Doomsday” Is an Apocalyptic Slog",
+       "url": "https://www.newyorker.com/avengers-doomsday-is-an-apocalyptic-slog",
+       "published": "2026-12-16T23:13:57Z",
+       "official": false
+      },
+      {
+       "outlet": "Kotaku",
+       "title": "The Russo Brothers Are Definitely Not Mad About Avengers: Doomsday Reviews",
+       "url": "https://kotaku.com/avengers-doomsday-russo-joe-anthony-brothers-reviews-reaction-response-2001010057",
+       "published": "2026-12-17T02:28:21Z",
        "official": false
       }
      ]
@@ -1231,83 +1076,201 @@
    "name": "World",
    "stories": [
     {
-     "id": "7375abea29ff",
-     "title": "Cuba Announces Christmas Pardon for Over 700 Prisoners",
-     "summary": "The Cuban government announced a presidential pardon releasing 709 prisoners ahead of schedule amidst mounting diplomatic pressure from the US.",
-     "importance": 3,
+     "id": "12a35e99cd72",
+     "title": "Philippine Senate convicts Sara Duterte, ending 2028 presidential bid",
+     "summary": "Senators in the Philippines found Sara Duterte guilty of possessing unexplained wealth, resulting in her removal from office and ending her eligibility for the 2028 presidential election.",
+     "importance": 4,
      "label": "REPORTED",
      "category": "World",
-     "published": "2026-12-16T04:27:00Z",
-     "outlet_count": 5,
+     "published": "2026-12-17T11:00:48Z",
+     "outlet_count": 11,
      "sources": [
       {
-       "outlet": "Tagesschau (Germany)",
-       "title": "Cuba plans to pardon more than 700 prisoners",
-       "url": "https://www.tagesschau.de/ausland/amerika/kuba-700-gefangene-begnadigung-100.html",
-       "published": "2026-12-16T02:50:42Z",
-       "translated_from": "de",
-       "original_title": "Kuba will mehr als 700 Gefangene begnadigen",
+       "outlet": "New York Times",
+       "title": "Philippine Senate to Vote on Vice President Sara Duterte’s Impeachment Trial",
+       "url": "https://www.nytimes.com/2026/12/16/world/asia/philippines-sara-duterte-impeachment-vote.html",
+       "published": "2026-12-17T05:01:57Z",
+       "official": false,
+       "also": [
+        {
+         "title": "Sara Duterte, Philippine Vice President, Is Convicted in Impeachment Vote",
+         "url": "https://www.nytimes.com/2026/12/17/world/asia/philippines-sara-duterte-vice-president-impeachment-vote.html",
+         "published": "2026-12-17T09:59:35Z"
+        }
+       ]
+      },
+      {
+       "outlet": "The Japan Times",
+       "title": "Philippine Senate convenes for ruling in Sara Duterte impeachment trial",
+       "url": "https://www.japantimes.co.jp/news/2026/12/17/asia-pacific/politics/philippine-senate-vp-duterte-impeachment/",
+       "published": "2026-12-17T06:17:00Z",
        "official": false
       },
       {
        "outlet": "Bloomberg",
-       "title": "Cuba Pardons More Than 700 Political Prisoners as US Ramps Up Pressure",
-       "url": "https://www.bloomberg.com/news/articles/2026-12-16/cuba-pardons-more-than-700-political-prisoners-as-us-ramps-up-pressure",
-       "published": "2026-12-16T01:44:15Z",
+       "title": "Philippine Senate Votes to Oust Vice President Duterte, Bar Her From Politics",
+       "url": "https://www.bloomberg.com/news/articles/2026-12-17/duterte-poised-to-be-ousted-as-philippine-vice-president-barred-from-politics",
+       "published": "2026-12-17T08:59:10Z",
        "official": false
       },
       {
-       "outlet": "The Straits Times",
-       "title": "Cuba to pardon 709 prisoners before Christmas",
-       "url": "https://www.straitstimes.com/world/cuba-to-pardon-709-prisoners-before-christmas",
-       "published": "2026-12-16T03:15:30Z",
-       "official": false
+       "outlet": "Al Jazeera",
+       "title": "Filipino senator casts decisive vote in Sara Duterte impeachment",
+       "url": "https://www.aljazeera.com/video/newsfeed/2026/12/17/filipino-senator-casts-decisive-vote-in-sara-duterte-impeachment?traffic_source=rss",
+       "published": "2026-12-17T10:20:52Z",
+       "official": false,
+       "also": [
+        {
+         "title": "Philippines votes to impeach Vice President Sara Duterte",
+         "url": "https://www.aljazeera.com/video/newsfeed/2026/12/17/philippines-votes-to-impeach-vice-president-sara-duterte?traffic_source=rss",
+         "published": "2026-12-17T09:35:43Z"
+        },
+        {
+         "title": "Philippine Senate votes to impeach VP Sarah Duterte",
+         "url": "https://www.aljazeera.com/news/2026/12/17/philippine-senate-votes-to-impeach-vp-sarah-duterte?traffic_source=rss",
+         "published": "2026-12-17T09:04:16Z"
+        }
+       ]
       },
       {
        "outlet": "Deutsche Welle (Germany)",
-       "title": "Cuba to grant presidential pardon to more than 700 prisoners",
-       "url": "https://www.dw.com/en/cuba-to-grant-presidential-pardon-to-more-than-700-prisoners/a-80235558?maca=en-rss-en-all-1573-rdf",
-       "published": "2026-12-16T04:25:00Z",
+       "title": "Philippine VP Sara Duterte impeached by Senate, ousted from office",
+       "url": "https://www.dw.com/en/philippine-vp-sara-duterte-impeached-by-senate-ousted-from-office/a-80247305?maca=en-rss-en-all-1573-rdf",
+       "published": "2026-12-17T09:14:00Z",
        "official": false
       },
       {
-       "outlet": "MercoPress (South Atlantic)",
-       "title": "Cuba pardons 709 prisoners for Christmas amid US pressure",
-       "url": "https://en.mercopress.com/2026/12/16/cuba-pardons-709-prisoners-for-christmas-amid-us-pressure?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
-       "published": "2026-12-16T04:27:00Z",
+       "outlet": "The Hindu",
+       "title": "Philippine Senate convicts V-P Sara Duterte, disqualifies her from future office",
+       "url": "https://www.thehindu.com/news/international/philippine-senators-find-sara-duterte-guilty-of-having-unexplained-wealth-after-impeachment-trial/article71826541.ece",
+       "published": "2026-12-17T09:49:20Z",
+       "official": false
+      },
+      {
+       "outlet": "Times of India",
+       "title": "Sara Duterte removed as Philippines vice-president after impeachment conviction over unexplained wealth",
+       "url": "https://timesofindia.indiatimes.com/world/rest-of-world/sara-duterte-removed-as-philippines-vice-president-after-impeachment-conviction-over-unexplained-wealth/articleshow/136816903.cms",
+       "published": "2026-12-17T10:01:24Z",
+       "official": false
+      },
+      {
+       "outlet": "New York Post",
+       "title": "Philippine VP Sara Duterte guilty of having unexplained wealth after impeachment trial",
+       "url": "https://nypost.com/2026/12/17/world-news/philippine-vp-sara-duterte-guilty-of-having-unexplained-wealth-after-impeachment-trial/",
+       "published": "2026-12-17T10:02:28Z",
+       "official": false
+      },
+      {
+       "outlet": "NPR News",
+       "title": "Philippine senators find Sara Duterte guilty of having unexplained wealth",
+       "url": "https://www.npr.org/2026/12/17/nx-s1-6082614/philippines-sara-duterte-guilty-impeachment-trial",
+       "published": "2026-12-17T10:22:33Z",
+       "official": false
+      },
+      {
+       "outlet": "The Guardian",
+       "title": "Philippine senate convicts Sara Duterte in move that ends her 2028 presidential bid",
+       "url": "https://www.theguardian.com/world/2026/dec/17/philippines-senate-convicts-sara-duterte-ends-her-2028-presidential-bid",
+       "published": "2026-12-17T10:38:15Z",
+       "official": false
+      },
+      {
+       "outlet": "Nikkei Asia",
+       "title": "Philippine Senate convicts Sara Duterte, removes her from office",
+       "url": "https://asia.nikkei.com/politics/philippine-senate-convicts-sara-duterte-removes-her-from-office",
+       "published": "2026-12-17T11:00:48Z",
        "official": false
       }
      ]
     },
     {
-     "id": "d6119e495690",
-     "title": "Trump and Xi Hold Bilateral Meeting on Regional Security and Chips in Miami",
-     "summary": "US President Donald Trump and Chinese President Xi Jinping met on the sidelines of the G20 summit to discuss semiconductor export policies and the Korean Peninsula.",
+     "id": "7dc50ef58f39",
+     "title": "New Israeli Prime Minister Gadi Eisenkot schedules first meeting with Donald Trump",
+     "summary": "Israel's newly installed Prime Minister Gadi Eisenkot announced plans to travel to Florida for an introductory working meeting with U.S. President Donald Trump.",
      "importance": 4,
      "label": "REPORTED",
      "category": "World",
-     "published": "2026-12-16T05:41:00Z",
+     "published": "2026-12-17T10:23:21Z",
      "outlet_count": 3,
      "sources": [
       {
-       "outlet": "South China Morning Post",
-       "title": "Xi, Trump talk chip exports and Taiwan at dinner: our G20 takeaways",
-       "url": "https://www.scmp.com/news/china/diplomacy/article/3378269/xi-trump-talk-chip-exports-and-taiwan-dinner-our-g20-takeaways",
-       "published": "2026-12-16T05:20:20Z",
+       "outlet": "The Straits Times",
+       "title": "Israeli PM Eisenkot to meet Trump on Dec 22, his office says",
+       "url": "https://www.straitstimes.com/world/middle-east/israeli-pm-eisenkot-to-meet-trump-on-december-22-his-office-says",
+       "published": "2026-12-17T10:05:29Z",
        "official": false
       },
       {
        "outlet": "Bloomberg",
-       "title": "China Says Trump Vowed to ‘Cooperate’ on Chips At Xi Dinner",
-       "url": "https://www.bloomberg.com/news/articles/2026-12-16/china-says-trump-vowed-to-cooperate-on-chips-during-xi-dinner",
-       "published": "2026-12-16T04:40:40Z",
+       "title": "New Israel Leader Eisenkot to Meet Trump in Florida Tuesday",
+       "url": "https://www.bloomberg.com/news/articles/2026-12-17/israel-s-eisenkot-to-hold-first-meeting-with-trump-next-tuesday",
+       "published": "2026-12-17T09:49:56Z",
        "official": false
       },
       {
-       "outlet": "KBS World",
-       "title": "Trump, Xi Discuss Korean Peninsula, Taiwan, Semiconductor Exports",
-       "url": "https://world.kbs.co.kr/service/news_view.htm?lang=e&Seq_Code=206229",
-       "published": "2026-12-16T05:41:00Z",
+       "outlet": "The Hindu",
+       "title": "Israeli PM Gadi Eisenkot to hold first meeting with Donald Trump on December 22",
+       "url": "https://www.thehindu.com/news/international/israeli-pm-gadi-eisenkot-to-hold-first-meeting-with-donald-trump-on-december-22/article71826716.ece",
+       "published": "2026-12-17T10:23:21Z",
+       "official": false
+      }
+     ]
+    },
+    {
+     "id": "687fcf4475c1",
+     "title": "Cuba agrees to release over 700 prisoners amid intense U.S. pressure",
+     "summary": "In an apparent holiday diplomatic overture, the Cuban government has agreed to free more than 700 prisoners as Washington ramps up political pressure.",
+     "importance": 3,
+     "label": "REPORTED",
+     "category": "World",
+     "published": "2026-12-17T09:21:11Z",
+     "outlet_count": 2,
+     "sources": [
+      {
+       "outlet": "NPR",
+       "title": "Amid U.S. pressure, Cuba agrees to release over 700 prisoners",
+       "url": "https://www.npr.org/2026/12/17/nx-s1-6081561/amid-u-s-pressure-cuba-agrees-to-release-over-700-prisoners",
+       "published": "2026-12-17T09:21:11Z",
+       "official": false,
+       "also": [
+        {
+         "title": "Cuba frees 700 prisoners as Trump turns up pressure",
+         "url": "https://www.npr.org/2026/12/16/nx-s1-6081167/cuba-frees-700-prisoners-as-trump-turns-up-pressure",
+         "published": "2026-12-16T23:35:16Z"
+        }
+       ]
+      },
+      {
+       "outlet": "BBC News",
+       "title": "Cuba says it is releasing more than 700 prisoners ahead of Christmas",
+       "url": "https://www.bbc.co.uk/news/articles/cqvg200n0877o?at_medium=RSS&at_campaign=rss",
+       "published": "2026-12-16T17:45:34Z",
+       "official": false
+      }
+     ]
+    },
+    {
+     "id": "533cdecd7786",
+     "title": "DR Congo armed violence paralyzes Ebola containment efforts",
+     "summary": "The World Health Organization reported that ongoing militant attacks against health facilities in Ebola-affected regions of the Democratic Republic of Congo have made medical response efforts nearly impossible.",
+     "importance": 3,
+     "label": "REPORTED",
+     "category": "World",
+     "published": "2026-12-17T08:56:00Z",
+     "outlet_count": 2,
+     "sources": [
+      {
+       "outlet": "The Japan Times",
+       "title": "Congo armed violence makes Ebola fight ‘nearly impossible’",
+       "url": "https://www.japantimes.co.jp/news/2026/12/17/world/congo-violence-ebola/",
+       "published": "2026-12-17T08:56:00Z",
+       "official": false
+      },
+      {
+       "outlet": "RFI (France)",
+       "title": "DR Congo armed violence makes Ebola fight 'nearly impossible'",
+       "url": "https://www.rfi.fr/en/africa/20261217-dr-congo-armed-violence-makes-ebola-fight-nearly-impossible",
+       "published": "2026-12-17T07:23:56Z",
        "official": false
       }
      ]
@@ -1318,85 +1281,161 @@
    "name": "Europe",
    "stories": [
     {
-     "id": "f4da0c03e637",
-     "title": "Zelenskyy Expresses Readiness to Step Down if Russia Ends the War",
-     "summary": "Ukrainian President Volodymyr Zelenskyy stated he would be willing to step down from office if doing so successfully secures a lasting peace agreement with Russia.",
+     "id": "cafab449b0f9",
+     "title": "UK Prime Minister Andy Burnham launches 10-year 'Hope for Britain' reform plan",
+     "summary": "UK Prime Minister Andy Burnham unveiled a 10-year strategy focused on closer ties with the European Union and reversing decades of deregulation and privatization.",
      "importance": 4,
      "label": "REPORTED",
      "category": "Europe",
-     "published": "2026-12-16T05:21:00Z",
-     "outlet_count": 5,
+     "published": "2026-12-17T10:37:00Z",
+     "outlet_count": 4,
      "sources": [
       {
-       "outlet": "France 24",
-       "title": "Zelensky says he is ready to step down if Russia ends the war",
-       "url": "https://www.france24.com/en/europe/20261215-zelensky-says-he-is-ready-to-step-down-if-russia-ends-the-war",
-       "published": "2026-12-15T21:25:25Z",
+       "outlet": "Deutsche Welle (Germany)",
+       "title": "UK's Andy Burnham unveils 10-year 'Hope for Britain' plan",
+       "url": "https://www.dw.com/en/uk-s-andy-burnham-unveils-10-year-hope-for-britain-plan/a-80247438?maca=en-rss-en-all-1573-rdf",
+       "published": "2026-12-17T10:37:00Z",
        "official": false
       },
       {
-       "outlet": "Washington Examiner",
-       "title": "Zelensky offers to step down if it secures peace with Russia: ‘I’m ready yesterday’",
-       "url": "https://www.washingtonexaminer.com/news/world/4835600/zelensky-offers-step-down-russia-peace-deal/",
-       "published": "2026-12-16T00:39:23Z",
+       "outlet": "Politico Europe",
+       "title": "Hype or hope? Burnham’s 10-year plan",
+       "url": "https://www.politico.eu/podcast/politics-at-sam-and-annes/hype-or-hope-burnhams-10-year-plan/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
+       "published": "2026-12-17T08:15:12Z",
        "official": false
       },
       {
-       "outlet": "Corriere della Sera (Italy)",
-       "title": "Russian missile barrage hits Kyiv during G20 summit: 7 dead. Zelensky's step forward: \"Ready to step aside if Putin stops the war\"",
-       "url": "https://www.corriere.it/esteri/diretta-live/26_dicembre_16/guerra-ucraina-russia-le-notizie-in-diretta-trump-spero-che-putin-non-usi-le-armi-nucleari-zelensky-se-vuole-dimettersi.shtml",
-       "published": "2026-12-16T03:56:20Z",
-       "translated_from": "it",
-       "original_title": "Pioggia di missili russi su Kiev mentre è in corso il G20: 7 morti. Il passo avanti di Zelensky: «Pronto a farmi da parte se Putin ferma la guerra»",
+       "outlet": "RTÉ News (Ireland)",
+       "title": "Burnham pledges 'clear direction' with 10-year plan",
+       "url": "https://www.rte.ie/news/2026/1217/1603218-burnham-plan/",
+       "published": "2026-12-17T10:01:38Z",
        "official": false
       },
       {
-       "outlet": "CNA (Singapore)",
-       "title": "Zelenskyy says he would be willing to step down if Russia ends the war",
-       "url": "https://www.channelnewsasia.com/world/volodymyr-zelenskyy-vladimir-putin-russia-ends-war-ukraine-6719471",
-       "published": "2026-12-16T04:04:46Z",
-       "official": false
-      },
-      {
-       "outlet": "The Japan Times",
-       "title": "Zelenskyy says he is ready to step down if Russia stops the war",
-       "url": "https://www.japantimes.co.jp/news/2026/12/16/world/politics/zelenskyy-step-down-russia-war/",
-       "published": "2026-12-16T05:21:00Z",
+       "outlet": "New York Times",
+       "title": "Andy Burnham Lays Out 10 Year Plan for UK",
+       "url": "https://www.nytimes.com/2026/12/17/world/europe/burnham-10-year-plan-uk.html",
+       "published": "2026-12-17T10:03:07Z",
        "official": false
       }
      ]
     },
     {
-     "id": "b368dfb180b2",
-     "title": "India Coal Mine Explosion Death Toll Rises to 18",
-     "summary": "Rescue teams recovered additional bodies following a fatal explosion at a coal mine in Asansol, India, bringing the confirmed death toll to 18.",
+     "id": "20cd1c1bc299",
+     "title": "Zelenskyy slams US President Trump for allegedly taking Russia's side",
+     "summary": "Ukrainian President Volodymyr Zelenskyy criticized comments made by Donald Trump at the G20 summit suggesting Kyiv does not want a peace deal, accusing the U.S. leader of favoring Moscow.",
+     "importance": 4,
+     "label": "REPORTED",
+     "category": "Europe",
+     "published": "2026-12-17T10:58:14Z",
+     "outlet_count": 5,
+     "sources": [
+      {
+       "outlet": "The Hindu",
+       "title": "Trump ‘taking Russia’s side’: Zelenskyy",
+       "url": "https://www.thehindu.com/news/international/trump-taking-russias-side-zelenskyy/article71826213.ece",
+       "published": "2026-12-17T08:02:24Z",
+       "official": false
+      },
+      {
+       "outlet": "The Kyiv Independent (Ukraine)",
+       "title": "'These are dangerous signals' — Zelensky slams Trump for saying Kyiv doesn't want peace",
+       "url": "https://kyivindependent.com/these-are-dangerous-signals-zelensky-slams-trump-for-saying-kyiv-doesnt-want-peace/",
+       "published": "2026-12-17T03:17:45Z",
+       "official": false
+      },
+      {
+       "outlet": "France 24",
+       "title": "Live: Zelensky meets EU chiefs after saying Trump is 'taking Russia's side'",
+       "url": "https://www.france24.com/en/europe/20261217-live-russian-strikes-batter-zaporizhzhia-target-southeastern-ukraine",
+       "published": "2026-12-17T06:57:08Z",
+       "official": false
+      },
+      {
+       "outlet": "RTÉ News (Ireland)",
+       "title": "Zelensky accuses US President of 'taking Russia's side'",
+       "url": "https://www.rte.ie/news/2026/1217/1603201-ukraine-russia/",
+       "published": "2026-12-17T07:40:48Z",
+       "official": false
+      },
+      {
+       "outlet": "BBC News",
+       "title": "Trump remark that Ukraine doesn't want peace deal 'nonsense', Zelensky says",
+       "url": "https://www.bbc.co.uk/news/articles/ckj0552m0816o?at_medium=RSS&at_campaign=rss",
+       "published": "2026-12-17T10:58:14Z",
+       "official": false
+      }
+     ]
+    },
+    {
+     "id": "1dcf628217c9",
+     "title": "Hungary and Slovakia drop objections to Ukraine EU accession talks",
+     "summary": "Bloomberg reported that Hungary and Slovakia have withdrawn their vetoes, clearing the path for formal European Union accession discussions with Ukraine.",
+     "importance": 4,
+     "label": "REPORTED",
+     "category": "Europe",
+     "published": "2026-12-17T08:27:11Z",
+     "outlet_count": 2,
+     "sources": [
+      {
+       "outlet": "Meduza (Russia)",
+       "title": "Hungary and Slovakia drop objections to Ukraine’s EU accession talks",
+       "url": "https://meduza.io/en/news/2026/12/17/hungary-and-slovakia-drop-objections-to-ukraine-s-eu-accession-talks",
+       "published": "2026-12-17T08:27:11Z",
+       "official": false
+      },
+      {
+       "outlet": "The Kyiv Independent (Ukraine)",
+       "title": "Polish PM Tusk pledges to get Slovakia, Hungary to drop EU membership veto for Ukraine, Moldova",
+       "url": "https://kyivindependent.com/polish-pm-tusk-pledges-to-get-slovakia-hungary-to-drop-eu-membership-veto-for-ukraine-moldova/",
+       "published": "2026-12-16T20:06:30Z",
+       "official": false
+      }
+     ]
+    },
+    {
+     "id": "2debbcfa9f08",
+     "title": "Newly released files show Tony Blair advised to downplay IRA ties and court Putin",
+     "summary": "Declassified British government records reveal that senior officials advised former Prime Minister Tony Blair to state he turned a blind eye to IRA violence for the peace process, while separate files highlighted his early efforts to build business ties with Vladimir Putin.",
      "importance": 3,
      "label": "REPORTED",
      "category": "Europe",
-     "published": "2026-12-16T05:52:18Z",
-     "outlet_count": 3,
+     "published": "2026-12-17T08:05:00Z",
+     "outlet_count": 5,
      "sources": [
       {
-       "outlet": "Al Jazeera",
-       "title": "Death toll from India’s mine blast rises to at least 18",
-       "url": "https://www.aljazeera.com/video/newsfeed/2026/12/16/death-toll-from-indias-mine-blast-rises-to-at-least-18?traffic_source=rss",
-       "published": "2026-12-16T05:52:18Z",
+       "outlet": "TheJournal.ie (Ireland)",
+       "title": "Blair was advised to tell Sinn Féin he had 'turned blind eye' to IRA violence to save peace process",
+       "url": "https://www.thejournal.ie/uk-state-papers-tony-blair-sinn-fein-ira-violence-7261736-Dec2026/",
+       "published": "2026-12-17T07:38:18Z",
        "official": false
       },
       {
-       "outlet": "ERT News (Greece)",
-       "title": "India: Death toll from coal mine explosion rises to 18",
-       "url": "https://www.ertnews.gr/eidiseis/india-stous-18-oi-nekroi-apo-tin-ekriksi-se-anthrakoryxeio-elaxistes-oi-elpides-gia-tous-egklovismenous/",
-       "published": "2026-12-16T05:19:04Z",
-       "translated_from": "el",
-       "original_title": "Ινδία: Στους 18 οι νεκροί από την έκρηξη σε ανθρακωρυχείο – Ελάχιστες οι ελπίδες για τους εγκλωβισμένους",
+       "outlet": "BBC News",
+       "title": "Blair was keen to build relationship with Putin, new files containing 1999 phone call reveal",
+       "url": "https://www.bbc.co.uk/news/articles/cq98xz602kepo?at_medium=RSS&at_campaign=rss",
+       "published": "2026-12-17T00:59:09Z",
        "official": false
       },
       {
-       "outlet": "Deutsche Welle (Germany)",
-       "title": "India: Death toll in Asansol coal mine blast at 18, many still trapped",
-       "url": "https://www.dw.com/en/india-death-toll-in-asansol-coal-mine-blast-at-18-many-still-trapped/live-80235556?maca=en-rss-en-all-1573-rdf",
-       "published": "2026-12-16T05:22:00Z",
+       "outlet": "The Guardian",
+       "title": "Blair was advised to tell Sinn Féin he had ‘turned a blind eye’ to IRA activity, documents suggest",
+       "url": "https://www.theguardian.com/uk-news/2026/dec/17/tony-blair-sinn-fein-blind-eye-ira-national-archives-gerry-adams-martin-mcguinness",
+       "published": "2026-12-17T06:01:05Z",
+       "official": false
+      },
+      {
+       "outlet": "RTÉ News (Ireland)",
+       "title": "Blair told to say he 'turned blind eye' to IRA violence",
+       "url": "https://www.rte.ie/news/2026/1217/1603197-tony-blair-national-archives/",
+       "published": "2026-12-17T07:36:41Z",
+       "official": false
+      },
+      {
+       "outlet": "Sky News",
+       "title": "Blair was keen to build strong relationship with Putin - newly released files reveal",
+       "url": "https://news.sky.com/story/blair-was-keen-to-build-strong-relationship-with-putin-newly-released-files-reveal-13624701",
+       "published": "2026-12-17T08:05:00Z",
        "official": false
       }
      ]
@@ -1407,46 +1446,65 @@
    "name": "Japan",
    "stories": [
     {
-     "id": "80ce3a699a8c",
-     "title": "Modi Visits Brussels to Finalize Comprehensive EU-India Trade Deal",
-     "summary": "Indian Prime Minister Narendra Modi traveled to Brussels to ink a major bilateral trade pact following recent agreements with North American nations.",
+     "id": "8e550ba8fa26",
+     "title": "Imperial Brands rejects £28.8 billion takeover bid from Altria and Japan Tobacco",
+     "summary": "UK-based tobacco company Imperial Brands turned down a multi-billion-pound cash acquisition offer from Altria and Japan Tobacco, stating the proposal significantly undervalues the firm.",
      "importance": 3,
      "label": "REPORTED",
      "category": "Japan",
-     "published": "2026-12-16T06:06:57Z",
+     "published": "2026-12-17T09:21:13Z",
      "outlet_count": 2,
      "sources": [
       {
-       "outlet": "Al Jazeera",
-       "title": "Modi in Brussels: What’s on the agenda as EU, India set to sign trade deal?",
-       "url": "https://www.aljazeera.com/economy/2026/12/16/modi-in-brussels-whats-on-the-agenda-as-eu-india-set-to-sign-trade-deal?traffic_source=rss",
-       "published": "2026-12-16T05:09:41Z",
+       "outlet": "The Guardian",
+       "title": "Tobacco group Imperial Brands rejects £28.8bn offer from US and Japanese rivals",
+       "url": "https://www.theguardian.com/business/2026/dec/17/tobacco-group-imperial-brands-rejects-offer-from-us-and-japanese-rivals",
+       "published": "2026-12-17T09:21:13Z",
        "official": false
       },
       {
-       "outlet": "Nikkei Asia",
-       "title": "Modi in Brussels to ink EU trade pact after clinching US, Canada deals",
-       "url": "https://asia.nikkei.com/economy/trade/modi-in-brussels-to-ink-eu-trade-pact-after-clinching-us-canada-deals",
-       "published": "2026-12-16T06:06:57Z",
+       "outlet": "The Japan Times",
+       "title": "Imperial Brands rejects third bid from Altria and Japan Tobacco",
+       "url": "https://www.japantimes.co.jp/business/2026/12/17/companies/imperial-brands-rejects-third-bid/",
+       "published": "2026-12-17T08:53:00Z",
        "official": false
       }
      ]
     },
     {
-     "id": "8cfc1ea2b3e8",
-     "title": "Japan Records Seventh Consecutive Month of Trade Deficits in November",
-     "summary": "Official data indicates that Japan continued to run a trade deficit through November, extending a persistent multi-month streak.",
+     "id": "0597da93ffd2",
+     "title": "Draft report highlights visibility difficulties in JAL-Coast Guard runway collision simulation",
+     "summary": "Simulations conducted in Aichi Prefecture for the draft crash report indicate that JAL flight pilots would have faced significant challenges spotting the smaller Coast Guard aircraft on the runway.",
      "importance": 3,
      "label": "REPORTED",
      "category": "Japan",
-     "published": "2026-12-16T06:06:57Z",
+     "published": "2026-12-17T09:45:00Z",
      "outlet_count": 1,
      "sources": [
       {
-       "outlet": "Nikkei Asia",
-       "title": "Japan records trade deficit for 7th month in a row in November",
-       "url": "https://asia.nikkei.com/economy/trade/japan-records-trade-deficit-for-7th-month-in-a-row-in-november",
-       "published": "2026-12-16T06:06:57Z",
+       "outlet": "The Japan Times",
+       "title": "JAL pilots had difficulty spotting JCG plane: ‘24 crash draft report",
+       "url": "https://www.japantimes.co.jp/news/2026/12/17/japan/2024-haneda-crash-report/",
+       "published": "2026-12-17T09:45:00Z",
+       "official": false
+      }
+     ]
+    },
+    {
+     "id": "2954e1f74690",
+     "title": "Record number of Japanese children absent from school long-term",
+     "summary": "Official surveys revealed that students missing 30 or more school days rose for the 13th consecutive year to 359,424 in fiscal 2025, with roughly a third lacking professional support.",
+     "importance": 3,
+     "label": "REPORTED",
+     "category": "Japan",
+     "published": "2026-12-17T07:45:00Z",
+     "outlet_count": 1,
+     "sources": [
+      {
+       "outlet": "Japan Forward",
+       "title": "Record Number of Japanese Children Not Attending School",
+       "url": "https://japan-forward.com/record-number-japanese-children-not-attending-school/",
+       "published": "2026-12-17T07:45:00Z",
        "official": false
       }
      ]
@@ -1457,105 +1515,84 @@
    "name": "Korea",
    "stories": [
     {
-     "id": "3e82f1eee3fc",
-     "title": "South Korean President Lee Requests Confirmation Reports for Key Ministerial Nominees",
-     "summary": "President Lee Jae Myung has urged the National Assembly to quickly return confirmation hearing reports for his nominees heading foreign affairs, unification, and the intelligence agency.",
-     "importance": 3,
+     "id": "0b2153a180ed",
+     "title": "Special counsel seeks arrest warrants for three National Election Commission officials",
+     "summary": "A special investigation team probing June election ballot shortages and procedural laxity requested detention warrants for three NEC officials suspected of tampering with voting records.",
+     "importance": 4,
      "label": "REPORTED",
      "category": "Korea",
-     "published": "2026-12-16T06:06:57Z",
-     "outlet_count": 3,
-     "sources": [
-      {
-       "outlet": "The Korea Herald",
-       "title": "Lee asks parliament to send confirmation hearing reports for FM, unification minister nominees",
-       "url": "https://www.koreaherald.com/article/10971421",
-       "published": "2026-12-16T05:25:32Z",
-       "official": false
-      },
-      {
-       "outlet": "Yonhap News",
-       "title": "Lee asks parliament to send confirmation hearing reports for FM, unification minister nominees",
-       "url": "https://en.yna.co.kr/view/AEN20261216006000315",
-       "published": "2026-12-16T03:09:06Z",
-       "official": false
-      },
-      {
-       "outlet": "The Korea Times",
-       "title": "Lee asks parliament to send confirmation hearing reports for FM, unification minister nominees",
-       "url": "https://www.koreatimes.co.kr/southkorea/politics/20261216/lee-asks-parliament-to-send-confirmation-hearing-reports-for-fm-unification-minister-nominees?utm_source=rss",
-       "published": "2026-12-16T06:06:57Z",
-       "official": false
-      }
-     ]
-    },
-    {
-     "id": "3b7ab62dad4e",
-     "title": "Seoul Launches Initiative to Install 500 Community Lounges to Combat Loneliness",
-     "summary": "The Seoul metropolitan government announced plans to establish 500 public community lounges and deploy neighborhood connectors by 2030 to tackle social isolation.",
-     "importance": 3,
-     "label": "REPORTED",
-     "category": "Korea",
-     "published": "2026-12-16T06:06:57Z",
+     "published": "2026-12-17T09:53:34Z",
      "outlet_count": 2,
      "sources": [
       {
-       "outlet": "Yonhap News",
-       "title": "Seoul to open 500 community lounges, designate 'connection partners' to tackle loneliness",
-       "url": "https://en.yna.co.kr/view/AEN20261216005700315",
-       "published": "2026-12-16T03:13:08Z",
+       "outlet": "KBS World",
+       "title": "Special Team Seeks Detention Warrant for 3 NEC Officials over False Voting Data",
+       "url": "https://world.kbs.co.kr/service/news_view.htm?lang=e&Seq_Code=206263",
+       "published": "2026-12-17T09:53:34Z",
        "official": false
       },
       {
-       "outlet": "The Korea Times",
-       "title": "Seoul to open 500 community lounges, designate 'connection partners' to tackle loneliness",
-       "url": "https://www.koreatimes.co.kr/southkorea/society/20261216/seoul-to-open-500-community-lounges-designate-connection-partners-to-tackle-loneliness?utm_source=rss",
-       "published": "2026-12-16T06:06:57Z",
+       "outlet": "Yonhap News",
+       "title": "Arrest warrants sought for 3 NEC officials over alleged alteration of voting records",
+       "url": "https://en.yna.co.kr/view/AEN20261217009500315",
+       "published": "2026-12-17T08:12:42Z",
        "official": false
       }
      ]
     },
     {
-     "id": "2d794886ffd8",
-     "title": "South Korea and UK Agree to Expedite Upgraded Free Trade Agreement",
-     "summary": "President Lee Jae Myung and British Prime Minister Andy Burnham held their first summit, agreeing to quickly bring their modernized bilateral free trade agreement into force.",
+     "id": "adac96bcd624",
+     "title": "Personal information breached at Woori Bank and SC First Bank",
+     "summary": "Financial sector sources reported that personal data belonging to roughly 14,000 customers was compromised in a cyber security breach affecting Woori Bank and SC First Bank.",
      "importance": 3,
      "label": "REPORTED",
      "category": "Korea",
-     "published": "2026-12-16T05:32:28Z",
-     "outlet_count": 2,
-     "sources": [
-      {
-       "outlet": "The Korea Herald",
-       "title": "Lee, Burnham hold 1st summit, agree to swiftly bring upgraded FTA into force",
-       "url": "https://www.koreaherald.com/article/10971438",
-       "published": "2026-12-16T05:32:28Z",
-       "official": false
-      },
-      {
-       "outlet": "Yonhap News",
-       "title": "Lee, Burnham hold 1st summit, agree to swiftly bring upgraded FTA into force",
-       "url": "https://en.yna.co.kr/view/AEN20261216006400315",
-       "published": "2026-12-16T04:34:25Z",
-       "official": false
-      }
-     ]
-    },
-    {
-     "id": "b51431395b84",
-     "title": "South Korea Plans Complete Phaseout of 60 Coal Power Plants by 2040",
-     "summary": "The South Korean government announced an expanded energy roadmap to retire all 60 operational coal-fired power units as they reach the end of their service life by 2040.",
-     "importance": 3,
-     "label": "REPORTED",
-     "category": "Korea",
-     "published": "2026-12-16T06:06:57Z",
+     "published": "2026-12-17T10:07:44Z",
      "outlet_count": 1,
      "sources": [
       {
-       "outlet": "The Korea Times",
-       "title": "Korea to phase out 60 coal power units by 2040",
-       "url": "https://www.koreatimes.co.kr/southkorea/environment-animals/20261216/korea-to-phase-out-60-coal-power-units-by-2040?utm_source=rss",
-       "published": "2026-12-16T06:06:57Z",
+       "outlet": "KBS World",
+       "title": "Employee and Customer Data Breached at Woori Bank, SC First Bank",
+       "url": "https://world.kbs.co.kr/service/news_view.htm?lang=e&Seq_Code=206264",
+       "published": "2026-12-17T10:07:44Z",
+       "official": false
+      }
+     ]
+    },
+    {
+     "id": "17b7f839b2a2",
+     "title": "South Korea plans nationwide trials for 3,000 autonomous vehicles in 2027",
+     "summary": "The South Korean government announced plans to deploy 3,000 self-driving vehicles across public roads for large-scale trials beginning next year.",
+     "importance": 3,
+     "label": "REPORTED",
+     "category": "Korea",
+     "published": "2026-12-17T07:30:00Z",
+     "outlet_count": 1,
+     "sources": [
+      {
+       "outlet": "Yonhap News",
+       "title": "S. Korea to deploy 3,000 self-driving vehicles for nationwide trials in 2027",
+       "url": "https://en.yna.co.kr/view/AEN20261217008400320",
+       "published": "2026-12-17T07:30:00Z",
+       "official": false
+      }
+     ]
+    },
+    {
+     "id": "d75f9fbe3795",
+     "title": "Government commits 86.6 billion won to back domestic quantum computing development",
+     "summary": "Seoul announced state funding worth 86.6 billion won through 2029 to assist major electronics firms like Samsung and LG in building and commercializing domestic quantum computers.",
+     "importance": 3,
+     "label": "REPORTED",
+     "category": "Korea",
+     "published": "2026-12-17T08:16:24Z",
+     "outlet_count": 1,
+     "sources": [
+      {
+       "outlet": "KBS World",
+       "title": "Gov't to Inject 86.6 Billion Won to Support Companies Make Quantum Computers",
+       "url": "https://world.kbs.co.kr/service/news_view.htm?lang=e&Seq_Code=206259",
+       "published": "2026-12-17T08:16:24Z",
        "official": false
       }
      ]
@@ -1566,84 +1603,65 @@
    "name": "Deals",
    "stories": [
     {
-     "id": "564fd7ffbc13",
-     "title": "MSI Crosshair 16-inch Gaming Laptop Drops to $1,199 at Walmart",
-     "summary": "Walmart has discounted the MSI Crosshair 16-inch gaming laptop featuring an RTX 5070 and Core i7 processor down to $1,199.",
-     "importance": 3,
+     "id": "f00ce4c532e2",
+     "title": "AirPods Pro 3 and AirPods 5 discounted in pre-Christmas sales",
+     "summary": "Holiday price cuts bring AirPods Pro 3 down by $100 and drop AirPods 5 to an all-time low of $89 ahead of final shipping deadlines.",
+     "importance": 2,
      "label": "DEAL",
      "category": "Deals",
-     "published": "2026-12-16T02:05:28Z",
+     "published": "2026-12-16T19:46:11Z",
      "outlet_count": 2,
      "sources": [
       {
-       "outlet": "IGN",
-       "title": "The MSI Crosshair HX 16\" GeForce RTX 5070 Gaming Laptop Drops to $1,199 After a $1,000 Off Discount",
-       "url": "https://www.ign.com/articles/msi-crosshair-rtx-5070-gaming-laptop-deal-december-2026",
-       "published": "2026-12-15T21:05:00Z",
+       "outlet": "9to5Mac",
+       "title": "Best Apple deals still shipping in time for Christmas (up to 40% off)",
+       "url": "https://9to5mac.com/2026/12/16/apple-deals-holiday-delivery-airpods-macbook/",
+       "published": "2026-12-16T19:46:11Z",
        "official": false
       },
       {
-       "outlet": "Wario64",
-       "title": "MSI Crosshair 16\" QHD 240Hz Gaming Laptop, Intel Core i7-14650HX, NVIDIA GeForce RTX 5070, 16GB RAM, 512GB SSD is $1,199 at Walmart",
-       "url": "https://buff.ly/7tZCAM6",
-       "published": "2026-12-16T02:05:28Z",
+       "outlet": "MacRumors",
+       "title": "All The Best Apple Deals You Can Still Get Delivered for Christmas",
+       "url": "https://www.macrumors.com/2026/12/16/best-apple-deals-for-christmas/",
+       "published": "2026-12-16T15:35:42Z",
        "official": false
       }
      ]
     },
     {
-     "id": "c2858b413eed",
-     "title": "Sonic Frontiers for PlayStation 5 on Sale for $12.99",
-     "summary": "Best Buy has marked down Sonic Frontiers on PS5 to $12.99 as part of its daily deals promotion.",
+     "id": "9d59558890da",
+     "title": "Metal Gear Solid: Master Collection Vol. 2 available for $24.99",
+     "summary": "Best Buy has marked down Metal Gear Solid: Master Collection Vol. 2 across multiple console platforms to $24.99 as part of its daily deals.",
      "importance": 2,
      "label": "DEAL",
      "category": "Deals",
-     "published": "2026-12-16T06:01:07Z",
+     "published": "2026-12-17T06:00:52Z",
      "outlet_count": 1,
      "sources": [
       {
        "outlet": "Wario64",
-       "title": "Sonic Frontiers (PS5) is $12.99 on Best Buy DOTD Switch 2 KC $19.99",
-       "url": "https://buff.ly/9CJBYkb",
-       "published": "2026-12-16T06:01:07Z",
+       "title": "METAL GEAR SOLID: MASTER COLLECTION Vol. 2 (PS5/Switch 2 KC/Switch) is $24.99 on Best Buy DOTD",
+       "url": "https://buff.ly/Nf2rt5E",
+       "published": "2026-12-17T06:00:52Z",
        "official": false
       }
      ]
     },
     {
-     "id": "5282a381c946",
-     "title": "Nintendo Switch 2 Bundle with Sports Resort Available for $479",
-     "summary": "Amazon has listed a Nintendo Switch 2 hardware bundle paired with Nintendo Switch Sports Resort for $479.",
-     "importance": 3,
-     "label": "DEAL",
-     "category": "Deals",
-     "published": "2026-12-16T01:46:57Z",
-     "outlet_count": 1,
-     "sources": [
-      {
-       "outlet": "Wario64",
-       "title": "Nintendo Switch 2 + Nintendo Switch Sports Resort Bundle is $479 on Amazon Prime",
-       "url": "https://amzn.to/4fEr3O6",
-       "published": "2026-12-16T01:46:57Z",
-       "official": false
-      }
-     ]
-    },
-    {
-     "id": "3fa08e06466b",
-     "title": "JSAUX EnergyFlow JoyCon Charging Dock for Switch 2 on Sale for $10.39",
-     "summary": "Woot is offering the JSAUX EnergyFlow 4-port JoyCon charging dock for Switch 2 at a discounted price of $10.39 using a promo code.",
+     "id": "8f14af6bc57e",
+     "title": "The Legend of Zelda: Ocarina of Time physical cart discounted at Walmart",
+     "summary": "Walmart has discounted the physical cartridge version of The Legend of Zelda: Ocarina of Time for Switch systems down to $59.97.",
      "importance": 2,
      "label": "DEAL",
      "category": "Deals",
-     "published": "2026-12-15T21:50:24Z",
+     "published": "2026-12-17T02:15:54Z",
      "outlet_count": 1,
      "sources": [
       {
        "outlet": "Wario64",
-       "title": "JSAUX EnergyFlow JoyCon Charging Dock for Switch 2, 4-Port is $10.39 on Woot w/ code PCGAMING",
-       "url": "https://buff.ly/OlsLmTO",
-       "published": "2026-12-15T21:50:24Z",
+       "title": "The Legend of Zelda: Ocarina of Time (Switch 2 on cart) is $59.97 at Walmart",
+       "url": "https://buff.ly/bYwJUu5",
+       "published": "2026-12-17T02:15:54Z",
        "official": false
       }
      ]
@@ -1651,17 +1669,17 @@
    ]
   }
  ],
- "date": "2026-12-16",
- "generated_at": "2026-12-16T06:06:57Z",
+ "date": "2026-12-17",
+ "generated_at": "2026-12-17T11:00:48Z",
  "timezone": "America/New_York",
  "window_hours": 26,
  "mode": "ai",
  "model": "gemini-3.5-flash-lite",
  "stats": {
-  "items": 1274,
-  "clusters": 1069,
-  "feeds_ok": 175,
-  "feeds_failed": 1
+  "items": 1164,
+  "clusters": 975,
+  "feeds_ok": 173,
+  "feeds_failed": 3
  },
  "feed_health": [
   {
@@ -1675,6 +1693,18 @@
    "title": "Straight Arrow News",
    "status": "error",
    "detail": "ValueError: not a feed: the site answered with a web page (often a bot check)"
+  },
+  {
+   "key": "err",
+   "title": "ERR News (Estonia)",
+   "status": "error",
+   "detail": "HTTPError: 403 Client Error: Forbidden for url: https://news.err.ee/rss"
+  },
+  {
+   "key": "koreatimes",
+   "title": "The Korea Times",
+   "status": "error",
+   "detail": "HTTPError: 403 Client Error: Forbidden for url: https://www.koreatimes.co.kr/www/rss/nation.xml"
   },
   {
    "key": "dring",
