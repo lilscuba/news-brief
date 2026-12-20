@@ -1,0 +1,1721 @@
+{
+ "version": 1,
+ "headline": "Anthropic moves to block AI pretraining research while OpenAI debuts live-video agent Skydive, as political unrest hits Israel and diplomatic tensions flare across Europe and Asia.",
+ "top": [
+  {
+   "id": "9c394bc26dc4",
+   "title": "Anthropic to Block Claude Users from AI Pretraining Research",
+   "summary": "Anthropic announced it will block user requests related to large language model pretraining starting with its next Opus model, aiming to restrict public access to foundational AI research.",
+   "importance": 5,
+   "label": "CONFIRMED",
+   "category": "AI",
+   "published": "2026-12-19T20:05:57Z",
+   "outlet_count": 3,
+   "sources": [
+    {
+     "outlet": "Interconnects AI via Techmeme",
+     "title": "Anthropic's plan to block Claude from LLM pretraining research presumes AI knowledge is a societal risk and that AI is closer to its endgame than it is",
+     "url": "https://www.interconnects.ai/p/anthropics-guardrails-against-open",
+     "published": "2026-12-19T16:20:01Z",
+     "official": false
+    },
+    {
+     "outlet": "The Decoder",
+     "title": "Anthropic to block Claude users from AI pretraining research while exempting its own labs",
+     "url": "https://the-decoder.com/anthropic-to-block-claude-users-from-ai-pretraining-research-while-exempting-its-own-labs/",
+     "published": "2026-12-19T12:04:45Z",
+     "official": false
+    },
+    {
+     "outlet": "TechCrunch",
+     "title": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
+     "url": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/",
+     "published": "2026-12-19T20:05:57Z",
+     "official": false
+    }
+   ]
+  },
+  {
+   "id": "5fe198dd01cc",
+   "title": "OpenAI Launches Skydive for Live-Video Computer Control",
+   "summary": "OpenAI has rolled out Skydive, a new desktop capability that allows ChatGPT to control Windows and macOS computers using a live video feed of the screen rather than static screenshots.",
+   "importance": 5,
+   "label": "CONFIRMED",
+   "category": "AI",
+   "published": "2026-12-20T10:30:00Z",
+   "outlet_count": 3,
+   "sources": [
+    {
+     "outlet": "Wired",
+     "title": "I Let OpenAI’s Skydive Loose on My iPhone—and I Could Barely Keep Up",
+     "url": "https://www.wired.com/story/i-let-openai-skydive-loose-on-my-iphone-and-i-could-barely-keep-up/",
+     "published": "2026-12-20T10:30:00Z",
+     "official": false
+    },
+    {
+     "outlet": "The Decoder",
+     "title": "OpenAI's AI agents took on more research decisions while humans lost track",
+     "url": "https://the-decoder.com/openais-ai-agents-took-on-more-research-decisions-while-humans-lost-track/",
+     "published": "2026-12-19T18:46:58Z",
+     "official": false,
+     "also": [
+      {
+       "title": "OpenAI launches Skydive to let ChatGPT control computers via live video",
+       "url": "https://the-decoder.com/openai-launches-skydive-to-let-chatgpt-control-computers-via-live-video/",
+       "published": "2026-12-19T14:30:32Z"
+      }
+     ]
+    },
+    {
+     "outlet": "Axios",
+     "title": "The security nightmare hiding inside OpenAI's Skydive",
+     "url": "https://www.axios.com/2026/12/19/openai-skydive-security-nightmare",
+     "published": "2026-12-19T15:07:24Z",
+     "official": false
+    }
+   ]
+  },
+  {
+   "id": "2f072aeb24e1",
+   "title": "Pro-Netanyahu Protests Turn Violent in Israel",
+   "summary": "Anti-government protests in Israel turned violent, resulting in 43 police officers injured as Prime Minister Gadi Eisenkot vowed the government will not surrender.",
+   "importance": 5,
+   "label": "REPORTED",
+   "category": "World",
+   "published": "2026-12-20T10:36:10Z",
+   "outlet_count": 10,
+   "sources": [
+    {
+     "outlet": "CNA (Singapore)",
+     "title": "Israel PM vows no 'surrender' after violent anti-government protests",
+     "url": "https://www.channelnewsasia.com/world/israel-pm-no-surrender-violent-anti-government-protests-6727841",
+     "published": "2026-12-20T09:13:49Z",
+     "official": false,
+     "also": [
+      {
+       "title": "Twenty-nine police officers wounded as protests against new Israeli government turn violent",
+       "url": "https://www.channelnewsasia.com/world/twenty-nine-police-officers-wounded-protests-against-new-israeli-government-turn-violent-6727641",
+       "published": "2026-12-20T02:11:00Z"
+      }
+     ]
+    },
+    {
+     "outlet": "RTÉ News (Ireland)",
+     "title": "43 police officers wounded in Israel anti-govt protests",
+     "url": "https://www.rte.ie/news/world/2026/1220/1603525-israel-protests/",
+     "published": "2026-12-20T01:17:15Z",
+     "official": false
+    },
+    {
+     "outlet": "Deutsche Welle (Germany)",
+     "title": "Israel protests turn violent as Netanyahu seeks Eisenkot ouster",
+     "url": "https://www.dw.com/en/israel-protests-turn-violent-as-netanyahu-seeks-eisenkot-ouster/a-80267265?maca=en-rss-en-all-1573-rdf",
+     "published": "2026-12-20T03:30:00Z",
+     "official": false
+    },
+    {
+     "outlet": "Euronews",
+     "title": "At least 29 police officers injured as Israeli anti-government protests turn violent",
+     "url": "https://www.euronews.com/2026/12/20/at-least-29-police-officers-injured-as-israeli-anti-government-protests-turn-violent",
+     "published": "2026-12-20T07:53:06Z",
+     "official": false
+    },
+    {
+     "outlet": "Yahoo News",
+     "title": "Israel's new prime minister vows not to surrender after violent anti-government protests",
+     "url": "https://www.yahoo.com/news/politics/articles/israel-pm-vows-no-surrender-083412313.html",
+     "published": "2026-12-20T08:34:12Z",
+     "official": false
+    },
+    {
+     "outlet": "RFI (France)",
+     "title": "Israel PM vows no 'surrender' after violent anti-government protests",
+     "url": "https://www.rfi.fr/en/international/20261220-israel-pm-vows-no-surrender-after-violent-anti-government-protests",
+     "published": "2026-12-20T08:37:55Z",
+     "official": false
+    },
+    {
+     "outlet": "The Guardian",
+     "title": "Israeli PM Eisenkot condemns violence at rightwing protests as 29 police injured",
+     "url": "https://www.theguardian.com/world/2026/dec/20/gadi-eisenkot-condemns-violence-rightwing-protests-israel-police-injured",
+     "published": "2026-12-20T08:58:49Z",
+     "official": false
+    },
+    {
+     "outlet": "The Straits Times",
+     "title": "Israel PM vows no ‘surrender’ after violent anti-government protests",
+     "url": "https://www.straitstimes.com/world/middle-east/israel-pm-vows-no-surrender-after-violent-anti-government-protests",
+     "published": "2026-12-20T09:12:25Z",
+     "official": false
+    },
+    {
+     "outlet": "BBC News",
+     "title": "Eisenkot says government 'will not surrender' as Israel protests turn violent",
+     "url": "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o?at_medium=RSS&at_campaign=rss",
+     "published": "2026-12-20T09:24:29Z",
+     "official": false
+    },
+    {
+     "outlet": "franceinfo (France)",
+     "title": "Pro-Netanyahu rally turns violent in Israel, 43 police officers injured",
+     "url": "https://www.franceinfo.fr/monde/israel/une-manifestation-pro-netanyahou-degenere-en-israel-29-policiers-blesses_8337204.html#xtor=RSS-3-[lestitres]",
+     "published": "2026-12-20T10:36:10Z",
+     "translated_from": "fr",
+     "original_title": "Une manifestation pro-Nétanyahou dégénère en Israël, 43 policiers blessés",
+     "official": false
+    }
+   ]
+  },
+  {
+   "id": "612a75146945",
+   "title": "US Intelligence Points to Russian Involvement in Serbian Factory Explosion",
+   "summary": "U.S. intelligence believes Russia's military spy agency was behind a deadly blast at an explosives factory in Serbia, prompting Belgrade to seek international help for an investigation.",
+   "importance": 4,
+   "label": "REPORTED",
+   "category": "Europe",
+   "published": "2026-12-20T10:10:31Z",
+   "outlet_count": 8,
+   "sources": [
+    {
+     "outlet": "Euronews",
+     "title": "US intelligence believes Russia was behind deadly Serbia explosives factory blast: report",
+     "url": "https://www.euronews.com/2026/12/20/us-intelligence-believes-russia-was-behind-deadly-serbia-explosives-factory-blast-report",
+     "published": "2026-12-20T07:01:01Z",
+     "official": false
+    },
+    {
+     "outlet": "The Kyiv Independent (Ukraine)",
+     "title": "US intelligence believes Russian spies behind massive blasts at Serbian defense plant, sources tell NYT",
+     "url": "https://kyivindependent.com/us-intelligence-believes-russian-spies-behind-massive-blasts-at-serbian-defense-plant-sources-tell-nyt/",
+     "published": "2026-12-19T17:53:53Z",
+     "official": false
+    },
+    {
+     "outlet": "New York Times",
+     "title": "U.S. Is Said to Blame Russian Spies for Deadly Serbian Factory Explosions",
+     "url": "https://www.nytimes.com/2026/12/19/world/europe/serbia-factory-explosion-russia-spies-us.html",
+     "published": "2026-12-19T20:04:12Z",
+     "official": false
+    },
+    {
+     "outlet": "CNA (Singapore)",
+     "title": "US believes Russia was behind Serbia explosives factory blast: New York Times",
+     "url": "https://www.channelnewsasia.com/world/us-believes-russia-responsible-serbia-factory-blast-6727501",
+     "published": "2026-12-19T21:05:00Z",
+     "official": false
+    },
+    {
+     "outlet": "BBC News",
+     "title": "Serbia seeks international help to investigate factory explosion",
+     "url": "https://www.bbc.co.uk/news/articles/c8r4g4v691xgo?at_medium=RSS&at_campaign=rss",
+     "published": "2026-12-20T02:00:53Z",
+     "official": false
+    },
+    {
+     "outlet": "The Hill",
+     "title": "US intelligence sees Russian involvement in Serbian factory explosion: Report",
+     "url": "https://thehill.com/policy/international/6292978-u-s-suspects-russia-serbia-explosions/",
+     "published": "2026-12-20T02:56:06Z",
+     "official": false
+    },
+    {
+     "outlet": "France 24",
+     "title": "US believes Russia was behind Serbia explosives factory blast (NYT)",
+     "url": "https://www.france24.com/en/us-believes-russia-was-behind-serbia-explosives-factory-blast-nyt",
+     "published": "2026-12-20T10:10:31Z",
+     "official": false,
+     "also": [
+      {
+       "title": "US suspects Russia was behind deadly Serbia factory explosion, NYT reports",
+       "url": "https://www.france24.com/en/europe/20261220-us-suspects-russia-was-behind-deadly-serbia-factory-explosion-nyt-reports",
+       "published": "2026-12-20T05:19:35Z"
+      }
+     ]
+    },
+    {
+     "outlet": "CBS News",
+     "title": "Serbia seeks international help in explosives blast probe",
+     "url": "https://www.cbsnews.com/news/serbia-explosion-factory-tnt-sabotage/",
+     "published": "2026-12-20T06:37:04Z",
+     "official": false
+    }
+   ]
+  },
+  {
+   "id": "3818faceaf66",
+   "title": "Iran Bans GTA 6 Sale Over Nudity and Violence",
+   "summary": "Iran's judiciary has banned the sale of Grand Theft Auto 6 within the country citing violence, drug use, and nudity, though enforcement is expected to be challenging.",
+   "importance": 4,
+   "label": "REPORTED",
+   "category": "World",
+   "published": "2026-12-20T10:42:00Z",
+   "outlet_count": 6,
+   "sources": [
+    {
+     "outlet": "Chosun Ilbo (Korean)",
+     "title": "\"GTA 6\": Iran bans sale due to \"violence, nudity, and drug use\"",
+     "url": "https://www.chosun.com/entertainments/broadcast/2026/12/20/HEZGIYLBGY4GMZRYHA3DGOBSMQ/",
+     "published": "2026-12-20T10:42:00Z",
+     "translated_from": "ko",
+     "original_title": "송혜교·공유, 파격 '베드신' 이례적 화제..\"사랑하는 사이NO\" 스포 경계 재조명 [핫피플]",
+     "official": false
+    },
+    {
+     "outlet": "CNA (Singapore)",
+     "title": "Iran bans GTA VI over violence, nudity: gaming regulator",
+     "url": "https://www.channelnewsasia.com/world/iran-bans-gta-vi-over-violence-nudity-gaming-regulator-6727771",
+     "published": "2026-12-20T06:25:56Z",
+     "official": false
+    },
+    {
+     "outlet": "The Straits Times",
+     "title": "Iran bans GTA VI over violence, nudity: Gaming regulator",
+     "url": "https://www.straitstimes.com/world/middle-east/iran-bans-gta-vi-over-violence-nudity-gaming-regulator",
+     "published": "2026-12-20T08:05:00Z",
+     "official": false
+    },
+    {
+     "outlet": "Le Monde (France)",
+     "title": "Iran bans 'GTA VI' due to nudity scenes, drug use and criminal activities",
+     "url": "https://www.lemonde.fr/pixels/article/2026/12/20/l-iran-interdit-gta-vi-au-motif-des-scenes-de-nudite-de-consommation-de-drogues-et-d-activites-criminelles_6823721_4408996.html",
+     "published": "2026-12-20T08:27:06Z",
+     "translated_from": "fr",
+     "original_title": "L’Iran interdit « GTA VI » en raison de scènes de nudité, de consommation de drogues et d’activités criminelles",
+     "official": false
+    },
+    {
+     "outlet": "BBC News",
+     "title": "Iran bans sale of GTA 6 over violence and nudity",
+     "url": "https://www.bbc.co.uk/news/articles/ckddd77d0769o?at_medium=RSS&at_campaign=rss",
+     "published": "2026-12-20T09:37:08Z",
+     "official": false
+    },
+    {
+     "outlet": "Der Spiegel (Germany)",
+     "title": "\"GTA 6\": Iran bans sale due to \"violence, nudity and drug use\"",
+     "url": "https://www.spiegel.de/netzwelt/games/gta-6-iran-untersagt-verkauf-wegen-gewalt-nacktheit-und-drogenkonsum-a-3701757b-7c05-4563-8a44-662ef3f21584#ref=rss",
+     "published": "2026-12-20T10:36:00Z",
+     "translated_from": "de",
+     "original_title": "»GTA 6«: Iran untersagt Verkauf wegen »Gewalt, Nacktheit und Drogenkonsum«",
+     "official": false
+    }
+   ]
+  }
+ ],
+ "sections": [
+  {
+   "name": "AI",
+   "stories": [
+    {
+     "id": "2cb7157373f0",
+     "title": "Anthropic Releases Rattle Verification Language",
+     "summary": "Anthropic published Rattle, an unaudited research programming language designed to incorporate formal verification into code down to the machine level.",
+     "importance": 4,
+     "label": "CONFIRMED",
+     "category": "AI",
+     "published": "2026-12-19T17:55:00Z",
+     "outlet_count": 2,
+     "sources": [
+      {
+       "outlet": "The New Stack via Techmeme",
+       "title": "Anthropic releases Rattle, a Rust-like language with built-in formal verification for AI-written code, as an unaudited research preview it will not maintain",
+       "url": "https://thenewstack.io/anthropic-rattle-verified-language/",
+       "published": "2026-12-19T17:55:00Z",
+       "official": false
+      },
+      {
+       "outlet": "The Decoder",
+       "title": "Anthropic built Rattle, a Rust-inspired language that formally verifies code down to machine level",
+       "url": "https://the-decoder.com/anthropic-built-rattle-a-rust-inspired-language-that-formally-verifies-code-down-to-machine-level/",
+       "published": "2026-12-19T14:17:14Z",
+       "official": false
+      }
+     ]
+    },
+    {
+     "id": "5e90ebf2edc4",
+     "title": "Exoduses and Safety Concerns Rise Across Major AI Labs",
+     "summary": "Former researchers from OpenAI and Anthropic alleged in sworn declarations that competitive pressures led both companies to weaken safety standards.",
+     "importance": 4,
+     "label": "REPORTED",
+     "category": "AI",
+     "published": "2026-12-19T15:05:51Z",
+     "outlet_count": 3,
+     "sources": [
+      {
+       "outlet": "The Decoder",
+       "title": "Former researchers accuse OpenAI and Anthropic of bending safety standards to keep up in the AI race",
+       "url": "https://the-decoder.com/former-researchers-accuse-openai-and-anthropic-of-bending-safety-standards-to-keep-up-in-the-ai-race/",
+       "published": "2026-12-19T12:31:48Z",
+       "official": false
+      },
+      {
+       "outlet": "HN",
+       "title": "Former employees say OpenAI and Anthropic prioritized winning over safety",
+       "url": "https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety",
+       "published": "2026-12-19T13:39:22Z",
+       "official": false
+      },
+      {
+       "outlet": "Axios",
+       "title": "\"AI Chernobyl\": Inside the safety brain drain hitting OpenAI, Anthropic and Google",
+       "url": "https://www.axios.com/2026/12/19/ai-chernobyl-inside-the-ai-safety-brain-drain",
+       "published": "2026-12-19T15:05:51Z",
+       "official": false
+      }
+     ]
+    },
+    {
+     "id": "f72fb20a3e3b",
+     "title": "Perplexity for Mac Adds Support for Codex and Claude Code",
+     "summary": "Perplexity launched its AI coding agent for Mac with options to import existing projects, skills, and connectors from OpenAI's Codex and Anthropic's Claude Code.",
+     "importance": 3,
+     "label": "CONFIRMED",
+     "category": "AI",
+     "published": "2026-12-19T17:55:45Z",
+     "outlet_count": 1,
+     "sources": [
+      {
+       "outlet": "9to5Mac",
+       "title": "Perplexity for Mac can now import your Codex and Claude Code setup",
+       "url": "https://9to5mac.com/2026/12/19/perplexity-for-mac-import-codex-claude-code/",
+       "published": "2026-12-19T17:55:45Z",
+       "official": false
+      }
+     ]
+    },
+    {
+     "id": "87c2b3b8a9d2",
+     "title": "Grok Build Introduces Virtual Mac Support for Coding Agents",
+     "summary": "Grok Build now provides its AI coding agents with dedicated virtual Macs to build, test, and run iPhone applications.",
+     "importance": 3,
+     "label": "CONFIRMED",
+     "category": "AI",
+     "published": "2026-12-19T17:00:55Z",
+     "outlet_count": 1,
+     "sources": [
+      {
+       "outlet": "9to5Mac",
+       "title": "Grok Build can now run Xcode on a virtual Mac",
+       "url": "https://9to5mac.com/2026/12/19/grok-build-virtual-mac-iphone-apps/",
+       "published": "2026-12-19T17:00:55Z",
+       "official": false
+      }
+     ]
+    },
+    {
+     "id": "649347a52486",
+     "title": "Simple AI Agents Outperform Complex Tools on Logic Bugs",
+     "summary": "A published Anthropic study indicates that simple AI agents built on Claude outperform traditional analysis tools at finding software logic bugs.",
+     "importance": 3,
+     "label": "CONFIRMED",
+     "category": "AI",
+     "published": "2026-12-20T10:00:20Z",
+     "outlet_count": 1,
+     "sources": [
+      {
+       "outlet": "The Decoder",
+       "title": "Simple AI agents outperform complex analysis tools at detecting software logic bugs",
+       "url": "https://the-decoder.com/even-simple-ai-agents-outperform-complex-analysis-tools-at-detecting-software-logic-bugs/",
+       "published": "2026-12-20T10:00:20Z",
+       "official": false
+      }
+     ]
+    },
+    {
+     "id": "0369cc11a318",
+     "title": "China Launches World AI Cooperation Organization in Shanghai",
+     "summary": "Beijing officially commenced operations for the World AI Cooperation Organization in Shanghai, promising member nations assistance in training models and building databases.",
+     "importance": 3,
+     "label": "CONFIRMED",
+     "category": "AI",
+     "published": "2026-12-20T10:35:53Z",
+     "outlet_count": 1,
+     "sources": [
+      {
+       "outlet": "The Decoder",
+       "title": "China's \"World AI Cooperation Organization\" officially begins operations in Shanghai",
+       "url": "https://the-decoder.com/chinas-world-ai-cooperation-organization-officially-begins-operations-in-shanghai/",
+       "published": "2026-12-20T10:35:53Z",
+       "official": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Tech",
+   "stories": [
+    {
+     "id": "d643cd96d137",
+     "title": "Japan's Noetra Consortium Releases Physical AI Models",
+     "summary": "A Japanese sovereign AI consortium led by SoftBank, Sony, and Honda has released two physical AI foundation models designed for robotics.",
+     "importance": 4,
+     "label": "CONFIRMED",
+     "category": "Tech",
+     "published": "2026-12-20T06:30:01Z",
+     "outlet_count": 1,
+     "sources": [
+      {
+       "outlet": "Nikkei Asia via Techmeme",
+       "title": "Japanese sovereign AI consortium Noetra, led by SoftBank, Sony, Honda, and others, releases two physical AI foundation models, and says they outperform Qwen3",
+       "url": "https://asia.nikkei.com/business/technology/artificial-intelligence/softbank-sony-backed-venture-develops-sovereign-physical-ai-models-for-japan",
+       "published": "2026-12-20T06:30:01Z",
+       "official": false
+      }
+     ]
+    },
+    {
+     "id": "8d2f2a1d8c53",
+     "title": "Palo Alto Networks to Acquire Clutch Security",
+     "summary": "Palo Alto Networks has agreed to acquire Israeli startup Clutch Security for approximately $500 million to secure AI agents' credentials.",
+     "importance": 4,
+     "label": "REPORTED",
+     "category": "Tech",
+     "published": "2026-12-20T06:05:02Z",
+     "outlet_count": 1,
+     "sources": [
+      {
+       "outlet": "CTech via Techmeme",
+       "title": "Palo Alto Networks agrees to acquire Israeli startup Clutch Security, which develops tech for mapping and securing AI agents' credentials, reportedly for ~$500M",
+       "url": "https://www.calcalistech.com/ctechnews/article/46krmv61s",
+       "published": "2026-12-20T06:05:02Z",
+       "official": false
+      }
+     ]
+    },
+    {
+     "id": "8cc26559c637",
+     "title": "Kioxia Acquires Toshiba's Philippine Assembly Plant",
+     "summary": "Japanese NAND maker Kioxia agreed to acquire Toshiba's Philippine SSD assembly plant for over $186 million to bolster supply capacity amid AI-driven demand.",
+     "importance": 3,
+     "label": "CONFIRMED",
+     "category": "Tech",
+     "published": "2026-12-20T06:15:01Z",
+     "outlet_count": 1,
+     "sources": [
+      {
+       "outlet": "Nikkei Asia via Techmeme",
+       "title": "Japanese NAND maker Kioxia agrees to acquire TIP, Toshiba's Philippine SSD assembly plant, for $186M+ to strengthen its supply capacity amid AI-driven demand",
+       "url": "https://asia.nikkei.com/business/tech/semiconductors/kioxia-to-buy-toshiba-s-philippine-ssd-assembly-plant-amid-ai-boom",
+       "published": "2026-12-20T06:15:01Z",
+       "official": false
+      }
+     ]
+    },
+    {
+     "id": "c3151f302717",
+     "title": "Terray Therapeutics Raises $157 Million Series C",
+     "summary": "Terray Therapeutics secured a $157 million Series C round led by Apandion with Nvidia participation to scale its AI drug-discovery platform.",
+     "importance": 3,
+     "label": "CONFIRMED",
+     "category": "Tech",
+     "published": "2026-12-20T06:45:01Z",
+     "outlet_count": 1,
+     "sources": [
+      {
+       "outlet": "Fierce Biotech via Techmeme",
+       "title": "Terray Therapeutics, which uses AI to accelerate small-molecule drug development, raised a $157M Series C led by Apandion, with participation from Nvidia",
+       "url": "https://www.fiercebiotech.com/biotech/nvidia-backed-terray-pulls-157m-fuel-ai-drug-discovery-efforts",
+       "published": "2026-12-20T06:45:01Z",
+       "official": false
+      }
+     ]
+    },
+    {
+     "id": "0258a667a1af",
+     "title": "Amazon Deploys AI Smart Glasses for Delivery Drivers",
+     "summary": "Amazon has rolled out thousands of pairs of AI-equipped smart glasses to help delivery drivers navigate, avoid pets, and capture doorstep photos.",
+     "importance": 3,
+     "label": "CONFIRMED",
+     "category": "Tech",
+     "published": "2026-12-19T21:00:50Z",
+     "outlet_count": 1,
+     "sources": [
+      {
+       "outlet": "Wall Street Journal via Techmeme",
+       "title": "Amazon's AI smart glasses are helping its drivers reduce navigational errors and avoid unfriendly pets; Amazon deployed 5K+ pairs in 2026 and plans 20K+ in 2027",
+       "url": "https://www.wsj.com/tech/amazon-smart-glasses-delivery-packages-christmas-748b00e1?st=3edgtr&reflink=desktopwebshare_permalink",
+       "published": "2026-12-19T21:00:50Z",
+       "official": false
+      }
+     ]
+    },
+    {
+     "id": "161a8ca3e14f",
+     "title": "UK Ministry of Defence Partners with Valarian",
+     "summary": "The UK Ministry of Defence partnered with London-based AI startup Valarian to develop a secure system for storing sensitive military data.",
+     "importance": 3,
+     "label": "CONFIRMED",
+     "category": "Tech",
+     "published": "2026-12-20T05:55:01Z",
+     "outlet_count": 1,
+     "sources": [
+      {
+       "outlet": "Financial Times via Techmeme",
+       "title": "The UK Ministry of Defence partners with London-based AI startup Valarian to build a secure system for storing and sharing sensitive military information",
+       "url": "https://www.ft.com/content/274e246e-6a94-4c5a-8bf6-eab10e9294cc",
+       "published": "2026-12-20T05:55:01Z",
+       "official": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Gaming",
+   "stories": [
+    {
+     "id": "136a8bc59a99",
+     "title": "Xbox Expands Skydance Deal for Halo Film and Warcraft TV Series",
+     "summary": "Xbox has expanded its partnership with Skydance, bringing a feature film adaptation to Halo and a television series to Warcraft.",
+     "importance": 4,
+     "label": "CONFIRMED",
+     "category": "Gaming",
+     "published": "2026-12-19T13:02:40Z",
+     "outlet_count": 2,
+     "sources": [
+      {
+       "outlet": "Eurogamer",
+       "title": "Halo is finally getting a movie, and Fallout's producers are making a Warcraft TV series, as Xbox expands its Skydance deal",
+       "url": "https://www.eurogamer.net/halo-movie-warcraft-tv-series-skydance-xbox",
+       "published": "2026-12-19T13:02:40Z",
+       "official": false
+      },
+      {
+       "outlet": "GamesIndustry.biz",
+       "title": "Xbox partners with Skydance for Halo movie and Warcraft TV series",
+       "url": "https://www.gamesindustry.biz/xbox-partners-with-skydance-for-halo-movie-and-warcraft-tv-series",
+       "published": "2026-12-19T12:23:20Z",
+       "official": false
+      }
+     ]
+    },
+    {
+     "id": "f6ecc5cd99c2",
+     "title": "Vampire Survivors Dev Surprise-Launches Free 3D Party Game on Steam",
+     "summary": "Poncle has surprise-launched a free multiplayer party game spin-off titled Vampire Party on Steam for a limited weekend window.",
+     "importance": 3,
+     "label": "CONFIRMED",
+     "category": "Gaming",
+     "published": "2026-12-19T23:51:53Z",
+     "outlet_count": 2,
+     "sources": [
+      {
+       "outlet": "Kotaku",
+       "title": "The Vampire Survivors Go 3D In Free Surprise Party Game On Steam",
+       "url": "https://kotaku.com/the-vampire-survivors-go-3d-in-free-surprise-party-game-on-steam-2001011131",
+       "published": "2026-12-19T23:51:53Z",
+       "official": false
+      },
+      {
+       "outlet": "PC Gamer",
+       "title": "Vampire Survivors dev surprise launches a party game where you throw rocks as each other, and it's free until Sunday",
+       "url": "https://www.pcgamer.com/games/vampire-survivors-dev-surprise-launches-a-party-game-where-you-throw-rocks-as-each-other-and-its-free-until-sunday/",
+       "published": "2026-12-19T11:00:27Z",
+       "official": false
+      }
+     ]
+    },
+    {
+     "id": "d5838ea401b2",
+     "title": "Ken Levine Not Involved with BioShock Remake",
+     "summary": "BioShock creator Ken Levine stated he is not meaningfully involved with the upcoming remake project, though he is looking forward to playing it.",
+     "importance": 3,
+     "label": "REPORTED",
+     "category": "Gaming",
+     "published": "2026-12-20T00:19:38Z",
+     "outlet_count": 2,
+     "sources": [
+      {
+       "outlet": "PC Gamer",
+       "title": "Ken Levine says he's 'not meaningfully involved' with the BioShock remake, 'But I'm psyched to check it out'",
+       "url": "https://www.pcgamer.com/games/fps/ken-levine-says-hes-not-meaningfully-involved-with-the-bioshock-remake-but-im-psyched-to-check-it-out/",
+       "published": "2026-12-20T00:19:38Z",
+       "official": false
+      },
+      {
+       "outlet": "IGN",
+       "title": "BioShock Creator Ken Levine Not Involved With Remake: \"You Can't Really Be Involved at [a] Half-an-Hour Level\"",
+       "url": "https://www.ign.com/articles/bioshock-creator-ken-levine-not-involved-with-remake-you-cant-really-be-involved-at-a-half-an-hour-level",
+       "published": "2026-12-19T15:05:00Z",
+       "official": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "US",
+   "stories": [
+    {
+     "id": "0a18ee1e7270",
+     "title": "Congress Approves Sweeping Overhaul of College Sports",
+     "summary": "Congress passed a landmark bill establishing national rules governing athlete compensation and transfer restrictions, sending the legislation to President Trump.",
+     "importance": 4,
+     "label": "REPORTED",
+     "category": "US",
+     "published": "2026-12-20T09:22:04Z",
+     "outlet_count": 8,
+     "sources": [
+      {
+       "outlet": "The Hill",
+       "title": "Senate passes landmark college sports bill, sending it to Trump",
+       "url": "https://thehill.com/homenews/senate/6291615-senate-passes-protect-college-sports-act/",
+       "published": "2026-12-20T06:48:14Z",
+       "official": false
+      },
+      {
+       "outlet": "Roll Call",
+       "title": "Touchdown: Senate sends college sports bill to president’s desk",
+       "url": "https://rollcall.com/2026/12/20/touchdown-senate-sends-college-sports-bill-to-presidents-desk",
+       "published": "2026-12-20T02:09:49Z",
+       "official": false
+      },
+      {
+       "outlet": "Yahoo News",
+       "title": "Senate passes landmark 'Protect College Sports Act' bill in decisive final vote",
+       "url": "https://sports.yahoo.com/college-football/breaking-news/article/us-senate-passes-modified-protect-college-sports-act-bill-in-decisive-final-vote-065059693.html",
+       "published": "2026-12-20T06:50:59Z",
+       "official": false
+      },
+      {
+       "outlet": "New York Times",
+       "title": "Congress Gives Final Approval to Landmark College Sports Bill",
+       "url": "https://www.nytimes.com/2026/12/20/us/politics/college-sports-act-passes-senate.html",
+       "published": "2026-12-20T06:51:42Z",
+       "official": false
+      },
+      {
+       "outlet": "The Guardian",
+       "title": "US Senate sends landmark college sports overhaul to Trump’s desk",
+       "url": "https://www.theguardian.com/sport/2026/dec/20/us-senate-protect-college-sports-act-international-athletes-ncaa",
+       "published": "2026-12-20T07:08:51Z",
+       "official": false
+      },
+      {
+       "outlet": "Bloomberg",
+       "title": "Senate Passes College Sports Bill Limiting Coaches and Players",
+       "url": "https://www.bloomberg.com/news/articles/2026-12-20/senate-passes-college-sports-bill-limiting-coaches-and-players",
+       "published": "2026-12-20T08:01:39Z",
+       "official": false
+      },
+      {
+       "outlet": "NPR News",
+       "title": "Congress approves sweeping overhaul of college sports, sending it to Trump",
+       "url": "https://www.npr.org/2026/12/20/nx-s1-6086732/congress-approves-overhaul-college-sports",
+       "published": "2026-12-20T08:27:10Z",
+       "official": false
+      },
+      {
+       "outlet": "CBS News",
+       "title": "Congress approves sweeping overhaul of college sports",
+       "url": "https://www.cbsnews.com/news/college-sports-overhaul-trump-protect-act/",
+       "published": "2026-12-20T09:22:04Z",
+       "official": false
+      }
+     ]
+    },
+    {
+     "id": "94eb3ba43a73",
+     "title": "JD Vance Heckled at Conservative Conference in Arizona",
+     "summary": "US Vice President JD Vance faced heckles and boos during a speech at the AmericaFest conservative conference in Arizona.",
+     "importance": 3,
+     "label": "REPORTED",
+     "category": "US",
+     "published": "2026-12-20T10:34:46Z",
+     "outlet_count": 8,
+     "sources": [
+      {
+       "outlet": "RTÉ News (Ireland)",
+       "title": "JD Vance heckled during speech at conservative conference",
+       "url": "https://www.rte.ie/news/us/2026/1220/1603535-us-politics-jd-vance/",
+       "published": "2026-12-20T09:27:09Z",
+       "official": false
+      },
+      {
+       "outlet": "PBS NewsHour",
+       "title": "WATCH: Vance speaks at Turning Point USA's AmericaFest conference in Phoenix",
+       "url": "https://www.pbs.org/newshour/politics/watch-vance-speaks-at-turning-point-usas-americafest-conference-in-phoenix",
+       "published": "2026-12-19T20:51:20Z",
+       "official": false
+      },
+      {
+       "outlet": "CBS News",
+       "title": "Republicans divided on Vance at Turning Point USA's AmericaFest",
+       "url": "https://www.cbsnews.com/news/jd-vance-turning-point-usa-americafest/",
+       "published": "2026-12-19T22:19:15Z",
+       "official": false
+      },
+      {
+       "outlet": "Politico",
+       "title": "JD Vance booed and heckled at Turning Point conference",
+       "url": "https://www.politico.com/news/2026/12/19/jd-vance-booed-hecklers-turning-point-01222004",
+       "published": "2026-12-19T23:00:47Z",
+       "official": false
+      },
+      {
+       "outlet": "NBC News",
+       "title": "Vance heckled in speech before conservative activists",
+       "url": "https://www.nbcnews.com/nightly-news/video/vance-heckled-in-speech-before-conservative-activists-275601989560",
+       "published": "2026-12-19T23:47:25Z",
+       "official": false
+      },
+      {
+       "outlet": "BBC News",
+       "title": "Vance calls out hecklers as he's booed at conservative conference",
+       "url": "https://www.bbc.co.uk/news/articles/c933g3k08dd7o?at_medium=RSS&at_campaign=rss",
+       "published": "2026-12-20T04:15:07Z",
+       "official": false
+      },
+      {
+       "outlet": "New York Times",
+       "title": "JD Vance Is Jeered During Speech at Conservative Conference",
+       "url": "https://www.nytimes.com/2026/12/19/us/politics/vance-turning-point-speech-tensions-interruptions.html",
+       "published": "2026-12-20T05:02:02Z",
+       "official": false
+      },
+      {
+       "outlet": "Al Jazeera",
+       "title": "JD Vance booed and heckled at conservative conference in Arizona",
+       "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/jd-vance-booed-and-heckled-at-conservative-conference-in-arizona?traffic_source=rss",
+       "published": "2026-12-20T10:34:46Z",
+       "official": false
+      }
+     ]
+    },
+    {
+     "id": "89eb2eb9242f",
+     "title": "Melania Trump Demands Apology Over Epstein Files Speculation",
+     "summary": "Melania Trump demanded an apology from Representative Thomas Massie after he speculated without evidence that the president vetoed a recent bill due to the Epstein files.",
+     "importance": 3,
+     "label": "REPORTED",
+     "category": "US",
+     "published": "2026-12-20T08:12:52Z",
+     "outlet_count": 8,
+     "sources": [
+      {
+       "outlet": "TheJournal.ie (Ireland)",
+       "title": "Melania Trump demands apology from Republican over 'baseless' Epstein files claim",
+       "url": "https://www.thejournal.ie/melania-trump-thomas-massie-jeffrey-epstein-claims-7264807-Dec2026/",
+       "published": "2026-12-20T08:12:52Z",
+       "official": false
+      },
+      {
+       "outlet": "Fox News",
+       "title": "Melania demands apology after Massie suggests 'there's something really embarrassing' to her in Epstein files",
+       "url": "https://www.foxnews.com/politics/melania-demands-apology-massie-suggests-something-really-embarrassing-epstein-files",
+       "published": "2026-12-19T19:31:13Z",
+       "official": false
+      },
+      {
+       "outlet": "BBC News",
+       "title": "First Lady Melania Trump calls Republican's Epstein allegations 'lies'",
+       "url": "https://www.bbc.co.uk/news/articles/c6wy4y2m19vdo?at_medium=RSS&at_campaign=rss",
+       "published": "2026-12-19T20:38:17Z",
+       "official": false
+      },
+      {
+       "outlet": "CBC News",
+       "title": "Melania Trump accuses Republican of 'baseless lies' over comments about her, Epstein files",
+       "url": "https://www.cbc.ca/news/world/melania-trump-epstein-files-9.7468957?cmp=rss",
+       "published": "2026-12-19T20:41:30Z",
+       "official": false
+      },
+      {
+       "outlet": "CNA (Singapore)",
+       "title": "Melania Trump demands apology from lawmaker over Epstein comments",
+       "url": "https://www.channelnewsasia.com/world/melania-trump-demand-apology-lawmaker-epstein-6727511",
+       "published": "2026-12-19T21:35:00Z",
+       "official": false
+      },
+      {
+       "outlet": "Deutsche Welle (Germany)",
+       "title": "Melania Trump accuses lawmaker of 'lies' about Epstein files",
+       "url": "https://www.dw.com/en/melania-trump-accuses-lawmaker-of-lies-about-epstein-files/a-80267201?maca=en-rss-en-all-1573-rdf",
+       "published": "2026-12-20T00:26:00Z",
+       "official": false
+      },
+      {
+       "outlet": "The Hill",
+       "title": "Melania Trump fires back at Massie over Epstein files insinuation",
+       "url": "https://thehill.com/homenews/administration/6292931-melania-trump-massie-epstein-files/",
+       "published": "2026-12-20T00:34:13Z",
+       "official": false
+      },
+      {
+       "outlet": "RTÉ News (Ireland)",
+       "title": "Melania Trump demands apology from Republican Massie",
+       "url": "https://www.rte.ie/news/world/2026/1220/1603526-melania-comments/",
+       "published": "2026-12-20T02:14:42Z",
+       "official": false
+      }
+     ]
+    },
+    {
+     "id": "16bc2822d3b2",
+     "title": "US Military Strikes Alleged Drug Boats in Latin American Waters",
+     "summary": "The Pentagon reported additional military strikes against alleged drug-smuggling boats in the Caribbean and Pacific, resulting in multiple casualties and survivors.",
+     "importance": 3,
+     "label": "REPORTED",
+     "category": "US",
+     "published": "2026-12-20T04:47:46Z",
+     "outlet_count": 5,
+     "sources": [
+      {
+       "outlet": "The Guardian",
+       "title": "US strikes on alleged drug boats kill four people in Caribbean while three survive in Pacific",
+       "url": "https://www.theguardian.com/us-news/2026/dec/19/us-strike-alleged-drug-vessel-survivors",
+       "published": "2026-12-19T22:47:05Z",
+       "official": false
+      },
+      {
+       "outlet": "Bloomberg",
+       "title": "Three People Survive US Strike on Suspected Drug-Smuggling Boat",
+       "url": "https://www.bloomberg.com/news/articles/2026-12-19/three-people-survive-us-strike-on-suspected-drug-smuggling-boat",
+       "published": "2026-12-19T20:55:54Z",
+       "official": false
+      },
+      {
+       "outlet": "The Hill",
+       "title": "3 survive US military drug boat strike; transferred to Coast Guard ship",
+       "url": "https://thehill.com/policy/defense/6292825-southcom-drug-boat-strike-three-rescued/",
+       "published": "2026-12-19T21:57:29Z",
+       "official": false
+      },
+      {
+       "outlet": "Yahoo News",
+       "title": "3 people survive U.S. strike on alleged drug-smuggling boat in the Pacific",
+       "url": "https://www.politico.com/news/2026/12/19/us-boat-strike-survivors-south-america-01222002",
+       "published": "2026-12-19T22:49:01Z",
+       "official": false
+      },
+      {
+       "outlet": "CBS News",
+       "title": "4 more killed in latest U.S. strike on alleged drug boat in Caribbean",
+       "url": "https://www.cbsnews.com/news/4-killed-u-s-strike-alleged-drug-boat-caribbean-pentagon/",
+       "published": "2026-12-20T04:47:46Z",
+       "official": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "World",
+   "stories": [
+    {
+     "id": "998e4b456d56",
+     "title": "Houthi Drone Hits Gas Facility in Jeddah",
+     "summary": "A Saudi-led coalition reported that a Houthi drone strike hit a gas company facility in Jeddah hours after warnings targeting Red Sea ports.",
+     "importance": 4,
+     "label": "REPORTED",
+     "category": "World",
+     "published": "2026-12-20T09:24:33Z",
+     "outlet_count": 2,
+     "sources": [
+      {
+       "outlet": "Al Jazeera",
+       "title": "Saudi-led coalition says Houthi drone hits Jeddah gas facility",
+       "url": "https://www.aljazeera.com/news/2026/12/20/saudi-led-coalition-says-houthi-drone-hits-jeddah-gas-facility?traffic_source=rss",
+       "published": "2026-12-20T09:24:33Z",
+       "official": false
+      },
+      {
+       "outlet": "The Straits Times",
+       "title": "Saudi-led coalition says Houthi drone struck gas company in Jeddah",
+       "url": "https://www.straitstimes.com/world/middle-east/saudi-led-coalition-says-houthi-drone-struck-gas-company-in-jeddah",
+       "published": "2026-12-20T08:19:54Z",
+       "official": false,
+       "also": [
+        {
+         "title": "Houthi drone hits Jeddah gas firm, Saudi-led coalition says",
+         "url": "https://www.straitstimes.com/world/middle-east/houthi-drone-hits-jeddah-gas-firm-saudi-led-coalition-says",
+         "published": "2026-12-20T07:58:31Z"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "a3f3227a9117",
+     "title": "Australia's Home Affairs Department Hit by Cyberattack",
+     "summary": "Australia's Home Affairs Department became the latest target of a cyberattack wave affecting government and commercial infrastructure.",
+     "importance": 3,
+     "label": "REPORTED",
+     "category": "World",
+     "published": "2026-12-20T10:56:02Z",
+     "outlet_count": 6,
+     "sources": [
+      {
+       "outlet": "Deutsche Welle (Germany)",
+       "title": "Australia's Home Affairs Department hit in latest cyberattack",
+       "url": "https://www.dw.com/en/australia-s-home-affairs-department-hit-in-latest-cyberattack/a-80267318?maca=en-rss-en-all-1573-rdf",
+       "published": "2026-12-20T07:13:00Z",
+       "official": false
+      },
+      {
+       "outlet": "CNA (Singapore)",
+       "title": "Cyberattack hits online services at Australia’s Home Affairs Department",
+       "url": "https://www.channelnewsasia.com/world/cyberattack-online-services-australia-home-affairs-department-6727676",
+       "published": "2026-12-20T03:06:20Z",
+       "official": false
+      },
+      {
+       "outlet": "The Guardian",
+       "title": "Home affairs, Aldi, Kmart among latest affected by cyber-attacks as Australia braces for more",
+       "url": "https://www.theguardian.com/australia-news/2026/dec/20/home-affairs-aldi-kmart-among-latest-affected-by-cyber-attacks-as-australia-braces-for-more",
+       "published": "2026-12-20T05:14:36Z",
+       "official": false
+      },
+      {
+       "outlet": "BBC News",
+       "title": "Australia's Home Affairs department hit in latest wave of cyber-attacks",
+       "url": "https://www.bbc.co.uk/news/articles/cqp8686d0k52o?at_medium=RSS&at_campaign=rss",
+       "published": "2026-12-20T05:26:43Z",
+       "official": false
+      },
+      {
+       "outlet": "Al Jazeera",
+       "title": "Cyberattack hits Australia’s Home Affairs Department",
+       "url": "https://www.aljazeera.com/news/2026/12/20/cyberattack-hits-australias-home-affairs-department?traffic_source=rss",
+       "published": "2026-12-20T09:04:55Z",
+       "official": false
+      },
+      {
+       "outlet": "Euronews",
+       "title": "Australia's home affairs department hit by cyberattack",
+       "url": "https://www.euronews.com/2026/12/20/australias-home-affairs-department-hit-by-cyberattack",
+       "published": "2026-12-20T10:56:02Z",
+       "official": false
+      }
+     ]
+    },
+    {
+     "id": "a901c3325c14",
+     "title": "Canada's Alberta Province Suffers Major Cyberattack",
+     "summary": "Government systems in Alberta, Canada, suffered a cyberattack that may have compromised personal information for approximately 350,000 residents.",
+     "importance": 3,
+     "label": "REPORTED",
+     "category": "World",
+     "published": "2026-12-20T08:39:27Z",
+     "outlet_count": 2,
+     "sources": [
+      {
+       "outlet": "CNA (Singapore)",
+       "title": "Canada's Alberta province says cyberattack on government systems may affect 350,000 people",
+       "url": "https://www.channelnewsasia.com/world/canada-alberta-cyberattack-may-affect-350000-people-6727821",
+       "published": "2026-12-20T08:39:27Z",
+       "official": false
+      },
+      {
+       "outlet": "The Straits Times",
+       "title": "Canada’s Alberta province says cyberattack may affect 350,000 people",
+       "url": "https://www.straitstimes.com/world/canadas-alberta-province-says-cyberattack-may-affect-350000-people",
+       "published": "2026-12-20T07:55:55Z",
+       "official": false
+      }
+     ]
+    },
+    {
+     "id": "0ff0ebd122c7",
+     "title": "Pakistan and India Summon Diplomats Over Border Incident",
+     "summary": "Islamabad and New Delhi summoned each other's diplomats following a border clash where Pakistan rejected cross-border infiltration claims and accused Indian forces of firing on a civilian.",
+     "importance": 3,
+     "label": "REPORTED",
+     "category": "World",
+     "published": "2026-12-20T10:38:22Z",
+     "outlet_count": 2,
+     "sources": [
+      {
+       "outlet": "Al Jazeera",
+       "title": "Pakistan and India summon diplomats over border incident",
+       "url": "https://www.aljazeera.com/news/2026/12/20/pakistan-and-india-summon-diplomats-over-border-incident?traffic_source=rss",
+       "published": "2026-12-20T10:38:22Z",
+       "official": false
+      },
+      {
+       "outlet": "The Hindu",
+       "title": "MEA summons Pakistan diplomat over infiltration incident along frontier in Punjab sector",
+       "url": "https://www.thehindu.com/news/national/ministry-of-external-affairs-india-summons-pakistan-diplomat-cross-border-infiltration-ferozepur-border-security/article71837751.ece",
+       "published": "2026-12-20T10:13:54Z",
+       "official": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Europe",
+   "stories": [
+    {
+     "id": "e11ca00d9e47",
+     "title": "Romania Accuses Russia of Attacking Commercial Ships in Black Sea",
+     "summary": "Romanian President Nicusor Dan stated that Russia was responsible for drone attacks targeting three commercial vessels in the Black Sea.",
+     "importance": 4,
+     "label": "REPORTED",
+     "category": "Europe",
+     "published": "2026-12-20T10:02:02Z",
+     "outlet_count": 6,
+     "sources": [
+      {
+       "outlet": "France 24",
+       "title": "Romanian president blames Russia for drone attacks on 3 ships in Black Sea",
+       "url": "https://www.france24.com/en/romanian-president-blames-russia-for-drone-attacks-on-3-ships-in-black-sea",
+       "published": "2026-12-20T10:02:02Z",
+       "official": false
+      },
+      {
+       "outlet": "The Kyiv Independent (Ukraine)",
+       "title": "Romanian F-16 pilots shoot down drone over Black Sea",
+       "url": "https://kyivindependent.com/romanian-f-16-pilots-shoot-down-drone-over-black-sea/",
+       "published": "2026-12-19T17:20:59Z",
+       "official": false
+      },
+      {
+       "outlet": "BBC News",
+       "title": "Romania accuses Russia of attacking three cargo ships in Nato country's waters",
+       "url": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss",
+       "published": "2026-12-19T17:22:40Z",
+       "official": false
+      },
+      {
+       "outlet": "CBC News",
+       "title": "Romania accuses Russia of drones attacks on commercial ships in Black Sea",
+       "url": "https://www.cbc.ca/news/world/romania-russia-accusations-black-sea-drones-9.7469000?cmp=rss",
+       "published": "2026-12-19T21:43:58Z",
+       "official": false
+      },
+      {
+       "outlet": "CBS News",
+       "title": "Romania accuses Russia of attacking its ships, shoots down drone",
+       "url": "https://www.cbsnews.com/news/romania-russia-drone-ship-f16-interception-nato-war/",
+       "published": "2026-12-20T08:42:31Z",
+       "official": false
+      },
+      {
+       "outlet": "Times of India",
+       "title": "Romanian president blames Russia for drone attacks on 3 ships in Black Sea",
+       "url": "https://timesofindia.indiatimes.com/world/europe/romanian-president-blames-russia-for-drone-attacks-on-3-ships-in-black-sea/articleshow/136893056.cms",
+       "published": "2026-12-20T09:33:41Z",
+       "official": false
+      }
+     ]
+    },
+    {
+     "id": "e16a1e522aba",
+     "title": "Fresh Russian Strikes Leave Four Dead Across Ukraine",
+     "summary": "Russian missile strikes across multiple Ukrainian regions left four dead and dozens injured as fighting and bridge attacks continued.",
+     "importance": 4,
+     "label": "REPORTED",
+     "category": "Europe",
+     "published": "2026-12-20T10:23:56Z",
+     "outlet_count": 8,
+     "sources": [
+      {
+       "outlet": "Tagesschau (Germany)",
+       "title": "New Ukrainian Attack on Crimea Bridge",
+       "url": "https://www.tagesschau.de/ausland/asien/angriff-ukraine-krim-100.html",
+       "published": "2026-12-20T09:43:35Z",
+       "translated_from": "de",
+       "original_title": "Neuer ukrainischer Angriff auf Krim-Brücke",
+       "official": false,
+       "also": [
+        {
+         "title": "Anina Pommerenke, ARD-aktuell, on Ukrainian attacks on the Crimea Bridge",
+         "url": "https://www.tagesschau.de/video/video-1704364.html",
+         "published": "2026-12-20T09:28:38Z",
+         "translated_from": "de",
+         "original_title": "Anina Pommerenke, ARD-aktuell, zu den ukrainischen Angriffen auf die Krim-Brücke"
+        }
+       ]
+      },
+      {
+       "outlet": "Bloomberg",
+       "title": "Ukraine Forces Attack Crimea Bridge for the Second Time in Days",
+       "url": "https://www.bloomberg.com/news/articles/2026-12-20/ukraine-forces-attack-crimea-bridge-for-the-second-time-in-days",
+       "published": "2026-12-20T07:24:19Z",
+       "official": false
+      },
+      {
+       "outlet": "Der Spiegel (Germany)",
+       "title": "Ukraine War: Russia reports new attack on Crimea Bridge",
+       "url": "https://www.spiegel.de/ausland/ukraine-krieg-russland-berichtet-neuen-angriff-auf-krimbruecke-a-6b038cf2-5b35-4835-a7ae-4ce15f85211a#ref=rss",
+       "published": "2026-12-20T09:21:00Z",
+       "translated_from": "de",
+       "original_title": "Ukraine-Krieg: Russland berichtet neuen Angriff auf Krimbrücke",
+       "official": false
+      },
+      {
+       "outlet": "Euronews",
+       "title": "Ukraine launches fresh attack on Crimean Bridge as Kyiv reports continued Russian strikes",
+       "url": "https://www.euronews.com/2026/12/20/ukraine-launches-fresh-attack-on-crimean-bridge-russia-says",
+       "published": "2026-12-20T09:30:06Z",
+       "official": false
+      },
+      {
+       "outlet": "Times of India",
+       "title": "4 dead, 65 injured as Russia unleashes fresh strikes across 7 Ukrainian regions",
+       "url": "https://timesofindia.indiatimes.com/world/europe/4-dead-65-injured-as-russia-unleashes-fresh-strikes-across-7-ukrainian-regions/articleshow/136893251.cms",
+       "published": "2026-12-20T10:16:39Z",
+       "official": false
+      },
+      {
+       "outlet": "ERT News (Greece)",
+       "title": "Ukraine: Four Dead and 65 Injured in Russian Strikes in Zaporizhzhia – Urgent Appeal for Evacuation of Families with Children",
+       "url": "https://www.ertnews.gr/roi-idiseon/oukrania-tesseris-nekroi-kai-65-traymaties-apo-rosika-pligmata-sti-zaporizia-epeigousa-ekklisi-gia-apomakrynsi-oikogeneion-me-paidia/",
+       "published": "2026-12-20T10:18:24Z",
+       "translated_from": "el",
+       "original_title": "Ουκρανία: Τέσσερις νεκροί και 65 τραυματίες από ρωσικά πλήγματα στη Ζαπορίζια – Επείγουσα έκκληση για απομάκρυνση οικογενειών με παιδιά",
+       "official": false
+      },
+      {
+       "outlet": "Politico Europe",
+       "title": "4 dead and dozens injured following Russian strikes on Ukrainian city",
+       "url": "https://www.politico.eu/article/4-dead-dozens-injured-following-russian-strikes-ukrainian-city/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
+       "published": "2026-12-20T10:21:31Z",
+       "official": false
+      },
+      {
+       "outlet": "Corriere della Sera (Italy)",
+       "title": "Moscow: \"New Ukrainian attack on the Kerch bridge in Crimea, 200 drones and missiles\". Nyt: \"Shadow of Russian intelligence behind the explosion in Serbia\"",
+       "url": "https://www.corriere.it/esteri/diretta-live/26_dicembre_20/ucraina-russia-news-guerra-1.shtml",
+       "published": "2026-12-20T10:23:56Z",
+       "translated_from": "it",
+       "original_title": "Mosca: «Nuovo attacco ucraino al ponte di Kerch in Crimea, 200 droni e missili». Il Nyt: «Ombra dell'intelligence russa dietro l'esplosione in Serbia»",
+       "official": false
+      }
+     ]
+    },
+    {
+     "id": "b5ec28c0f87d",
+     "title": "UK Prime Minister Demands End to Anonymous Briefings Against King Charles",
+     "summary": "UK leadership intervened following proposed reforms to the House of Lords, demanding that anonymous briefings against King Charles cease immediately.",
+     "importance": 3,
+     "label": "REPORTED",
+     "category": "Europe",
+     "published": "2026-12-20T10:42:52Z",
+     "outlet_count": 3,
+     "sources": [
+      {
+       "outlet": "The Hindu",
+       "title": "UK PM says briefings against king over Lords must ‘stop immediately’",
+       "url": "https://www.thehindu.com/news/international/uk-pm-says-briefings-against-king-over-lords-must-stop-immediately/article71837843.ece",
+       "published": "2026-12-20T10:42:52Z",
+       "official": false
+      },
+      {
+       "outlet": "The Guardian",
+       "title": "Burnham demands anonymous briefings against King Charles ‘stop immediately’",
+       "url": "https://www.theguardian.com/politics/2026/dec/19/burnham-demands-anonymous-briefings-against-king-charles-stop-immediately",
+       "published": "2026-12-19T20:11:49Z",
+       "official": false
+      },
+      {
+       "outlet": "BBC News",
+       "title": "Briefings against King over Lords plan must stop, says No 10",
+       "url": "https://www.bbc.co.uk/news/articles/cwdr1rvyz3n7o?at_medium=RSS&at_campaign=rss",
+       "published": "2026-12-19T23:21:26Z",
+       "official": false
+      }
+     ]
+    },
+    {
+     "id": "f17546ea91b7",
+     "title": "Jordan Executes Nine Individuals Over Terrorism Offenses",
+     "summary": "Jordan carried out its largest wave of executions since 2017, hanging nine people including perpetrators of a previous church attack.",
+     "importance": 3,
+     "label": "REPORTED",
+     "category": "Europe",
+     "published": "2026-12-20T10:49:42Z",
+     "outlet_count": 4,
+     "sources": [
+      {
+       "outlet": "RTÉ News (Ireland)",
+       "title": "Jordan executes three men over deadly church attack",
+       "url": "https://www.rte.ie/news/world/2026/1220/1603524-jordan-executions/",
+       "published": "2026-12-20T00:31:20Z",
+       "official": false
+      },
+      {
+       "outlet": "CNA (Singapore)",
+       "title": "Jordan hangs nine over terrorism offences, including deadly church attack",
+       "url": "https://www.channelnewsasia.com/world/jordan-hangs-nine-terrorism-offences-deadly-church-attack-6727736",
+       "published": "2026-12-20T04:19:49Z",
+       "official": false
+      },
+      {
+       "outlet": "El País (Spain)",
+       "title": "Jordan executes three perpetrators of deadly church attack last October",
+       "url": "https://elpais.com/internacional/2026-12-20/jordania-ejecuta-a-los-tres-autores-del-ataque-mortal-contra-una-iglesia-el-pasado-octubre.html",
+       "published": "2026-12-20T09:27:30Z",
+       "translated_from": "es",
+       "original_title": "Jordania ejecuta a los tres autores del ataque mortal contra una iglesia el pasado octubre",
+       "official": false
+      },
+      {
+       "outlet": "franceinfo (France)",
+       "title": "Nine people executed in Jordan, including perpetrators of church attack",
+       "url": "https://www.franceinfo.fr/monde/moyen-orient/neuf-personnes-executees-en-jordanie-dont-les-auteurs-de-l-attaque-d-une-eglise_8337201.html#xtor=RSS-3-[lestitres]",
+       "published": "2026-12-20T10:49:42Z",
+       "translated_from": "fr",
+       "original_title": "Neuf personnes exécutées en Jordanie, dont les auteurs de l'attaque contre une église",
+       "official": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Japan",
+   "stories": [
+    {
+     "id": "d5e240f25484",
+     "title": "First Snowfall Disrupts Transport Across Central Tokyo",
+     "summary": "A low-pressure system brought the season's first snow to central Tokyo and surrounding mountainous areas, causing transit delays and preventive highway closures.",
+     "importance": 3,
+     "label": "REPORTED",
+     "category": "Japan",
+     "published": "2026-12-20T10:53:13Z",
+     "outlet_count": 2,
+     "sources": [
+      {
+       "outlet": "Mainichi Shimbun (Japanese)",
+       "title": "First snow in central Tokyo causes transport disruptions; potential record snowfall for first time in 22 years",
+       "url": "https://mainichi.jp/articles/20261220/k00/00m/040/265000c",
+       "published": "2026-12-20T10:53:13Z",
+       "translated_from": "ja",
+       "original_title": "東京都心で初雪 首都高など交通影響 積雪記録すれば22年ぶり",
+       "official": false
+      },
+      {
+       "outlet": "NHK News (Japanese)",
+       "title": "[Video] First Snow Observed in Central Tokyo; Snow Accumulation Possible Across 23 Wards, Forecaster Explains",
+       "url": "https://news.web.nhk/newsweb/na/nd-20261220de94690",
+       "published": "2026-12-20T10:28:35Z",
+       "translated_from": "ja",
+       "original_title": "【動画】東京都心で初雪観測 23区でも積雪おそれ 予報士解説",
+       "official": false,
+       "also": [
+        {
+         "title": "First Snow in Central Tokyo; Snow Accumulation Possible in Southern Kanto Flatlands, Caution Advised for Expanding Traffic Disruptions",
+         "url": "https://news.web.nhk/newsweb/na/nd-20261219de94382",
+         "published": "2026-12-20T10:17:00Z",
+         "translated_from": "ja",
+         "original_title": "東京都心で初雪 関東南部平地でも積雪か 交通影響の拡大に注意"
+        },
+        {
+         "title": "Snow affects transport including railways in the Tokyo metropolitan area; preventive highway closures implemented",
+         "url": "https://news.web.nhk/newsweb/na/nd-20261220de94449",
+         "published": "2026-12-20T09:10:01Z",
+         "translated_from": "ja",
+         "original_title": "雪 首都圏の鉄道など交通機関に影響 高速道路は予防的通行止め"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "bcf41e2db9a5",
+     "title": "Japan Issues Subsequent Earthquake Advisory Following Hokkaido Quake",
+     "summary": "The Japan Meteorological Agency issued a subsequent earthquake advisory urging immediate preparedness after a major tremor struck off eastern Hokkaido.",
+     "importance": 3,
+     "label": "REPORTED",
+     "category": "Japan",
+     "published": "2026-12-20T08:34:00Z",
+     "outlet_count": 1,
+     "sources": [
+      {
+       "outlet": "NHK News (Japanese)",
+       "title": "'Advisory Information on Subsequent Earthquakes': Be prepared to evacuate immediately if an earthquake occurs",
+       "url": "https://news.web.nhk/newsweb/na/nd-20261219de94390",
+       "published": "2026-12-20T08:34:00Z",
+       "translated_from": "ja",
+       "original_title": "「後発地震注意情報」もし地震起きても すぐ避難できる準備を",
+       "official": false
+      }
+     ]
+    },
+    {
+     "id": "95a1af472be3",
+     "title": "U.S. Marine Arrested in Hiroshima for Alleged Robbery and Injury",
+     "summary": "A U.S. Marine was arrested in Hiroshima on suspicion of stealing a laptop from an adult entertainment shop and injuring a store employee.",
+     "importance": 3,
+     "label": "REPORTED",
+     "category": "Japan",
+     "published": "2026-12-20T04:58:00Z",
+     "outlet_count": 1,
+     "sources": [
+      {
+       "outlet": "The Japan Times",
+       "title": "U.S. Marine arrested in Hiroshima over alleged robbery resulting in injury",
+       "url": "https://www.japantimes.co.jp/news/2026/12/20/japan/crime-legal/us-marine-arrest-robbery/",
+       "published": "2026-12-20T04:58:00Z",
+       "official": false
+      }
+     ]
+    },
+    {
+     "id": "d6e9d1bd200c",
+     "title": "Japan Expands Tariff-Free Steel Quota for EU",
+     "summary": "Japan and the EU reached an agreement to raise Japan's annual tariff-free steel quota to approximately 891,000 tons.",
+     "importance": 3,
+     "label": "REPORTED",
+     "category": "Japan",
+     "published": "2026-12-20T03:41:00Z",
+     "outlet_count": 1,
+     "sources": [
+      {
+       "outlet": "The Japan Times",
+       "title": "Japan’s tariff-free steel quota for EU to rise nearly 12%",
+       "url": "https://www.japantimes.co.jp/business/2026/12/20/japan-eu-tariff-free-quota-agreement/",
+       "published": "2026-12-20T03:41:00Z",
+       "official": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Korea",
+   "stories": [
+    {
+     "id": "1ba1e2990bb5",
+     "title": "President Lee Jae Myung Wraps Up G20 and U.S. Summit Trip",
+     "summary": "South Korean President Lee Jae Myung returned home following an overseas trip that featured a summit with U.S. President Donald Trump to discuss security and alliance coordination.",
+     "importance": 4,
+     "label": "REPORTED",
+     "category": "Korea",
+     "published": "2026-12-20T11:00:49Z",
+     "outlet_count": 4,
+     "sources": [
+      {
+       "outlet": "The Korea Herald",
+       "title": "Lee heads home after G20 summit, talks with Fujimori, Trump",
+       "url": "https://www.koreaherald.com/article/10975028",
+       "published": "2026-12-20T02:36:06Z",
+       "official": false,
+       "also": [
+        {
+         "title": "Lee-Trump summit: Renewed momentum, competing priorities",
+         "url": "https://www.koreaherald.com/article/10975108",
+         "published": "2026-12-20T05:46:41Z"
+        }
+       ]
+      },
+      {
+       "outlet": "Yonhap News",
+       "title": "Lee heads home after G20 summit, talks with Fujimori, Trump",
+       "url": "https://en.yna.co.kr/view/AEN20261220000200315",
+       "published": "2026-12-20T01:20:03Z",
+       "official": false
+      },
+      {
+       "outlet": "KBS World",
+       "title": "Lee Heads Home after G20 Diplomacy, Peru Visit and Trump Summit",
+       "url": "https://world.kbs.co.kr/service/news_view.htm?lang=e&Seq_Code=206293",
+       "published": "2026-12-20T03:20:08Z",
+       "official": false
+      },
+      {
+       "outlet": "The Korea Times",
+       "title": "Lee heads home after G20 summit, talks with Fujimori, Trump",
+       "url": "https://www.koreatimes.co.kr/southkorea/politics/20261220/lee-heads-home-after-g20-summit-talks-with-fujimori-trump?utm_source=rss",
+       "published": "2026-12-20T11:00:49Z",
+       "official": false,
+       "also": [
+        {
+         "title": "Lack of OPCON progress at summit not sign of US opposition, experts say",
+         "url": "https://www.koreatimes.co.kr/southkorea/defense/20261220/lack-of-opcon-progress-at-summit-not-sign-of-us-opposition-experts-say?utm_source=rss",
+         "published": "2026-12-20T11:00:49Z"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "367aecf273b2",
+     "title": "National Assembly Unveils Legal Team for Chief Justice Impeachment Trial",
+     "summary": "The South Korean National Assembly announced its nine-member legal team for the impeachment trial of Supreme Court Chief Justice Jo Hee-de.",
+     "importance": 4,
+     "label": "REPORTED",
+     "category": "Korea",
+     "published": "2026-12-20T11:00:49Z",
+     "outlet_count": 3,
+     "sources": [
+      {
+       "outlet": "The Korea Herald",
+       "title": "Nat'l Assembly unveils legal team for chief justice's impeachment trial",
+       "url": "https://www.koreaherald.com/article/10975150",
+       "published": "2026-12-20T07:18:20Z",
+       "official": false
+      },
+      {
+       "outlet": "Yonhap News",
+       "title": "Nat'l Assembly unveils legal team for chief justice's impeachment trial",
+       "url": "https://en.yna.co.kr/view/AEN20261220001900315",
+       "published": "2026-12-20T05:17:44Z",
+       "official": false
+      },
+      {
+       "outlet": "The Korea Times",
+       "title": "Nat'l Assembly unveils legal team for chief justice's impeachment trial",
+       "url": "https://www.koreatimes.co.kr/southkorea/politics/20261220/natl-assembly-unveils-legal-team-for-chief-justices-impeachment-trial?utm_source=rss",
+       "published": "2026-12-20T11:00:49Z",
+       "official": false
+      }
+     ]
+    },
+    {
+     "id": "c0295ca955da",
+     "title": "Campus Backlash and Student Assemblies Grow Over Chief Justice Impeachment",
+     "summary": "University student councils across South Korea are organizing general assemblies to voice opposition against the National Assembly's impeachment of Chief Justice Jo Hee-de.",
+     "importance": 3,
+     "label": "REPORTED",
+     "category": "Korea",
+     "published": "2026-12-20T11:00:49Z",
+     "outlet_count": 4,
+     "sources": [
+      {
+       "outlet": "Yonhap News",
+       "title": "SNU student council to hold general assembly over chief justice's impeachment",
+       "url": "https://en.yna.co.kr/view/AEN20261220001652315",
+       "published": "2026-12-20T07:00:26Z",
+       "official": false,
+       "also": [
+        {
+         "title": "SNU student council to hold general assembly over chief justice's impeachment",
+         "url": "https://en.yna.co.kr/view/AEN20261220001651315",
+         "published": "2026-12-20T04:12:50Z"
+        },
+        {
+         "title": "SNU student council to hold general assembly over chief justice's impeachment",
+         "url": "https://en.yna.co.kr/view/AEN20261220001600315",
+         "published": "2026-12-20T02:16:21Z"
+        }
+       ]
+      },
+      {
+       "outlet": "The Korea Herald",
+       "title": "Campus backlash over chief justice's impeachment intensifies",
+       "url": "https://www.koreaherald.com/article/10975117",
+       "published": "2026-12-20T06:01:19Z",
+       "official": false,
+       "also": [
+        {
+         "title": "SNU student council to hold general assembly over chief justice's impeachment",
+         "url": "https://www.koreaherald.com/article/10975059",
+         "published": "2026-12-20T04:13:14Z"
+        }
+       ]
+      },
+      {
+       "outlet": "KBS World",
+       "title": "More Universities to Hold Assemblies Condemning Jo's Impeachment",
+       "url": "https://world.kbs.co.kr/service/news_view.htm?lang=e&Seq_Code=206296",
+       "published": "2026-12-20T04:24:25Z",
+       "official": false
+      },
+      {
+       "outlet": "The Korea Times",
+       "title": "SNU student council to hold general assembly over chief justice's impeachment",
+       "url": "https://www.koreatimes.co.kr/southkorea/politics/20261220/snu-student-council-to-hold-general-assembly-over-chief-justices-impeachment?utm_source=rss",
+       "published": "2026-12-20T11:00:49Z",
+       "official": false,
+       "also": [
+        {
+         "title": "Ruling party chief seeks talks with students opposing chief justice impeachment",
+         "url": "https://www.koreatimes.co.kr/southkorea/politics/20261220/ruling-party-chief-seeks-talks-with-students-opposing-chief-justice-impeachment?utm_source=rss",
+         "published": "2026-12-20T11:00:49Z"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "137838005827",
+     "title": "Cybersecurity Incidents Surge Among Large Korean Enterprises",
+     "summary": "Reports indicated that reported cybersecurity breaches at large South Korean companies surged nearly tenfold during the first half of December.",
+     "importance": 3,
+     "label": "REPORTED",
+     "category": "Korea",
+     "published": "2026-12-20T11:00:49Z",
+     "outlet_count": 2,
+     "sources": [
+      {
+       "outlet": "Yonhap News",
+       "title": "Cyberattacks on large Korean firms surge nearly 10-fold in Dec.",
+       "url": "https://en.yna.co.kr/view/AEN20261220001500320",
+       "published": "2026-12-20T01:56:26Z",
+       "official": false
+      },
+      {
+       "outlet": "The Korea Times",
+       "title": "Cyberattacks on large Korean firms surge nearly 10-fold in December",
+       "url": "https://www.koreatimes.co.kr/southkorea/20261220/cyberattacks-on-large-korean-firms-surge-nearly-10-fold-in-december?utm_source=rss",
+       "published": "2026-12-20T11:00:49Z",
+       "official": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Deals",
+   "stories": [
+    {
+     "id": "376d5e3d974a",
+     "title": "Metroid Prime 4: Beyond for Switch is $29.99 at Target",
+     "summary": "Metroid Prime 4: Beyond is discounted to $29.99 for Switch at Target.",
+     "importance": 2,
+     "label": "DEAL",
+     "category": "Deals",
+     "published": "2026-12-20T09:04:52Z",
+     "outlet_count": 1,
+     "sources": [
+      {
+       "outlet": "Wario64",
+       "title": "Nintendo Metroid Prime 4: Beyond (Switch/Switch 2E) is $29.99/$34.99 at Target",
+       "url": "https://buff.ly/f5QMEdA",
+       "published": "2026-12-20T09:04:52Z",
+       "official": false
+      }
+     ]
+    },
+    {
+     "id": "d6427030efba",
+     "title": "Hyrule Warriors: Age of Imprisonment for Switch 2 is $34.99 at Target",
+     "summary": "Hyrule Warriors: Age of Imprisonment for Switch 2 is on sale for $34.99 at Target.",
+     "importance": 2,
+     "label": "DEAL",
+     "category": "Deals",
+     "published": "2026-12-20T09:01:40Z",
+     "outlet_count": 1,
+     "sources": [
+      {
+       "outlet": "Wario64",
+       "title": "Hyrule Warriors: Age of Imprisonment (Switch 2) is $34.99 at Target",
+       "url": "https://buff.ly/XtMOKob",
+       "published": "2026-12-20T09:01:40Z",
+       "official": false
+      }
+     ]
+    },
+    {
+     "id": "27f50249ff63",
+     "title": "Pokémon Legends: Z-A for Switch is $29.99 at Target",
+     "summary": "Pokémon Legends: Z-A is marked down to $29.99 at Target.",
+     "importance": 2,
+     "label": "DEAL",
+     "category": "Deals",
+     "published": "2026-12-20T09:07:56Z",
+     "outlet_count": 1,
+     "sources": [
+      {
+       "outlet": "Wario64",
+       "title": "Pokémon Legends: Z-A (Switch) is $29.99 at Target",
+       "url": "https://buff.ly/2uPOLN3",
+       "published": "2026-12-20T09:07:56Z",
+       "official": false
+      }
+     ]
+    },
+    {
+     "id": "0ee73641db70",
+     "title": "LEGO Ideas Gremlins: Gizmo Building Set is $65.99 at Target",
+     "summary": "The LEGO Ideas Gremlins Gizmo set is on sale for $65.99 at Target.",
+     "importance": 2,
+     "label": "DEAL",
+     "category": "Deals",
+     "published": "2026-12-20T09:21:27Z",
+     "outlet_count": 1,
+     "sources": [
+      {
+       "outlet": "Wario64",
+       "title": "LEGO Ideas Gremlins: Gizmo Building Set is $65.99 at Target",
+       "url": "https://buff.ly/u6gIikq",
+       "published": "2026-12-20T09:21:27Z",
+       "official": false
+      }
+     ]
+    },
+    {
+     "id": "614ed931ad99",
+     "title": "STAR WARS Zero Company for PS5 and Xbox Series X is $39.99 at Target",
+     "summary": "STAR WARS Zero Company is available for $39.99 on consoles at Target.",
+     "importance": 2,
+     "label": "DEAL",
+     "category": "Deals",
+     "published": "2026-12-20T09:06:00Z",
+     "outlet_count": 1,
+     "sources": [
+      {
+       "outlet": "Wario64",
+       "title": "STAR WARS Zero Company (PS5/XSX) is $39.99 at Target",
+       "url": "https://buff.ly/qG9TUWA",
+       "published": "2026-12-20T09:06:00Z",
+       "official": false
+      }
+     ]
+    },
+    {
+     "id": "a3d82100fe65",
+     "title": "LEGO Minifigures Shrek Series 6-Pack is $14.99 on Best Buy Daily Deal",
+     "summary": "Best Buy offers the LEGO Minifigures Shrek Series 6-pack for $14.99 as part of its daily deals.",
+     "importance": 2,
+     "label": "DEAL",
+     "category": "Deals",
+     "published": "2026-12-20T06:03:38Z",
+     "outlet_count": 1,
+     "sources": [
+      {
+       "outlet": "Wario64",
+       "title": "LEGO - Minifigures Shrek Series 6-Pack is $14.99 on Best Buy DOTD",
+       "url": "https://buff.ly/UkQ8Ufz",
+       "published": "2026-12-20T06:03:38Z",
+       "official": false
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "date": "2026-12-20",
+ "generated_at": "2026-12-20T11:00:49Z",
+ "timezone": "America/New_York",
+ "window_hours": 26,
+ "mode": "ai",
+ "model": "gemini-3.5-flash-lite",
+ "stats": {
+  "items": 882,
+  "clusters": 747,
+  "feeds_ok": 174,
+  "feeds_failed": 2
+ },
+ "feed_health": [
+  {
+   "key": "metaai",
+   "title": "Meta AI (mirror)",
+   "status": "stale",
+   "detail": "no new items since 2026-07-27 (unofficial mirror; it may have broken)"
+  },
+  {
+   "key": "san",
+   "title": "Straight Arrow News",
+   "status": "error",
+   "detail": "ValueError: not a feed: the site answered with a web page (often a bot check)"
+  },
+  {
+   "key": "mercopress",
+   "title": "MercoPress (South Atlantic)",
+   "status": "error",
+   "detail": "ValueError: unparseable feed: <unknown>:2:0: syntax error"
+  },
+  {
+   "key": "dring",
+   "title": "Christopher Dring",
+   "status": "stale",
+   "detail": "no new items since 2026-11-20"
+  }
+ ]
+}
