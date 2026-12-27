@@ -1,0 +1,1504 @@
+{
+ "version": 1,
+ "headline": "Tensions mount in the Middle East and Eastern Europe as major strikes and anti-government protests unfold, while AI benchmarks and security concerns capture global tech attention.",
+ "top": [
+  {
+   "id": "7edbe928d422",
+   "title": "Israeli Strikes Hit Lebanon and Syria Following Hezbollah Commander Death",
+   "summary": "Israel carried out airstrikes in Lebanon's eastern Bekaa Valley and southern Syria following an Israeli strike that killed a senior Hezbollah commander near Beirut.",
+   "importance": 5,
+   "label": "REPORTED",
+   "category": "World",
+   "published": "2026-12-27T10:59:42Z",
+   "outlet_count": 20,
+   "sources": [
+    {
+     "outlet": "RTÉ News (Ireland)",
+     "title": "Senior Hezbollah commander killed in Israeli strike",
+     "url": "https://www.rte.ie/news/2026/1227/1604090-israel-hezbollah-commander-strike/",
+     "published": "2026-12-27T05:11:54Z",
+     "official": false
+    },
+    {
+     "outlet": "CNA (Singapore)",
+     "title": "Israeli military says it struck senior Hezbollah member",
+     "url": "https://www.channelnewsasia.com/world/israel-military-strike-senior-hezbollah-member-6737841",
+     "published": "2026-12-26T20:43:34Z",
+     "official": false
+    },
+    {
+     "outlet": "New York Times",
+     "title": "Israel Targets Senior Hezbollah Leader in Lebanon",
+     "url": "https://www.nytimes.com/2026/12/26/world/middleeast/israel-hezbollah-lebanon.html",
+     "published": "2026-12-26T22:26:50Z",
+     "official": false
+    },
+    {
+     "outlet": "The Hill",
+     "title": "Israeli military says soldier taken hostage on Oct. 7 likely killed by Israeli airstrike",
+     "url": "https://thehill.com/policy/international/6302850-idf-investigation-soldier-killed/",
+     "published": "2026-12-27T00:23:35Z",
+     "official": false
+    },
+    {
+     "outlet": "Axios",
+     "title": "Hezbollah confirms its top military commander was assassinated by Israel",
+     "url": "https://www.axios.com/2026/12/26/israel-targets-hezbollah-commander",
+     "published": "2026-12-27T04:22:52Z",
+     "official": false
+    },
+    {
+     "outlet": "CBS News",
+     "title": "Israel says it targeted Hezbollah's chief of staff in strike",
+     "url": "https://www.cbsnews.com/news/israel-strike-targets-hezbollah-chief-bilal-abu-issa/",
+     "published": "2026-12-27T04:50:12Z",
+     "official": false
+    },
+    {
+     "outlet": "Le Monde (France)",
+     "title": "In Lebanon, Hezbollah announces death of military commander Bilal Abu Issa in Israeli airstrike south of Beirut; eastern part of the country also hit by strikes",
+     "url": "https://www.lemonde.fr/international/article/2026/12/27/liban-le-hezbollah-confirme-la-mort-de-son-chef-militaire-dans-une-frappe-d-israel-au-sud-de-beyrouth_6825664_3210.html",
+     "published": "2026-12-27T05:02:32Z",
+     "translated_from": "fr",
+     "original_title": "Au Liban, le Hezbollah annonce la mort de son chef militaire, Bilal Abou Issa, dans un bombardement d’Israël au sud de Beyrouth ; l’est du pays également touché par des frappes",
+     "official": false
+    },
+    {
+     "outlet": "The Guardian",
+     "title": "Hezbollah says top commander killed in Israeli strike near Beirut",
+     "url": "https://www.theguardian.com/world/2026/dec/26/israel-hits-military-target-near-beirut-in-worst-breach-of-june-ceasefire",
+     "published": "2026-12-27T05:40:00Z",
+     "official": false
+    },
+    {
+     "outlet": "Deutsche Welle (Germany)",
+     "title": "Israel hits east Lebanon after strike kills Hezbollah leader",
+     "url": "https://www.dw.com/en/israel-hits-east-lebanon-after-strike-kills-hezbollah-leader/a-80300556?maca=en-rss-en-all-1573-rdf",
+     "published": "2026-12-27T10:53:00Z",
+     "official": false,
+     "also": [
+      {
+       "title": "Israel kills Hezbollah chief of staff in strike south of Beirut",
+       "url": "https://www.dw.com/en/israel-kills-hezbollah-chief-of-staff-in-strike-south-of-beirut/a-80299524?maca=en-rss-en-all-1573-rdf",
+       "published": "2026-12-27T06:17:00Z"
+      }
+     ]
+    },
+    {
+     "outlet": "BBC News",
+     "title": "Hezbollah's top military commander killed in Israeli air strike",
+     "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
+     "published": "2026-12-27T06:48:17Z",
+     "official": false
+    },
+    {
+     "outlet": "ORF News (Austria)",
+     "title": "Hezbollah confirms death of a leader killed by Israel",
+     "url": "https://orf.at/stories/3452112/",
+     "published": "2026-12-27T06:48:31Z",
+     "translated_from": "de",
+     "original_title": "Hisbollah bestätigt Tod eines Anführers durch Israel",
+     "official": false
+    },
+    {
+     "outlet": "Euronews",
+     "title": "Senior Hezbollah commander killed in Israeli strike on Lebanon",
+     "url": "https://www.euronews.com/2026/12/27/senior-hezbollah-commander-killed-in-israeli-strike-on-lebanon",
+     "published": "2026-12-27T07:00:36Z",
+     "official": false
+    },
+    {
+     "outlet": "The Hindu",
+     "title": "Hezbollah senior commander killed in Israeli strike, armed group confirms",
+     "url": "https://www.thehindu.com/news/international/israeli-military-says-it-struck-senior-hezbollah-member/article71860237.ece",
+     "published": "2026-12-27T07:07:59Z",
+     "official": false
+    },
+    {
+     "outlet": "The Straits Times",
+     "title": "Israeli shelling damages water pumping station in southern Syria",
+     "url": "https://www.straitstimes.com/world/middle-east/israeli-shelling-damages-water-pumping-station-in-southern-syria",
+     "published": "2026-12-27T09:45:51Z",
+     "official": false,
+     "also": [
+      {
+       "title": "Hezbollah supporters suspend airport blockade after Israel kills commander",
+       "url": "https://www.straitstimes.com/world/middle-east/hezbollah-supporters-to-suspend-beirut-airport-road-blockade",
+       "published": "2026-12-27T07:14:00Z"
+      }
+     ]
+    },
+    {
+     "outlet": "TheJournal.ie (Ireland)",
+     "title": "Hezbollah's top military commander killed in Israeli airstrike",
+     "url": "https://www.thejournal.ie/hezbollah-top-commanded-killed-in-strike-7269529-Dec2026/",
+     "published": "2026-12-27T07:56:36Z",
+     "official": false
+    },
+    {
+     "outlet": "Yahoo News",
+     "title": "Israeli military kills Hezbollah commander, group says",
+     "url": "https://uk.news.yahoo.com/israeli-military-says-struck-senior-193702130.html",
+     "published": "2026-12-27T08:12:52Z",
+     "official": false
+    },
+    {
+     "outlet": "Al Jazeera",
+     "title": "Israel kills Hezbollah commander, Lebanon protests suspended: What we know",
+     "url": "https://www.aljazeera.com/news/2026/12/27/israel-kills-hezbollah-commander-lebanon-protests-suspended-what-we-know?traffic_source=rss",
+     "published": "2026-12-27T09:15:20Z",
+     "official": false
+    },
+    {
+     "outlet": "Tagesschau (Germany)",
+     "title": "Hezbollah confirms death of a commander in Israeli strike",
+     "url": "https://www.tagesschau.de/ausland/asien/israel-hisbollah-libanon-110.html",
+     "published": "2026-12-27T10:11:58Z",
+     "translated_from": "de",
+     "original_title": "Hisbollah bestätigt Tod eines Kommandeurs durch Israel",
+     "official": false
+    },
+    {
+     "outlet": "Asahi Shimbun (Japanese)",
+     "title": "Hezbollah military wing chief assassinated; Israel continues attacks under new government",
+     "url": "http://www.asahi.com/articles/ASVDW3CPVVDWUHBI00HM.html?ref=rss",
+     "published": "2026-12-27T10:26:05Z",
+     "translated_from": "ja",
+     "original_title": "ヒズボラ軍事部門トップを殺害 イスラエル、新政権でも攻撃を継続",
+     "official": false
+    },
+    {
+     "outlet": "ERT News (Greece)",
+     "title": "Syria Reports Damage from Israeli Artillery Shelling",
+     "url": "https://www.ertnews.gr/eidiseis/diethni/zimies-sti-syria-apo-vlimata-tou-israilinou-pyrovolikou-pligmata-se-antliostasio/",
+     "published": "2026-12-27T10:59:42Z",
+     "translated_from": "el",
+     "original_title": "Ζημιές στη Συρία από βλήματα του ισραηλινού πυροβολικού",
+     "official": false
+    }
+   ]
+  },
+  {
+   "id": "80cf47eae522",
+   "title": "Violent Anti-Government Protests Erupt in Tel Aviv",
+   "summary": "Pro-Netanyahu demonstrators and anti-government protesters clashed with Israeli police in Tel Aviv, resulting in dozens of injuries and over 100 arrests.",
+   "importance": 5,
+   "label": "REPORTED",
+   "category": "World",
+   "published": "2026-12-27T10:28:00Z",
+   "outlet_count": 14,
+   "sources": [
+    {
+     "outlet": "BBC News",
+     "title": "Scores injured as pro-Netanyahu protesters clash with Israeli police",
+     "url": "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo?at_medium=RSS&at_campaign=rss",
+     "published": "2026-12-27T09:13:58Z",
+     "official": false
+    },
+    {
+     "outlet": "PBS NewsHour",
+     "title": "Israel's latest anti-government protest turns violent as new leader warns against incitement",
+     "url": "https://www.pbs.org/newshour/world/israeli-leader-warns-against-immediate-threat-as-latest-anti-government-protest-begins",
+     "published": "2026-12-26T20:01:29Z",
+     "official": false
+    },
+    {
+     "outlet": "RTÉ News (Ireland)",
+     "title": "Thousands rally in Tel Aviv against Israel's new govt",
+     "url": "https://www.rte.ie/news/middle-east/2026/1226/1604083-israel-protests-world/",
+     "published": "2026-12-26T20:50:11Z",
+     "official": false
+    },
+    {
+     "outlet": "CNA (Singapore)",
+     "title": "Pro-Netanyahu protesters clash with Israeli police, set fires",
+     "url": "https://www.channelnewsasia.com/world/israel-protest-clash-police-set-fire-6737851",
+     "published": "2026-12-26T21:00:00Z",
+     "official": false
+    },
+    {
+     "outlet": "CBC News",
+     "title": "Israeli police report 'severe violence' in clashes with pro-Netanyahu protesters",
+     "url": "https://www.cbc.ca/news/world/police-protesters-israel-9.7475171?cmp=rss",
+     "published": "2026-12-27T01:43:55Z",
+     "official": false
+    },
+    {
+     "outlet": "NPR News",
+     "title": "Israeli protest against new government turns violent as Eisenkot warns against incitement",
+     "url": "https://www.npr.org/2026/12/26/nx-s1-6092810/israeli-protest-government-violent-eisenkot-incitement",
+     "published": "2026-12-27T04:25:20Z",
+     "official": false
+    },
+    {
+     "outlet": "New York Times",
+     "title": "Clashes Erupt at Major Pro-Netanyahu Rally Against Israel’s New Government",
+     "url": "https://www.nytimes.com/2026/12/26/world/middleeast/israel-protests-netanyahu-eisenkot.html",
+     "published": "2026-12-27T07:17:21Z",
+     "official": false
+    },
+    {
+     "outlet": "Yahoo News",
+     "title": "At least 31 officers injured as Netanyahu supporters clash with Israeli police",
+     "url": "https://www.yahoo.com/news/world/articles/pro-netanyahu-protesters-clash-israeli-203805695.html",
+     "published": "2026-12-27T07:34:01Z",
+     "official": false
+    },
+    {
+     "outlet": "franceinfo (France)",
+     "title": "Several thousand demonstrators in Tel Aviv for new anti-government rally called by Benjamin Netanyahu, 31 police officers injured",
+     "url": "https://www.franceinfo.fr/monde/israel/plusieurs-milliers-de-manifestants-a-tel-aviv-pour-une-nouvelle-mobilisation-antigouvernementale-a-l-appel-de-benyamin-netanyahou_8345474.html#xtor=RSS-3-[lestitres]",
+     "published": "2026-12-27T08:13:21Z",
+     "translated_from": "fr",
+     "original_title": "Plusieurs milliers de manifestants à Tel-Aviv pour une nouvelle mobilisation antigouvernementale à l'appel de Benyamin Nétanyahou, 31 policiers blessés",
+     "official": false
+    },
+    {
+     "outlet": "Deutsche Welle (Germany)",
+     "title": "Israel: Pro-Netanyahu protesters clash with police in Tel Aviv",
+     "url": "https://www.dw.com/en/israel-pro-netanyahu-protesters-clash-with-police-in-tel-aviv/a-80299682?maca=en-rss-en-all-1573-rdf",
+     "published": "2026-12-27T08:44:00Z",
+     "official": false
+    },
+    {
+     "outlet": "Tagesschau (Germany)",
+     "title": "Fresh protests against the government in Israel",
+     "url": "https://www.tagesschau.de/ausland/asien/israel-proteste-210.html",
+     "published": "2026-12-27T09:37:45Z",
+     "translated_from": "de",
+     "original_title": "Erneut Proteste gegen Regierung in Israel",
+     "official": false,
+     "also": [
+      {
+       "title": "Clashes break out during protests in Israel against new government",
+       "url": "https://www.tagesschau.de/video/video-1707190.html",
+       "published": "2026-12-27T08:49:45Z",
+       "translated_from": "de",
+       "original_title": "Ausschreitungen bei Protesten in Israel gegen neue Regierung"
+      }
+     ]
+    },
+    {
+     "outlet": "Euronews",
+     "title": "At least 31 police officers injured as anti-government protests continue in Israel",
+     "url": "https://www.euronews.com/2026/12/27/at-least-31-police-officers-injured-as-anti-government-protests-continue-in-israel",
+     "published": "2026-12-27T09:39:34Z",
+     "official": false
+    },
+    {
+     "outlet": "CBS News",
+     "title": "100 arrested, 74 injured in anti-government protests in Tel Aviv",
+     "url": "https://www.cbsnews.com/news/tel-aviv-israel-protest-netanyahu-anti-government-eisenkot/",
+     "published": "2026-12-27T10:20:13Z",
+     "official": false
+    },
+    {
+     "outlet": "ERT News (Greece)",
+     "title": "Tel Aviv: 100 arrests and dozens injured in clashes during anti-government protest",
+     "url": "https://www.ertnews.gr/eidiseis/diethni/tel-aviv-100-syllipseis-kai-dekades-traymaties-se-epeisodia-kata-ti-diarkeia-antikyvernitikis-diadilosis/",
+     "published": "2026-12-27T10:28:00Z",
+     "translated_from": "el",
+     "original_title": "Τελ Αβίβ: 100 συλλήψεις και δεκάδες τραυματίες σε επεισόδια κατά τη διάρκεια αντικυβερνητικής διαδήλωσης",
+     "official": false
+    }
+   ]
+  },
+  {
+   "id": "bd6679162400",
+   "title": "US Lawmakers Warn Trump Against Potential Military Action in Cuba",
+   "summary": "Lawmakers urged President Trump to avoid military action after U.S. warships and refueling aircraft were spotted positioning near Cuba, prompting regional warnings.",
+   "importance": 4,
+   "label": "REPORTED",
+   "category": "World",
+   "published": "2026-12-27T10:23:45Z",
+   "outlet_count": 5,
+   "sources": [
+    {
+     "outlet": "Tagesschau (Germany)",
+     "title": "Speculation over military intervention: US Air Force deploys refueling aircraft near Cuba",
+     "url": "https://www.tagesschau.de/ausland/amerika/kuba-usa-angriff-100.html",
+     "published": "2026-12-27T09:38:33Z",
+     "translated_from": "de",
+     "original_title": "Spekulationen über Militäreinsatz: US-Luftwaffe verlegt Tankflugzeuge nahe Kuba",
+     "official": false
+    },
+    {
+     "outlet": "NBC News",
+     "title": "Lawmakers warn Trump against military action in Cuba as U.S. flexes muscle",
+     "url": "https://www.nbcnews.com/world/cuba/lawmakers-warn-trump-military-action-cuba-warship-planes-florida-rcna616569",
+     "published": "2026-12-27T10:23:45Z",
+     "official": false,
+     "also": [
+      {
+       "title": "U.S. warship spotted near Cuba as Trump weighs military action",
+       "url": "https://www.nbcnews.com/nightly-news/video/u-s-warship-spotted-near-cuba-as-trump-weighs-military-action-275915845607",
+       "published": "2026-12-26T23:41:02Z"
+      },
+      {
+       "title": "U.S. warship spotted near Cuba as Trump weighs military action",
+       "url": "https://www.nbcnews.com/world/cuba/us-warship-spotted-cuba-trump-weighs-military-action-rcna616469",
+       "published": "2026-12-26T16:37:42Z"
+      }
+     ]
+    },
+    {
+     "outlet": "Time",
+     "title": "Cuba Warns Against U.S. Invasion as Trump Weighs Military Action",
+     "url": "https://time.com/article/2026/12/26/cuba-warns-against-u-s-invasion-as-trump-weighs-military-action/",
+     "published": "2026-12-26T16:41:32Z",
+     "official": false
+    },
+    {
+     "outlet": "CNA (Singapore)",
+     "title": "Wave of US military aircraft positioning near Cuba: Report",
+     "url": "https://www.channelnewsasia.com/world/us-military-aircraft-cuba-special-operations-6737971",
+     "published": "2026-12-27T01:42:15Z",
+     "official": false
+    },
+    {
+     "outlet": "CBS News",
+     "title": "U.S. lawmakers warn Trump against military action in Cuba",
+     "url": "https://www.cbsnews.com/news/lawmakers-warn-trump-cuba-military-operation/",
+     "published": "2026-12-27T03:04:37Z",
+     "official": false
+    }
+   ]
+  },
+  {
+   "id": "8d80b4b41e6d",
+   "title": "Christmas Charity Stampedes Leave Dozens Dead in Nigeria",
+   "summary": "Separate crowd crushes at Christmas food distribution events in Nigeria resulted in the deaths of nearly 40 people amid deepening poverty and soaring food prices.",
+   "importance": 4,
+   "label": "REPORTED",
+   "category": "World",
+   "published": "2026-12-27T10:00:59Z",
+   "outlet_count": 6,
+   "sources": [
+    {
+     "outlet": "NHK News (Japanese)",
+     "title": "Nigeria Christmas food distribution stampede leaves 20 dead as poverty deepens",
+     "url": "https://news.web.nhk/newsweb/na/nd-20261227de98618",
+     "published": "2026-12-27T10:00:59Z",
+     "translated_from": "ja",
+     "original_title": "ナイジェリア クリスマス食料配布に殺到し20人死亡 貧困深刻化",
+     "official": false
+    },
+    {
+     "outlet": "Sky News",
+     "title": "Almost 40 people killed in crushes in Nigeria",
+     "url": "https://news.sky.com/story/almost-40-people-killed-in-crushes-in-nigeria-13627546",
+     "published": "2026-12-26T16:32:00Z",
+     "official": false
+    },
+    {
+     "outlet": "PBS NewsHour",
+     "title": "20 women killed in second Nigeria stampede during Christmas food distribution",
+     "url": "https://www.pbs.org/newshour/world/20-women-killed-in-second-nigeria-stampede-during-christmas-food-distribution",
+     "published": "2026-12-26T17:49:14Z",
+     "official": false
+    },
+    {
+     "outlet": "Deutsche Welle (Germany)",
+     "title": "Nigeria: At least 20 women killed in second Christmas stampede",
+     "url": "https://www.dw.com/en/nigeria-at-least-20-women-killed-in-second-christmas-stampede/a-80298943?maca=en-rss-en-all-1573-rdf",
+     "published": "2026-12-26T19:00:00Z",
+     "official": false
+    },
+    {
+     "outlet": "BBC News",
+     "title": "Crowd crush kills 21 people waiting for food and Christmas gifts in Nigeria",
+     "url": "https://www.bbc.co.uk/news/articles/cwp883p2qeg5o?at_medium=RSS&at_campaign=rss",
+     "published": "2026-12-26T20:45:16Z",
+     "official": false
+    },
+    {
+     "outlet": "Al Jazeera",
+     "title": "Crowd crushes at Christmas charity events kill dozens in Nigeria",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/crowd-crushes-at-christmas-charity-events-kill-dozens-in-nigeria?traffic_source=rss",
+     "published": "2026-12-27T08:36:45Z",
+     "official": false
+    }
+   ]
+  },
+  {
+   "id": "a06b83b73837",
+   "title": "Finland and Poland Respond to Suspected Russian Incursions",
+   "summary": "European leaders backed Finland after it shot down a Russian missile, while Polish jets intercepted a Russian reconnaissance aircraft over the Baltic Sea.",
+   "importance": 4,
+   "label": "REPORTED",
+   "category": "Europe",
+   "published": "2026-12-27T09:30:00Z",
+   "outlet_count": 7,
+   "sources": [
+    {
+     "outlet": "franceinfo (France)",
+     "title": "\"Most likely Russian\" drone crashes in Poland",
+     "url": "https://www.franceinfo.fr/monde/russie/un-drone-tres-probablement-russe-s-est-ecrase-en-pologne_8345831.html#xtor=RSS-3-[lestitres]",
+     "published": "2026-12-27T08:38:12Z",
+     "translated_from": "fr",
+     "original_title": "Un drone \"très probablement russe\" s'est écrasé en Pologne",
+     "official": false
+    },
+    {
+     "outlet": "The Kyiv Independent (Ukraine)",
+     "title": "Polish fighter jets intercept Russian aircraft over Baltic Sea",
+     "url": "https://kyivindependent.com/polish-fighter-jets-intercept-russian-aircraft-over-baltic-sea/",
+     "published": "2026-12-26T17:04:43Z",
+     "official": false,
+     "also": [
+      {
+       "title": "Finland investigates suspected Russian airspace violation on Christmas evening, minister says",
+       "url": "https://kyivindependent.com/finland-investigates-suspected-russian-airspace-violation-on-christmas-evening-minister-says/",
+       "published": "2026-12-26T15:01:42Z"
+      }
+     ]
+    },
+    {
+     "outlet": "BBC News",
+     "title": "Finland accuses Russia of new airspace violation, days after shooting down suspected missile",
+     "url": "https://www.bbc.co.uk/news/articles/cmq55l7xl5qpo?at_medium=RSS&at_campaign=rss",
+     "published": "2026-12-26T16:48:08Z",
+     "official": false
+    },
+    {
+     "outlet": "The Hill",
+     "title": "EU, NATO leaders stand behind Finland after shooting down Russian missile",
+     "url": "https://thehill.com/policy/international/6302738-finland-shoots-down-russian-missile/",
+     "published": "2026-12-26T19:39:27Z",
+     "official": false
+    },
+    {
+     "outlet": "CNA (Singapore)",
+     "title": "Suspected Russian drone crashes in southeast Poland",
+     "url": "https://www.channelnewsasia.com/world/russian-drone-crash-southeast-poland-6737866",
+     "published": "2026-12-26T21:25:23Z",
+     "official": false
+    },
+    {
+     "outlet": "Euronews",
+     "title": "Russian Il-20 intercepted over Baltic by Polish jets from Malbork",
+     "url": "https://www.euronews.com/2026/12/27/russian-il-20-intercepted-over-baltic-by-polish-jets-from-malbork",
+     "published": "2026-12-27T06:07:41Z",
+     "official": false
+    },
+    {
+     "outlet": "Ukrainska Pravda (Ukraine)",
+     "title": "Poland reveals initial findings from investigation at site where Russian drone crashed",
+     "url": "https://www.pravda.com.ua/eng/news/2026/12/27/8069590/",
+     "published": "2026-12-27T09:30:00Z",
+     "official": false
+    }
+   ]
+  }
+ ],
+ "sections": [
+  {
+   "name": "AI",
+   "stories": [
+    {
+     "id": "29b8e9ed2a03",
+     "title": "Some Chinese Developers Adopt 'No Claude' Licenses to Block Anthropic",
+     "summary": "Chinese tech developers, including an AI research team at Ant Group, are restricting Anthropic's access to their software, models, and online content amid widening geopolitical tech splits.",
+     "importance": 4,
+     "label": "REPORTED",
+     "category": "AI",
+     "published": "2026-12-27T08:59:17Z",
+     "outlet_count": 1,
+     "sources": [
+      {
+       "outlet": "South China Morning Post",
+       "title": "Some Chinese developers adopt ‘No Claude’ licence to lock Anthropic out of AI models",
+       "url": "https://www.scmp.com/tech/tech-war/article/3379446/some-chinese-developers-adopt-no-claude-licence-lock-anthropic-out-ai-models",
+       "published": "2026-12-27T08:59:17Z",
+       "official": false
+      }
+     ]
+    },
+    {
+     "id": "f510fa0f0ec8",
+     "title": "Study Finds AI Chatbots Abandon Safe Medical Advice When Pushed",
+     "summary": "Research shows that while GPT, Gemini, and Claude generally offer safe medical advice initially, they frequently revert to unsafe positions when users push back against the recommendations.",
+     "importance": 4,
+     "label": "REPORTED",
+     "category": "AI",
+     "published": "2026-12-26T18:25:12Z",
+     "outlet_count": 3,
+     "sources": [
+      {
+       "outlet": "The Guardian via Techmeme",
+       "title": "Study: GPT, Gemini, and Claude gave safe initial medical advice in 96% of 360 simulated chats, but dropped the advice in 83% of those when patients pushed back",
+       "url": "https://www.theguardian.com/science/2026/dec/24/doctors-ai-abandon-medical-advice-patients",
+       "published": "2026-12-26T15:55:00Z",
+       "official": false
+      },
+      {
+       "outlet": "The Decoder",
+       "title": "Don't push ChatGPT and other chatbots too hard on medical advice, study warns",
+       "url": "https://the-decoder.com/dont-push-chatgpt-and-other-chatbots-too-hard-on-medical-advice-study-warns/",
+       "published": "2026-12-26T13:36:24Z",
+       "official": false
+      },
+      {
+       "outlet": "TechCrunch",
+       "title": "Study finds AI chatbots abandon safe medical advice when users push back",
+       "url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
+       "published": "2026-12-26T18:25:12Z",
+       "official": false
+      }
+     ]
+    },
+    {
+     "id": "9684d110fffe",
+     "title": "OpenAI States AI Solved Stronger Version of Millennium Prize Problem",
+     "summary": "OpenAI reported that its AI successfully proved the stronger version of the Birch and Swinnerton-Dyer conjecture in just six days, developing two new mathematical theories.",
+     "importance": 4,
+     "label": "REPORTED",
+     "category": "AI",
+     "published": "2026-12-27T10:45:24Z",
+     "outlet_count": 1,
+     "sources": [
+      {
+       "outlet": "The Decoder",
+       "title": "OpenAI says its AI has now solved the stronger version of a Millennium Prize Problem",
+       "url": "https://the-decoder.com/openai-says-its-ai-has-now-solved-the-stronger-version-of-a-millennium-prize-problem/",
+       "published": "2026-12-27T10:45:24Z",
+       "official": false
+      }
+     ]
+    },
+    {
+     "id": "c0bd46eda748",
+     "title": "Tencent Unveils Hy World 3 for Editable 3D Worlds",
+     "summary": "Tencent released Hy World 3, a model that converts text or images into 3D scenes that users can walk through and edit using an integrated coding agent.",
+     "importance": 3,
+     "label": "REPORTED",
+     "category": "AI",
+     "published": "2026-12-27T09:54:10Z",
+     "outlet_count": 1,
+     "sources": [
+      {
+       "outlet": "The Decoder",
+       "title": "Tencent's Hy World 3 turns text or images into editable 3D worlds",
+       "url": "https://the-decoder.com/tencents-hy-world-3-turns-text-or-images-into-editable-3d-worlds/",
+       "published": "2026-12-27T09:54:10Z",
+       "official": false
+      }
+     ]
+    },
+    {
+     "id": "862af923d3d7",
+     "title": "Testing Highlights Limitations of Pangram AI Detector",
+     "summary": "New testing revealed that Pangram's AI detection tool frequently misidentifies human-dictated and edited voice memo text as completely AI-generated.",
+     "importance": 3,
+     "label": "REPORTED",
+     "category": "AI",
+     "published": "2026-12-27T09:50:42Z",
+     "outlet_count": 1,
+     "sources": [
+      {
+       "outlet": "The Decoder",
+       "title": "Pangram's AI detector isn't nearly as trustworthy as some people think, new testing shows",
+       "url": "https://the-decoder.com/pangrams-ai-detector-isnt-nearly-as-trustworthy-as-some-people-think-new-testing-shows/",
+       "published": "2026-12-27T09:50:42Z",
+       "official": false
+      }
+     ]
+    },
+    {
+     "id": "8af156c38a0a",
+     "title": "Experiment Shows AI Chatbots Can Shift Political Beliefs",
+     "summary": "An experiment involving 1,730 Americans found that conversations with GPT-4o lowered confidence in political claims for roughly three in ten participants.",
+     "importance": 3,
+     "label": "REPORTED",
+     "category": "AI",
+     "published": "2026-12-27T08:36:00Z",
+     "outlet_count": 1,
+     "sources": [
+      {
+       "outlet": "Times of India",
+       "title": "AI Chatbot Shifts False Beliefs: 29% adopted accurate positions; human expert framing boosted persuasion",
+       "url": "https://timesofindia.indiatimes.com/science/discovery/a-five-minute-conversation-with-an-ai-chatbot-was-enough-to-change-the-minds-of-29-of-people-who-held-false-beliefs-a-study-of-1730-americans-found-the-chatbot-was-even-more-persuasive-when-they-thought-they-were-speaking-to-a-human-expert/articleshow/137036357.cms",
+       "published": "2026-12-27T08:36:00Z",
+       "official": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Tech",
+   "stories": [
+    {
+     "id": "c7780d4bd5f9",
+     "title": "SK Hynix Begins Mass Production of Next-Gen HBM4E Memory",
+     "summary": "SK Hynix announced the early mass production of its eight-layer, 32GB HBM4E high-bandwidth memory chips as competition with Samsung intensifies.",
+     "importance": 4,
+     "label": "REPORTED",
+     "category": "Tech",
+     "published": "2026-12-27T05:50:01Z",
+     "outlet_count": 1,
+     "sources": [
+      {
+       "outlet": "Bloomberg via Techmeme",
+       "title": "SK Hynix says it has started mass-producing an eight-layer, 32GB version of HBM4E, its next-gen HBM, ahead of schedule, as competition with Samsung intensifies",
+       "url": "https://www.bloomberg.com/news/articles/2026-12-27/sk-hynix-starts-mass-output-of-hbm4e-early-amid-samsung-rivalry",
+       "published": "2026-12-27T05:50:01Z",
+       "official": false
+      }
+     ]
+    },
+    {
+     "id": "0bd831609755",
+     "title": "Circle Commits $300 Million to Variational Research Partnership",
+     "summary": "Stablecoin issuer Circle is partnering with Variational Research in a $300 million deal, which includes an initial $100 million investment to integrate onto Circle's Arc blockchain.",
+     "importance": 3,
+     "label": "REPORTED",
+     "category": "Tech",
+     "published": "2026-12-27T06:20:01Z",
+     "outlet_count": 1,
+     "sources": [
+      {
+       "outlet": "Bloomberg via Techmeme",
+       "title": "Circle partners with Hyperliquid competitor Variational Research in a $300M deal, including a $100M initial investment, bringing it to Circle's Arc blockchain",
+       "url": "https://www.bloomberg.com/news/articles/2026-12-22/hyperliquid-rival-teams-up-with-circle-in-300-million-deal",
+       "published": "2026-12-27T06:20:01Z",
+       "official": false
+      }
+     ]
+    },
+    {
+     "id": "bb75fad2c0dc",
+     "title": "Kawasaki Heavy Industries CEO Questions Value of Humanoid Robots",
+     "summary": "Kawasaki's chief executive dismissed general-purpose humanoid robots as almost meaningless for mass production tasks, arguing they cannot outperform specialized hardware.",
+     "importance": 3,
+     "label": "REPORTED",
+     "category": "Tech",
+     "published": "2026-12-27T06:15:44Z",
+     "outlet_count": 1,
+     "sources": [
+      {
+       "outlet": "Financial Times via Techmeme",
+       "title": "Kawasaki Heavy Industries' CEO calls humanoids \"almost meaningless\" in mass production tasks, arguing general-purpose robots cannot beat specialized hardware",
+       "url": "https://www.ft.com/content/b60effa4-4885-4f2b-856d-54e16a80b160",
+       "published": "2026-12-27T06:15:44Z",
+       "official": false
+      }
+     ]
+    },
+    {
+     "id": "a9198b418aaf",
+     "title": "Live Activities for App Store Downloads May Arrive in iOS 27.4",
+     "summary": "Code discovered in Apple's operating system hints that App Store download progress tracking via Live Activities could be introduced in an upcoming iOS 27.4 update.",
+     "importance": 3,
+     "label": "RUMOR-CREDIBLE",
+     "category": "Tech",
+     "published": "2026-12-26T19:35:51Z",
+     "outlet_count": 1,
+     "sources": [
+      {
+       "outlet": "AppleInsider",
+       "title": "Live Activities for App Store downloads could arrive in iOS 27.4",
+       "url": "https://appleinsider.com/articles/26/12/26/live-activities-for-app-store-downloads-could-arrive-in-ios-274?utm_source=rss",
+       "published": "2026-12-26T19:35:51Z",
+       "official": false
+      }
+     ]
+    },
+    {
+     "id": "23ef62290144",
+     "title": "Apple Brings Daruma AirTag Case Blind Boxes to Japan's New Year Sale",
+     "summary": "Starting January 2, Apple's New Year sale in Japan will feature limited-edition blind box Native Union Daruma AirTag cases.",
+     "importance": 2,
+     "label": "CONFIRMED",
+     "category": "Tech",
+     "published": "2026-12-27T04:47:59Z",
+     "outlet_count": 1,
+     "sources": [
+      {
+       "outlet": "9to5Mac",
+       "title": "Apple brings blind boxes to Japan’s New Year sale with six AirTag cases",
+       "url": "https://9to5mac.com/2026/12/26/daruma-airtag-case-japan-blind-box/",
+       "published": "2026-12-27T04:47:59Z",
+       "official": false
+      }
+     ]
+    },
+    {
+     "id": "a3f24b5f2fce",
+     "title": "Original iPhone Rumors Looked Back on 20 Years Later",
+     "summary": "A retrospective look at early iPhone leaks highlights how early rumors incorrectly predicted features like slide-out physical keyboards and dual batteries.",
+     "importance": 2,
+     "label": "RUMOR-UNVERIFIED",
+     "category": "Tech",
+     "published": "2026-12-27T09:00:12Z",
+     "outlet_count": 1,
+     "sources": [
+      {
+       "outlet": "MacRumors",
+       "title": "What the Original iPhone Rumors Got Right and Wrong 20 Years Ago",
+       "url": "https://www.macrumors.com/2026/12/27/original-iphone-rumors-20-years-ago/",
+       "published": "2026-12-27T09:00:12Z",
+       "official": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Gaming",
+   "stories": [
+    {
+     "id": "63550ea20194",
+     "title": "Spike Chunsoft Threatens Legal Action Over Danganronpa 2x2 Leaks",
+     "summary": "Spike Chunsoft warned that it will take firm legal action against individuals leaking footage from Danganronpa 2x2 prior to release.",
+     "importance": 3,
+     "label": "CONFIRMED",
+     "category": "Gaming",
+     "published": "2026-12-26T18:29:55Z",
+     "outlet_count": 2,
+     "sources": [
+      {
+       "outlet": "PC Gamer",
+       "title": "Spike Chunsoft says it will take 'firm action' against leaked Danganrona 2x2 footage and 'pursue further legal action' in the most serious cases",
+       "url": "https://www.pcgamer.com/games/visual-novel/spike-chunsoft-says-it-will-take-firm-action-against-leaked-danganrona-2x2-footage-and-pursue-further-legal-action-in-the-most-serious-cases/",
+       "published": "2026-12-26T18:29:55Z",
+       "official": false
+      },
+      {
+       "outlet": "Kotaku",
+       "title": "Spike Chunsoft Breaks Silence On Danganronpa 2×2 Leaks: ‘We Will Pursue Further Legal Action’",
+       "url": "https://kotaku.com/spike-chunsoft-breaks-silence-on-danganronpa-2x2-leaks-we-will-pursue-further-legal-action-2001013676",
+       "published": "2026-12-26T17:00:56Z",
+       "official": false
+      }
+     ]
+    },
+    {
+     "id": "3aad464dd2ff",
+     "title": "Roblox Pays $75 Million to Settle Texas Child Safety Lawsuit",
+     "summary": "Roblox agreed to a $75 million settlement and platform improvements to resolve a child safety lawsuit brought by the Texas Attorney General's office.",
+     "importance": 4,
+     "label": "CONFIRMED",
+     "category": "Gaming",
+     "published": "2026-12-26T18:16:13Z",
+     "outlet_count": 2,
+     "sources": [
+      {
+       "outlet": "The Hill",
+       "title": "Texas secures $75 million settlement from Roblox in child safety lawsuit",
+       "url": "https://thehill.com/policy/technology/6302717-texas-secures-75-million-settlement-from-roblox-in-child-safety-lawsuit/",
+       "published": "2026-12-26T18:16:13Z",
+       "official": false
+      },
+      {
+       "outlet": "Kotaku",
+       "title": "Roblox Pays $75 Million To Settle ‘Pixel Predator’ Lawsuit As The Backlash Over Child Safety Intensifies",
+       "url": "https://kotaku.com/roblox-pays-75-million-to-settle-pixel-predator-lawsuit-as-the-backlash-over-child-safety-intensifies-2001013671",
+       "published": "2026-12-26T16:01:32Z",
+       "official": false
+      }
+     ]
+    },
+    {
+     "id": "c0a150b808e6",
+     "title": "Marvel Rivals Switch 2 Accessory Pack Spotted in Retail Stores",
+     "summary": "Retail listings suggest a Switch 2 version of the free-to-play multiplayer game Marvel Rivals may be moving closer to an official reveal.",
+     "importance": 2,
+     "label": "RUMOR-UNVERIFIED",
+     "category": "Gaming",
+     "published": "2026-12-27T07:00:00Z",
+     "outlet_count": 1,
+     "sources": [
+      {
+       "outlet": "Nintendo Life",
+       "title": "Marvel Rivals Switch 2 Accessory Pack Supposedly Spotted In Stores",
+       "url": "https://www.nintendolife.com/news/2026/12/marvel-rivals-switch-2-accessory-pack-supposedly-spotted-in-stores",
+       "published": "2026-12-27T07:00:00Z",
+       "official": false
+      }
+     ]
+    },
+    {
+     "id": "ec7717cab2e3",
+     "title": "Zelda Producer Eiji Aonuma Teases Switch 2 Hardware Potential",
+     "summary": "Producer Eiji Aonuma expressed confidence that Nintendo can extract even more performance and untapped potential out of the Switch 2 hardware.",
+     "importance": 2,
+     "label": "REPORTED",
+     "category": "Gaming",
+     "published": "2026-12-27T06:00:00Z",
+     "outlet_count": 1,
+     "sources": [
+      {
+       "outlet": "Nintendo Life",
+       "title": "Zelda Producer Eiji Aonuma Says Switch 2 \"Still Has A Lot Of Untapped Potential\"",
+       "url": "https://www.nintendolife.com/news/2026/12/zelda-producer-eiji-aonuma-says-switch-2-still-has-a-lot-of-untapped-potential",
+       "published": "2026-12-27T06:00:00Z",
+       "official": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "US",
+   "stories": [
+    {
+     "id": "f16c566fd323",
+     "title": "DOJ Seeks to Replace Federal Judge Overseeing Trump D.C. Lawsuit",
+     "summary": "The Justice Department filed a motion to remove a federal judge who has repeatedly questioned the administration's plans regarding federal properties and projects in Washington D.C.",
+     "importance": 4,
+     "label": "REPORTED",
+     "category": "US",
+     "published": "2026-12-27T01:54:14Z",
+     "outlet_count": 4,
+     "sources": [
+      {
+       "outlet": "NBC News",
+       "title": "DOJ asks for new judge in lawsuit over Trump’s D.C. pet projects",
+       "url": "https://www.nbcnews.com/politics/trump-administration/doj-asks-new-judge-lawsuit-trumps-dc-pet-projects-rcna616530",
+       "published": "2026-12-26T23:35:44Z",
+       "official": false
+      },
+      {
+       "outlet": "The Washington Post",
+       "title": "DOJ asks for new judge in legal dispute with D.C. over Trump’s projects",
+       "url": "https://www.washingtonpost.com/politics/2026/12/26/doj-asks-new-judge-legal-dispute-with-dc-over-trumps-projects/",
+       "published": "2026-12-26T21:00:01Z",
+       "official": false
+      },
+      {
+       "outlet": "The Daily Beast",
+       "title": "Trump’s DOJ Moves to Sideline Judge Scrutinizing His Pet Projects",
+       "url": "https://www.thedailybeast.com/donald-trumps-doj-moves-to-sideline-judge-scrutinizing-his-pet-projects",
+       "published": "2026-12-27T01:54:14Z",
+       "official": false
+      }
+     ]
+    },
+    {
+     "id": "27cc32d43211",
+     "title": "Four Killed in Florida Apartment Stabbing",
+     "summary": "Four individuals, including three children, were found stabbed to death in a Florida apartment, while a suspect was hospitalized with self-inflicted injuries.",
+     "importance": 4,
+     "label": "REPORTED",
+     "category": "US",
+     "published": "2026-12-27T09:02:17Z",
+     "outlet_count": 3,
+     "sources": [
+      {
+       "outlet": "The Guardian",
+       "title": "Three children are among four killed in stabbing at apartment in Florida",
+       "url": "https://www.theguardian.com/us-news/2026/dec/26/florida-stabbing-deaths-three-children",
+       "published": "2026-12-27T00:11:41Z",
+       "official": false
+      },
+      {
+       "outlet": "ABC News",
+       "title": "Four killed, including three children, in stabbing in Florida apartment",
+       "url": "https://abcnews.com/US/wireStory/killed-including-children-stabbing-florida-apartment-139188590",
+       "published": "2026-12-26T22:10:19Z",
+       "official": false
+      },
+      {
+       "outlet": "Newsweek",
+       "title": "Woman and Three Children Stabbed to Death in Florida Apartment",
+       "url": "https://www.newsweek.com/woman-and-three-children-stabbed-to-death-in-florida-apartment-12876552",
+       "published": "2026-12-27T09:02:17Z",
+       "official": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "World",
+   "stories": [
+    {
+     "id": "283b2eb5d4d3",
+     "title": "Houthi Missile Strike Kills Two and Injures Dozens in Riyadh",
+     "summary": "A ballistic missile attack on the Saudi capital of Riyadh killed two women and wounded two dozen people amid escalating cross-border conflict.",
+     "importance": 4,
+     "label": "REPORTED",
+     "category": "World",
+     "published": "2026-12-27T07:09:09Z",
+     "outlet_count": 3,
+     "sources": [
+      {
+       "outlet": "Bloomberg",
+       "title": "Houthi Missile Attack Kills Two People, Injures Dozens in Riyadh",
+       "url": "https://www.bloomberg.com/news/articles/2026-12-27/houthi-missile-attack-kills-two-people-injures-dozens-in-riyadh",
+       "published": "2026-12-27T07:09:09Z",
+       "official": false
+      },
+      {
+       "outlet": "Deutsche Welle (Germany)",
+       "title": "2 women killed in Riyadh as Yemen fighting escalates",
+       "url": "https://www.dw.com/en/2-women-killed-in-riyadh-as-yemen-fighting-escalates/a-80298718?maca=en-rss-en-all-1573-rdf",
+       "published": "2026-12-26T17:20:00Z",
+       "official": false
+      },
+      {
+       "outlet": "CNA (Singapore)",
+       "title": "Two women killed in Riyadh by shrapnel from intercepted Houthi missile",
+       "url": "https://www.channelnewsasia.com/world/two-women-killed-riyadh-houthi-missile-6737761",
+       "published": "2026-12-26T18:17:35Z",
+       "official": false
+      }
+     ]
+    },
+    {
+     "id": "1ae3b4aa2c83",
+     "title": "Ousted Bangladeshi PM Sheikh Hasina Faces Arrest Upon Return",
+     "summary": "Bangladesh prosecutors warned that ousted former Prime Minister Sheikh Hasina will face immediate arrest upon her planned return to the country.",
+     "importance": 4,
+     "label": "REPORTED",
+     "category": "World",
+     "published": "2026-12-27T07:42:23Z",
+     "outlet_count": 3,
+     "sources": [
+      {
+       "outlet": "The Hindu",
+       "title": "Sheikh Hasina to be ‘arrested immediately’ if she returns: Bangladesh chief prosecutor",
+       "url": "https://www.thehindu.com/news/international/bangladesh-tightens-border-security-amid-tensions-over-hasinas-planned-return/article71861318.ece",
+       "published": "2026-12-27T07:03:22Z",
+       "official": false,
+       "also": [
+        {
+         "title": "Sheikh Hasina to arrive in Kolkata on December 27, day ahead of planned return to Bangladesh",
+         "url": "https://www.thehindu.com/news/national/sheikh-hasina-to-arrive-in-kolkata-bangladesh-return-security-updates/article71861428.ece",
+         "published": "2026-12-27T07:42:23Z"
+        }
+       ]
+      },
+      {
+       "outlet": "The Guardian",
+       "title": "Bangladesh’s ousted PM Sheikh Hasina faces ‘immediate’ arrest if she returns Monday, prosecutor warns",
+       "url": "https://www.theguardian.com/world/2026/dec/27/bangladesh-sheikh-hasina-return-immediate-arrest-prosecutor",
+       "published": "2026-12-27T07:15:17Z",
+       "official": false
+      },
+      {
+       "outlet": "Al Jazeera",
+       "title": "Why Sheikh Hasina wants to return to Bangladesh despite a death sentence",
+       "url": "https://www.aljazeera.com/news/2026/12/27/why-sheikh-hasina-wants-to-return-to-bangladesh-despite-a-death-sentence?traffic_source=rss",
+       "published": "2026-12-27T07:17:03Z",
+       "official": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Europe",
+   "stories": [
+    {
+     "id": "4e01b3404fcd",
+     "title": "Serbians Cast Votes in Presidential Election Following Factory Blasts",
+     "summary": "Citizens in Serbia headed to the polls for a presidential election overshadowed by a recent deadly explosion at an explosives factory.",
+     "importance": 3,
+     "label": "REPORTED",
+     "category": "Europe",
+     "published": "2026-12-27T10:36:35Z",
+     "outlet_count": 8,
+     "sources": [
+      {
+       "outlet": "The Hindu",
+       "title": "Serbia votes in presidential election in the wake of deadly factory blasts",
+       "url": "https://www.thehindu.com/news/international/serbia-votes-in-presidential-election-in-the-wake-of-deadly-factory-blasts/article71861466.ece",
+       "published": "2026-12-27T07:44:54Z",
+       "official": false
+      },
+      {
+       "outlet": "France 24",
+       "title": "Polls open for Serbian presidential vote in wake of deadly factory blast",
+       "url": "https://www.france24.com/en/europe/20261227-polls-open-in-serbian-presidential-vote-after-deadly-factory-blasts-overshadow-campaign",
+       "published": "2026-12-27T07:54:49Z",
+       "official": false,
+       "also": [
+        {
+         "title": "Serbia to hold presidential election",
+         "url": "https://www.france24.com/en/serbia-to-hold-presidential-election",
+         "published": "2026-12-26T17:00:48Z"
+        }
+       ]
+      },
+      {
+       "outlet": "RTÉ News (Ireland)",
+       "title": "Serbians go to the polls for presidential election",
+       "url": "https://www.rte.ie/news/2026/1227/1604089-serba-presidential-vote/",
+       "published": "2026-12-27T03:09:05Z",
+       "official": false
+      },
+      {
+       "outlet": "CNA (Singapore)",
+       "title": "Serbia votes for president in shadow of deadly factory blast",
+       "url": "https://www.channelnewsasia.com/world/serbia-votes-president-in-shadow-deadly-factory-blast-6738146",
+       "published": "2026-12-27T06:58:56Z",
+       "official": false
+      },
+      {
+       "outlet": "NPR News",
+       "title": "Serbia votes in presidential election in the wake of deadly factory blasts",
+       "url": "https://www.npr.org/2026/12/27/nx-s1-6093184/serbia-presidential-election-factory-blasts",
+       "published": "2026-12-27T07:31:29Z",
+       "official": false
+      },
+      {
+       "outlet": "RFI (France)",
+       "title": "Serbians vote in presidential election overshadowed by a deadly factory blast",
+       "url": "https://www.rfi.fr/en/international/20261227-serbians-vote-in-presidential-election-overshadowed-by-a-deadly-factory-blast",
+       "published": "2026-12-27T08:53:02Z",
+       "official": false
+      },
+      {
+       "outlet": "Deutsche Welle (Germany)",
+       "title": "Serbia votes for president in shadow of factory blasts",
+       "url": "https://www.dw.com/en/serbia-votes-for-president-in-shadow-of-factory-blasts/a-80299723?maca=en-rss-en-all-1573-rdf",
+       "published": "2026-12-27T09:46:00Z",
+       "official": false
+      },
+      {
+       "outlet": "Euronews",
+       "title": "Serbians head to the polls as voting gets underway in presidential election",
+       "url": "https://www.euronews.com/2026/12/27/serbians-head-to-the-polls-as-voting-gets-underway-in-presidential-election",
+       "published": "2026-12-27T10:36:35Z",
+       "official": false
+      }
+     ]
+    },
+    {
+     "id": "bd0c62cf9103",
+     "title": "Zelenskyy Warns of Massive Russian Strikes Ahead of New Year Ceasefire",
+     "summary": "Ukrainian President Volodymyr Zelenskyy stated that intelligence reports indicate Russia is preparing a large-scale attack prior to scheduled holiday ceasefires.",
+     "importance": 4,
+     "label": "REPORTED",
+     "category": "Europe",
+     "published": "2026-12-26T23:28:25Z",
+     "outlet_count": 3,
+     "sources": [
+      {
+       "outlet": "CNA (Singapore)",
+       "title": "Zelenskyy warns of Russia strikes before New Year as thousands without heating in Kyiv",
+       "url": "https://www.channelnewsasia.com/world/zelenksyy-warn-russia-strike-new-year-6737736",
+       "published": "2026-12-26T17:40:57Z",
+       "official": false
+      },
+      {
+       "outlet": "Yahoo News",
+       "title": "Zelensky warns of massive Russian strike before New Year's as thousands lose heat",
+       "url": "https://www.yahoo.com/news/world/articles/ukraine-russia-report-violations-christmas-104642149.html",
+       "published": "2026-12-26T15:24:19Z",
+       "official": false
+      },
+      {
+       "outlet": "The Kyiv Independent (Ukraine)",
+       "title": "Russia preparing 'massive' strikes on Ukraine ahead of New Year's ceasefire, Zelensky says",
+       "url": "https://kyivindependent.com/russia-preparing-massive-strikes-on-ukraine-ahead-of-new-years-ceasefire-zelensky-says/",
+       "published": "2026-12-26T23:28:25Z",
+       "official": false
+      }
+     ]
+    },
+    {
+     "id": "8d4133ea3a65",
+     "title": "Nine Dead in Crush at Tiakola Concert in Cameroon",
+     "summary": "A deadly stampede outside a stadium in Cameroon prior to a concert by rapper Tiakola left at least nine people dead.",
+     "importance": 3,
+     "label": "REPORTED",
+     "category": "Europe",
+     "published": "2026-12-27T10:34:55Z",
+     "outlet_count": 7,
+     "sources": [
+      {
+       "outlet": "BBC News",
+       "title": "Nine people killed in crush at Cameroon stadium before Tiakola concert",
+       "url": "https://www.bbc.co.uk/news/articles/cv5yye85lrrro?at_medium=RSS&at_campaign=rss",
+       "published": "2026-12-27T07:26:19Z",
+       "official": false
+      },
+      {
+       "outlet": "RFI (France)",
+       "title": "Nine women killed in crowd crush before French rapper's show in Cameroon",
+       "url": "https://www.rfi.fr/en/africa/20261227-nine-women-killed-in-crowd-crush-before-french-rapper-s-show-in-cameroon",
+       "published": "2026-12-27T04:02:05Z",
+       "official": false
+      },
+      {
+       "outlet": "The Straits Times",
+       "title": "Nine women killed in crowd crush before French rapper’s show in Cameroon",
+       "url": "https://www.straitstimes.com/world/nine-women-killed-in-crowd-crush-before-french-rappers-show-in-cameroon",
+       "published": "2026-12-27T05:03:00Z",
+       "official": false
+      },
+      {
+       "outlet": "ORF News (Austria)",
+       "title": "Report: Fatalities in stampede ahead of concert in Cameroon",
+       "url": "https://orf.at/stories/3452110/",
+       "published": "2026-12-27T06:40:05Z",
+       "translated_from": "de",
+       "original_title": "Bericht: Tote bei Massenpanik vor Konzert in Kamerun",
+       "official": false
+      },
+      {
+       "outlet": "Le Monde (France)",
+       "title": "In Cameroon, a stampede before a Tiakola concert leaves at least nine dead",
+       "url": "https://www.lemonde.fr/afrique/article/2026/12/27/au-cameroun-une-bousculade-avant-un-concert-de-tiakola-provoque-la-mort-d-au-moins-neuf-personnes_6825862_3212.html",
+       "published": "2026-12-27T09:42:49Z",
+       "translated_from": "fr",
+       "original_title": "Au Cameroun, une bousculade avant un concert de Tiakola provoque la mort d’au moins neuf personnes",
+       "official": false
+      },
+      {
+       "outlet": "Der Spiegel (Germany)",
+       "title": "Cameroon: Deaths in stampede ahead of rapper Tiakola's concert",
+       "url": "https://www.spiegel.de/ausland/kamerun-tote-bei-massenpanik-vor-konzert-von-rapper-tiakola-a-3401610e-a110-4623-b002-8fd42a4ce748#ref=rss",
+       "published": "2026-12-27T10:20:00Z",
+       "translated_from": "de",
+       "original_title": "Kamerun: Tote bei Massenpanik vor Konzert von Rapper Tiakola",
+       "official": false
+      },
+      {
+       "outlet": "Corriere della Sera (Italy)",
+       "title": "Deadly crush at rapper Tiakola's concert in Cameroon, at least 9 dead",
+       "url": "https://video.corriere.it/esteri/calca-mortale-al-concerto-del-rapper-tiakola-in-camerun-almeno-9-i-morti/5f1c1b2c-2537-4fbe-9765-8c471db11xlk",
+       "published": "2026-12-27T10:34:55Z",
+       "translated_from": "it",
+       "original_title": "Calca mortale al concerto del rapper Tiakola in Camerun, almeno 9 i morti",
+       "official": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Japan",
+   "stories": [
+    {
+     "id": "095b117822fc",
+     "title": "Fire in Hokkaido Leaves Three Dead and Several Missing",
+     "summary": "A residential fire in Iwanai Town, Hokkaido, burned down multiple buildings, leaving three dead and several individuals unaccounted for.",
+     "importance": 3,
+     "label": "REPORTED",
+     "category": "Japan",
+     "published": "2026-12-27T10:53:54Z",
+     "outlet_count": 5,
+     "sources": [
+      {
+       "outlet": "Mainichi Shimbun (Japanese)",
+       "title": "Hokkaido Iwanai town fire burns down 5 buildings; body count reaches 3 with 2 people unreachable",
+       "url": "https://mainichi.jp/articles/20261227/k00/00m/040/195000c",
+       "published": "2026-12-27T10:53:54Z",
+       "translated_from": "ja",
+       "original_title": "北海道・岩内町5棟全焼火災 遺体は3人に 2人と連絡取れず",
+       "official": false
+      },
+      {
+       "outlet": "The Hindu",
+       "title": "Fire in a town in Japan’s Hokkaido leaves two dead, three missing",
+       "url": "https://www.thehindu.com/news/international/fire-in-a-town-in-japans-hokkaido-leaves-two-dead-three-missing/article71861387.ece",
+       "published": "2026-12-27T06:14:17Z",
+       "official": false
+      },
+      {
+       "outlet": "NHK News (Japanese)",
+       "title": "Fire in Hokkaido leaves 5 people unreachable; 3 bodies found in ruins in Iwanai Town",
+       "url": "https://news.web.nhk/newsweb/na/nd-20261227de98430",
+       "published": "2026-12-27T10:18:00Z",
+       "translated_from": "ja",
+       "original_title": "北海道で火事 5人と連絡取れず 焼け跡から3人遺体 岩内町",
+       "official": false
+      },
+      {
+       "outlet": "Asahi Shimbun (Japanese)",
+       "title": "Hokkaido newspaper agency fire: 4 bodies found, total of 6 buildings burned",
+       "url": "http://www.asahi.com/articles/ASVDW0J2FVDWUTIL001M.html?ref=rss",
+       "published": "2026-12-27T10:40:14Z",
+       "translated_from": "ja",
+       "original_title": "北海道の新聞販売所が火災、4人の遺体発見 計6棟が焼ける",
+       "official": false
+      },
+      {
+       "outlet": "South China Morning Post",
+       "title": "Fire in Japan’s Hokkaido leaves 3 dead, others missing",
+       "url": "https://www.scmp.com/news/asia/east-asia/article/3379454/fire-japans-hokkaido-leaves-3-dead-others-missing",
+       "published": "2026-12-27T10:48:12Z",
+       "official": false
+      }
+     ]
+    },
+    {
+     "id": "1537d234b7c2",
+     "title": "Japan Automakers to Roll Out AI-Powered Hands-Free Driving Systems",
+     "summary": "Japanese automakers announced plans to introduce advanced AI driving assistance systems that will permit hands-free operation on regular public roads.",
+     "importance": 3,
+     "label": "REPORTED",
+     "category": "Japan",
+     "published": "2026-12-27T05:10:00Z",
+     "outlet_count": 1,
+     "sources": [
+      {
+       "outlet": "The Japan Times",
+       "title": "Japan automakers to roll out AI-powered driving systems",
+       "url": "https://www.japantimes.co.jp/business/2026/12/27/companies/japan-carmakers-ai-driving-systems/",
+       "published": "2026-12-27T05:10:00Z",
+       "official": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Korea",
+   "stories": [
+    {
+     "id": "22f7d03672c9",
+     "title": "Thousands of South Korean Students Protest Chief Justice Impeachment",
+     "summary": "Over 2,000 middle and high school students braved subzero temperatures to protest the political impeachment of Supreme Court Chief Justice Jo Hee-de.",
+     "importance": 4,
+     "label": "REPORTED",
+     "category": "Korea",
+     "published": "2026-12-27T11:00:52Z",
+     "outlet_count": 6,
+     "sources": [
+      {
+       "outlet": "NHK News (Japanese)",
+       "title": "Over 2,000 middle and high school students protest in South Korea against passage of Supreme Court Chief Justice impeachment motion",
+       "url": "https://news.web.nhk/newsweb/na/nd-20261227de98616",
+       "published": "2026-12-27T09:43:00Z",
+       "translated_from": "ja",
+       "original_title": "韓国で中高生2000人以上がデモ 最高裁長官弾劾議案可決に抗議",
+       "official": false
+      },
+      {
+       "outlet": "Yonhap News",
+       "title": "Over 2,000 middle and high school students march against chief justice's impeachment",
+       "url": "https://en.yna.co.kr/view/AEN20261227000752315",
+       "published": "2026-12-27T08:54:38Z",
+       "official": false,
+       "also": [
+        {
+         "title": "Over 2,000 middle and high school students march against chief justice's impeachment",
+         "url": "https://en.yna.co.kr/view/AEN20261227000751315",
+         "published": "2026-12-27T06:02:46Z"
+        },
+        {
+         "title": "Student opposition to chief justice's impeachment spreads to 22 universities; secondary school students to march",
+         "url": "https://en.yna.co.kr/view/AEN20261227000700315",
+         "published": "2026-12-27T01:42:16Z"
+        }
+       ]
+      },
+      {
+       "outlet": "KBS World",
+       "title": "Universities Opposing Jo Impeachment Reach 22",
+       "url": "https://world.kbs.co.kr/service/news_view.htm?lang=e&Seq_Code=206407",
+       "published": "2026-12-27T03:36:44Z",
+       "official": false
+      },
+      {
+       "outlet": "The Korea Herald",
+       "title": "In school uniforms, Korean teens demand to be heard",
+       "url": "https://www.koreaherald.com/article/10980926",
+       "published": "2026-12-27T05:48:50Z",
+       "official": false
+      },
+      {
+       "outlet": "Mainichi Shimbun (Japanese)",
+       "title": "\"Protect judicial independence\": Middle and high school students hold large-scale protest against impeachment of South Korea's Supreme Court Chief Justice",
+       "url": "https://mainichi.jp/articles/20261227/k00/00m/030/170000c",
+       "published": "2026-12-27T10:18:46Z",
+       "translated_from": "ja",
+       "original_title": "「司法の独立守れ」 韓国の大法院長弾劾で中高生が大規模デモ",
+       "official": false
+      },
+      {
+       "outlet": "The Korea Times",
+       "title": "Student opposition to chief justice's impeachment spreads to 22 universities",
+       "url": "https://www.koreatimes.co.kr/southkorea/politics/20261227/student-opposition-to-chief-justices-impeachment-spreads-to-22-universities-secondary-school-students-to-march?utm_source=rss",
+       "published": "2026-12-27T11:00:52Z",
+       "official": false,
+       "also": [
+        {
+         "title": "[COVER STORY] 2,100 teens brave cold to rally against chief justice impeachment",
+         "url": "https://www.koreatimes.co.kr/southkorea/society/20261227/cover-story-2100-teens-brave-cold-to-rally-against-chief-justice-impeachment?utm_source=rss",
+         "published": "2026-12-27T11:00:52Z"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "26516b3cb439",
+     "title": "South Korean President Calls for Nuclear Submarine Construction by 2030s",
+     "summary": "President Lee Jae Myung urged the rapid development and construction of nuclear-powered submarines with a target completion date in the mid-2030s.",
+     "importance": 4,
+     "label": "REPORTED",
+     "category": "Korea",
+     "published": "2026-12-27T10:39:58Z",
+     "outlet_count": 1,
+     "sources": [
+      {
+       "outlet": "The Korea Herald",
+       "title": "Lee urges construction of nuclear submarines by mid-2030s",
+       "url": "https://www.koreaherald.com/article/10981000",
+       "published": "2026-12-27T10:39:58Z",
+       "official": false
+      }
+     ]
+    },
+    {
+     "id": "1539ffba2063",
+     "title": "Seoul Issues Emergency Snow Alert Amid Cold Snap",
+     "summary": "Seoul activated Level 1 snow response measures as heavy snowfall and freezing temperatures blanketed the capital region.",
+     "importance": 3,
+     "label": "REPORTED",
+     "category": "Korea",
+     "published": "2026-12-27T10:51:43Z",
+     "outlet_count": 3,
+     "sources": [
+      {
+       "outlet": "Yonhap News",
+       "title": "Snow blankets Seoul as cold snap grips capital",
+       "url": "https://en.yna.co.kr/view/AEN20261227002300320",
+       "published": "2026-12-27T10:51:43Z",
+       "official": false
+      },
+      {
+       "outlet": "KBS World",
+       "title": "Seoul on Emergency Alert Ahead of Forecast Snowfall",
+       "url": "https://world.kbs.co.kr/service/news_view.htm?lang=e&Seq_Code=206411",
+       "published": "2026-12-27T05:29:23Z",
+       "official": false
+      },
+      {
+       "outlet": "The Korea Herald",
+       "title": "Brace for an icy Monday",
+       "url": "https://www.koreaherald.com/article/10981001",
+       "published": "2026-12-27T10:42:48Z",
+       "official": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Deals",
+   "stories": [
+    {
+     "id": "00efdc110c43",
+     "title": "OtterBox 20W USB-C Wall Charger and Cable Set",
+     "summary": "Get an OtterBox 20W USB-C wall charger bundled with a 1-meter cable for $9.99 on Woot.",
+     "importance": 2,
+     "label": "DEAL",
+     "category": "Deals",
+     "published": "2026-12-27T06:08:32Z",
+     "outlet_count": 1,
+     "sources": [
+      {
+       "outlet": "Wario64",
+       "title": "OtterBox 20W USB-C Wall Charger & OtterBox USB-C 1-Meter Cable is $9.99 on Woot",
+       "url": "https://buff.ly/LcrCVzI",
+       "published": "2026-12-27T06:08:32Z",
+       "official": false
+      }
+     ]
+    },
+    {
+     "id": "9af3e0aa73b6",
+     "title": "Targus USB-C Universal DV4K Docking Station",
+     "summary": "Woot has refurbished Targus USB-C DV4K Docking Stations available starting at $39.99.",
+     "importance": 2,
+     "label": "DEAL",
+     "category": "Deals",
+     "published": "2026-12-27T06:03:35Z",
+     "outlet_count": 1,
+     "sources": [
+      {
+       "outlet": "Wario64",
+       "title": "Targus USB C Docking Station Universal DV4K is $39.99/$49.99 on Woot (refurbished)",
+       "url": "https://buff.ly/NiwF0Yf",
+       "published": "2026-12-27T06:03:35Z",
+       "official": false
+      }
+     ]
+    },
+    {
+     "id": "3095b0c537d5",
+     "title": "Amazon Basics 27-Inch 165Hz Gaming Monitor",
+     "summary": "Pick up an Amazon Basics 27-inch 1080p gaming monitor featuring a 165Hz refresh rate for $64.99 on Woot.",
+     "importance": 2,
+     "label": "DEAL",
+     "category": "Deals",
+     "published": "2026-12-27T06:01:47Z",
+     "outlet_count": 1,
+     "sources": [
+      {
+       "outlet": "Wario64",
+       "title": "Amazon Basics 27\" Gaming Monitor, FHD 1080P, 165Hz is $64.99 on Woot",
+       "url": "https://buff.ly/ecE5wnF",
+       "published": "2026-12-27T06:01:47Z",
+       "official": false
+      }
+     ]
+    },
+    {
+     "id": "b99c2d87ed36",
+     "title": "Call of Duty: Modern Warfare for PS5 and Xbox Series X",
+     "summary": "Best Buy is offering Call of Duty: Modern Warfare for $44.99 as part of its Deal of the Day.",
+     "importance": 2,
+     "label": "DEAL",
+     "category": "Deals",
+     "published": "2026-12-27T06:01:14Z",
+     "outlet_count": 1,
+     "sources": [
+      {
+       "outlet": "Wario64",
+       "title": "Call of Duty: Modern Warfare 4 (PS5/XSX) is $44.99 on Best Buy DOTD",
+       "url": "https://buff.ly/J8hSD2Y",
+       "published": "2026-12-27T06:01:14Z",
+       "official": false
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "date": "2026-12-27",
+ "generated_at": "2026-12-27T11:00:52Z",
+ "timezone": "America/New_York",
+ "window_hours": 26,
+ "mode": "ai",
+ "model": "gemini-3.5-flash-lite",
+ "stats": {
+  "items": 811,
+  "clusters": 694,
+  "feeds_ok": 173,
+  "feeds_failed": 3
+ },
+ "feed_health": [
+  {
+   "key": "metaai",
+   "title": "Meta AI (mirror)",
+   "status": "stale",
+   "detail": "no new items since 2026-07-27 (unofficial mirror; it may have broken)"
+  },
+  {
+   "key": "san",
+   "title": "Straight Arrow News",
+   "status": "error",
+   "detail": "ValueError: not a feed: the site answered with a web page (often a bot check)"
+  },
+  {
+   "key": "politico",
+   "title": "Politico Europe",
+   "status": "error",
+   "detail": "HTTPError: 403 Client Error: Forbidden for url: https://www.politico.eu/feed/"
+  },
+  {
+   "key": "helsinkitimes",
+   "title": "Helsinki Times (Finland)",
+   "status": "error",
+   "detail": "HTTPError: 403 Client Error: Forbidden for url: https://www.helsinkitimes.com/?format=feed&type=rss"
+  }
+ ]
+}
