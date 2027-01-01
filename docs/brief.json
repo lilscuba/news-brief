@@ -1,456 +1,344 @@
 {
  "version": 1,
- "headline": "The year closes with major US-China trade bans, tensions over AI model distillation between Anthropic and SpaceX, and a fragile New Year truce in Ukraine.",
+ "headline": "The new year begins with escalating US trade actions against Canada and China, major AI security scrutiny for Anthropic and OpenAI, and xAI's Grok 5 launch.",
  "top": [
   {
-   "id": "07bac6b79bb3",
-   "title": "Trump Signs Bill Banning Chinese Vehicle Sales in US for 15 Years",
-   "summary": "President Trump signed legislation prohibiting the sale of Chinese-made automobiles in the United States until at least 2042. The sweeping measure effectively cuts the world's largest auto exporter out of the American automotive market for the next 15 years.",
+   "id": "f409c5965f7a",
+   "title": "US Imposes 15-Year Ban on Connected Vehicles and Automotive AI From China and Adversaries",
+   "summary": "President Donald Trump signed legislation prohibiting the import, production, and sale of vehicles and automotive AI connected to China, Russia, Iran, and North Korea for at least 15 years. Beijing condemned the measure and vowed to enact countermeasures in response.",
    "importance": 5,
-   "label": "REPORTED",
-   "category": "US",
-   "published": "2026-12-31T10:33:41Z",
-   "outlet_count": 17,
+   "label": "CONFIRMED",
+   "category": "Tech",
+   "published": "2027-01-01T07:38:34Z",
+   "outlet_count": 4,
    "sources": [
     {
-     "outlet": "BBC News",
-     "title": "Trump signs legislation to ban Chinese cars from US market",
-     "url": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss",
-     "published": "2026-12-31T07:20:23Z",
+     "outlet": "Associated Press via Techmeme",
+     "title": "Trump signs a bill banning imports, production, and sales of cars and automotive tech like AI tied to China, Russia, Iran, or North Korea, for at least 15 years",
+     "url": "https://apnews.com/article/trump-chinese-car-ban-bill-c5a9fdb08871ad61013e6ed2a78d191d",
+     "published": "2027-01-01T06:55:04Z",
      "official": false
     },
     {
-     "outlet": "The Verge",
-     "title": "Trump signs ban on prediction market gambling involving war and death",
-     "url": "https://www.theverge.com/news/1063637/death-bets-prediction-market-law",
-     "published": "2026-12-30T18:25:25Z",
-     "official": false
-    },
-    {
-     "outlet": "Axios",
-     "title": "Trump signs ban on war and death bets on prediction markets",
-     "url": "https://www.axios.com/2026/12/30/trump-prediction-markets-war-death-bets-ban",
-     "published": "2026-12-30T20:34:38Z",
+     "outlet": "The Hindu",
+     "title": "China vows countermeasures over U.S. law banning Chinese cars",
+     "url": "https://www.thehindu.com/news/international/china-vows-countermeasures-over-us-law-banning-chinese-cars/article71879122.ece",
+     "published": "2027-01-01T05:45:38Z",
      "official": false
     },
     {
      "outlet": "Yahoo News",
-     "title": "Trump signs law to keep Chinese cars out of U.S. market",
-     "url": "https://finance.yahoo.com/economy/policy/articles/trump-signs-chinese-car-ban-040150133.html",
-     "published": "2026-12-31T04:01:50Z",
-     "official": false,
-     "also": [
-      {
-       "title": "U.S. enacts 1st major law on prediction market bets, banning those tied to war and death",
-       "url": "https://finance.yahoo.com/markets/article/us-enacts-first-law-regulating-prediction-market-bets-banning-contracts-tied-to-war-terrorism-203922227.html",
-       "published": "2026-12-30T20:39:22Z"
-      }
-     ]
-    },
-    {
-     "outlet": "Washington Examiner",
-     "title": "Trump signs bill banning prediction market bets on deaths and wars",
-     "url": "https://www.washingtonexaminer.com/news/white-house/4848353/trump-signs-ban-death-bets-prediction-markets/",
-     "published": "2026-12-30T23:14:56Z",
+     "title": "Beijing vows 'countermeasures' after U.S. bans Chinese car sales",
+     "url": "https://www.yahoo.com/news/us/articles/beijing-vows-countermeasures-us-bans-054226144.html",
+     "published": "2027-01-01T06:12:37Z",
      "official": false
     },
     {
-     "outlet": "CNA (Singapore)",
-     "title": "Trump signs legislation to ban Chinese cars through at least 2042",
-     "url": "https://www.channelnewsasia.com/world/trump-signs-legislation-ban-chinese-cars-least-2042-6744106",
-     "published": "2026-12-31T03:13:00Z",
-     "official": false
-    },
-    {
-     "outlet": "Bloomberg",
-     "title": "Trump Signs Chinese Car Ban Bill in Fresh Risk to Trade Ties",
-     "url": "https://www.bloomberg.com/news/articles/2026-12-31/trump-signs-chinese-car-ban-bill-in-fresh-threat-to-trade-ties",
-     "published": "2026-12-31T04:01:50Z",
-     "official": false
-    },
-    {
-     "outlet": "Engadget",
-     "title": "Trump signs Death Bets Act banning prediction market wagers on wars and death",
-     "url": "https://www.engadget.com/2360764/trump-signs-death-bets-act/",
-     "published": "2026-12-31T05:06:20Z",
-     "official": false
-    },
-    {
-     "outlet": "The Japan Times",
-     "title": "Trump signs legislation to ban Chinese cars through at least 2042",
-     "url": "https://www.japantimes.co.jp/business/2026/12/31/trump-ban-chinese-cars-2042/",
-     "published": "2026-12-31T06:37:00Z",
-     "official": false
-    },
-    {
-     "outlet": "RTÉ News (Ireland)",
-     "title": "US President bans Chinese cars for 15 years",
-     "url": "https://www.rte.ie/news/us/2026/1231/1604379-trump-legislation-chinese-cars/",
-     "published": "2026-12-31T07:09:59Z",
-     "official": false
-    },
-    {
-     "outlet": "Deutsche Welle (Germany)",
-     "title": "US: Trump signs bill banning Chinese cars until 2042",
-     "url": "https://www.dw.com/en/us-trump-signs-bill-banning-chinese-cars-until-2042/a-80324155?maca=en-rss-en-all-1573-rdf",
-     "published": "2026-12-31T08:22:00Z",
-     "official": false
-    },
-    {
-     "outlet": "El País (Spain)",
-     "title": "Trump Closes US Market to Chinese Cars Until at Least 2042",
-     "url": "https://elpais.com/economia/2026-12-31/trump-cierra-el-mercado-estadounidense-a-los-coches-chinos-al-menos-hasta-2042.html",
-     "published": "2026-12-31T08:47:18Z",
-     "translated_from": "es",
-     "original_title": "Trump cierra el mercado estadounidense a los coches chinos al menos hasta 2042",
-     "official": false
-    },
-    {
-     "outlet": "TheJournal.ie (Ireland)",
-     "title": "Trump bans sale of Chinese cars in US for 15 years",
-     "url": "https://www.thejournal.ie/trump-bans-chinese-cars-7271862-Dec2026/",
-     "published": "2026-12-31T09:36:16Z",
-     "official": false
-    },
-    {
-     "outlet": "Tagesschau (Germany)",
-     "title": "Trump puts import ban on Chinese cars into effect",
-     "url": "https://www.tagesschau.de/ausland/asien/china-usa-automobile-100.html",
-     "published": "2026-12-31T09:39:06Z",
-     "translated_from": "de",
-     "original_title": "Trump setzt Importverbot für chinesische Autos in Kraft",
-     "official": false
-    },
-    {
-     "outlet": "The Hindu",
-     "title": "Trump signs bill banning Chinese car sales in U.S. for 15 years",
-     "url": "https://www.thehindu.com/news/international/trump-signs-bill-banning-chinese-car-sales-in-us-for-15-years/article71875976.ece",
-     "published": "2026-12-31T09:45:03Z",
-     "official": false
-    },
-    {
-     "outlet": "The Guardian",
-     "title": "Trump signs bill banning Chinese car sales in US until at least 2042",
-     "url": "https://www.theguardian.com/world/2026/dec/31/us-bans-chinese-car-sales-until-at-least-2042-trump-signs-bill",
-     "published": "2026-12-31T10:27:05Z",
-     "official": false
-    },
-    {
-     "outlet": "New York Times",
-     "title": "Trump Signs Bill Banning Chinese Cars From the U.S. for Next 15 Years",
-     "url": "https://www.nytimes.com/2026/12/31/us/politics/trump-us-chinese-cars-ban.html",
-     "published": "2026-12-31T10:33:41Z",
+     "outlet": "NK News (North Korea)",
+     "title": "US bans imports of North Korean vehicles under law targeting China",
+     "url": "https://www.nknews.org/2027/01/us-bans-imports-of-north-korean-vehicles-under-law-targeting-china/",
+     "published": "2027-01-01T07:38:34Z",
      "official": false
     }
    ]
   },
   {
-   "id": "f24ee27f952d",
-   "title": "Anthropic Cut SpaceX Access Over Allegations of Distilling Claude to Train Grok",
-   "summary": "Anthropic reportedly suspended SpaceX's API access after discovering engineers were using Claude outputs to train Grok through model distillation. Elon Musk disputed the characterization and stated the issue has since been resolved with positive relations maintained.",
-   "importance": 5,
-   "label": "REPORTED",
-   "category": "AI",
-   "published": "2026-12-31T00:05:56Z",
-   "outlet_count": 5,
-   "sources": [
-    {
-     "outlet": "Engadget",
-     "title": "SpaceX reportedly used Anthropic's AI models to train Grok",
-     "url": "https://www.engadget.com/2360256/spacex-reportedly-used-anthropics-ai-models-to-train-grok/",
-     "published": "2026-12-30T18:56:55Z",
-     "official": false
-    },
-    {
-     "outlet": "The Decoder",
-     "title": "Elon Musk's SpaceXSI reportedly trained Grok on Claude's answers",
-     "url": "https://the-decoder.com/elon-musks-spacexsi-reportedly-trained-grok-on-claudes-answers/",
-     "published": "2026-12-30T17:35:15Z",
-     "official": false
-    },
-    {
-     "outlet": "HN",
-     "title": "SpaceX used Anthropic AI to train Grok",
-     "url": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html",
-     "published": "2026-12-30T18:09:34Z",
-     "official": false
-    },
-    {
-     "outlet": "Semafor",
-     "title": "SpaceX accused of training AI model on Anthropic's Claude",
-     "url": "https://www.semafor.com/article/12/30/2026/spacex-accused-training-ai-model-on-anthropics-claude",
-     "published": "2026-12-30T22:32:01Z",
-     "official": false
-    },
-    {
-     "outlet": "The Hill",
-     "title": "Musk says SpaceX-Anthropic dispute resolved after cutoff",
-     "url": "https://thehill.com/business/6309133-musk-says-spacex-anthropic-dispute-resolved-after-cut-off/",
-     "published": "2026-12-31T00:05:56Z",
-     "official": false
-    }
-   ]
-  },
-  {
-   "id": "42fdad5f4a68",
-   "title": "Russia and Ukraine Exchange 700 POWs During Two-Day New Year Truce",
-   "summary": "Kyiv and Moscow completed the fourth stage of a major prisoner swap, returning 350 service members each under a temporary holiday ceasefire. Both sides traded accusations of truce violations while completing the exchange facilitated through Belarus.",
+   "id": "280a9acc4a99",
+   "title": "Trump Escalates Trade Dispute by Raising Tariffs on Canadian Vehicles to 35 Percent",
+   "summary": "The Trump administration has increased tariffs on Canadian automobiles and auto parts to 35 percent, marking a sharp escalation in North American trade tensions. Ottawa denounced the move as a breach of existing trade agreements and warned of reciprocal consequences.",
    "importance": 5,
    "label": "REPORTED",
    "category": "Europe",
-   "published": "2026-12-31T10:52:35Z",
-   "outlet_count": 15,
+   "published": "2027-01-01T10:29:00Z",
+   "outlet_count": 11,
    "sources": [
     {
      "outlet": "CBS News",
-     "title": "Ukraine, Russia swap prisoners as New Year's ceasefire takes hold",
-     "url": "https://www.cbsnews.com/news/ukraine-russia-war-ceasefire-new-year-prisoner-exchange/",
-     "published": "2026-12-31T10:47:31Z",
-     "official": false,
-     "also": [
-      {
-       "title": "Ukraine, Russia begin New Year ceasefire after deadly strikes",
-       "url": "https://www.cbsnews.com/news/ukraine-russia-prisoner-of-war-exchange-deadly-strikes-ahead-of-truce/",
-       "published": "2026-12-31T00:56:20Z"
-      }
-     ]
-    },
-    {
-     "outlet": "France 24",
-     "title": "Live: Russia accuses Ukraine of more than 420 truce violations as both countries swap POWs",
-     "url": "https://www.france24.com/en/europe/20261231-live-new-year-s-ceasefire-between-ukraine-and-russia-begins-as-us-monitors",
-     "published": "2026-12-31T06:31:38Z",
-     "official": false,
-     "also": [
-      {
-       "title": "Russia and Ukraine swap 350 POWs each ahead of brief New Year ceasefire",
-       "url": "https://www.france24.com/en/europe/20261230-russia-and-ukraine-swap-350-pows-each-ahead-brief-new-year-ceasefire",
-       "published": "2026-12-30T14:12:25Z"
-      }
-     ]
-    },
-    {
-     "outlet": "Fox News",
-     "title": "Trump speaks with Putin as Russia and Ukraine begin massive New Year prisoner swap",
-     "url": "https://www.foxnews.com/politics/trump-speaks-putin-russia-ukraine-massive-new-year-prisoner-swap",
-     "published": "2026-12-30T17:30:37Z",
+     "title": "Trump raises U.S. tariffs on Canadian cars and auto parts to 35%",
+     "url": "https://www.cbsnews.com/news/trump-canada-auto-steel-tariffs-jan-1/",
+     "published": "2027-01-01T02:35:31Z",
      "official": false
     },
     {
-     "outlet": "Meduza (Russia)",
-     "title": "Russia and Ukraine complete final stage of largest prisoner exchange of the war, swapping 350 troops each on New Year’s Eve",
-     "url": "https://meduza.io/en/news/2026/12/31/russia-and-ukraine-complete-final-stage-of-largest-prisoner-exchange-of-the-war-swapping-350-troops-each-on-new-year-s-eve",
-     "published": "2026-12-31T10:52:35Z",
-     "official": false,
-     "also": [
-      {
-       "title": "New Year’s ceasefire between Russia and Ukraine takes effect",
-       "url": "https://meduza.io/en/news/2026/12/31/new-year-s-ceasefire-between-russia-and-ukraine-takes-effect",
-       "published": "2026-12-30T21:43:56Z"
-      }
-     ]
-    },
-    {
-     "outlet": "PBS NewsHour",
-     "title": "News Wrap: Ukraine and Russia swap prisoners ahead of 2nd holiday ceasefire",
-     "url": "https://www.pbs.org/newshour/show/news-wrap-ukraine-and-russia-swap-prisoners-ahead-of-2nd-holiday-ceasefire",
-     "published": "2026-12-30T23:40:09Z",
-     "official": false
-    },
-    {
-     "outlet": "Sky News",
-     "title": "New Year ceasefire between Russia and Ukraine takes effect",
-     "url": "https://news.sky.com/story/new-year-ceasefire-between-russia-and-ukraine-takes-effect-after-two-sides-exchange-prisoners-of-war-13628815",
-     "published": "2026-12-31T02:02:00Z",
-     "official": false
-    },
-    {
-     "outlet": "BBC News",
-     "title": "New year ceasefire between Russia and Ukraine appears to be holding",
-     "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
-     "published": "2026-12-31T06:49:42Z",
-     "official": false
-    },
-    {
-     "outlet": "The Copenhagen Post (Denmark)",
-     "title": "New Year begins with Ukraine-Russia ceasefire",
-     "url": "https://cphpost.dk/2026-12-31/global/new-year-begins-with-ukraine-russia-ceasefire/",
-     "published": "2026-12-31T07:24:29Z",
-     "official": false
-    },
-    {
-     "outlet": "The Hindu",
-     "title": "Russia, Ukraine enter 2-day New Year ceasefire, set to swap more prisoners",
-     "url": "https://www.thehindu.com/news/international/russia-ukraine-new-year-ceasefire/article71875093.ece",
-     "published": "2026-12-31T08:29:55Z",
+     "outlet": "NBC News",
+     "title": "Trump announces 35% tariff on Canadian cars and auto parts",
+     "url": "https://www.nbcnews.com/video/trump-announces-35-tariff-on-canadian-cars-and-auto-parts-276155461768",
+     "published": "2026-12-31T22:21:36Z",
      "official": false
     },
     {
      "outlet": "NPR News",
-     "title": "Russia and Ukraine enter 2-day New Year ceasefire, set to swap more prisoners",
-     "url": "https://www.npr.org/2026/12/31/g-s1-161835/russia-ukraine-ceasefire",
-     "published": "2026-12-31T09:56:52Z",
+     "title": "The U.S. raises tariffs on vehicles and auto parts from Canada to 35%",
+     "url": "https://www.npr.org/2026/12/31/nx-s1-6069851/us-canada-auto-tariffs-35-percent",
+     "published": "2026-12-31T22:50:49Z",
      "official": false
     },
     {
-     "outlet": "Le Monde (France)",
-     "title": "LIVE, war in Ukraine: Russia accuses Kyiv of violating the New Year truce with several hundred drone and artillery attacks",
-     "url": "https://www.lemonde.fr/international/live/2026/12/31/en-direct-guerre-en-ukraine-la-russie-accuse-kiev-d-avoir-viole-la-treve-du-nouvel-an-avec-plusieurs-centaines-d-attaques-de-drones-et-d-artillerie_6825724_3210.html",
-     "published": "2026-12-31T10:18:40Z",
-     "translated_from": "fr",
-     "original_title": "EN DIRECT, guerre en Ukraine : la Russie accuse Kiev d’avoir violé la trêve du Nouvel An avec plusieurs centaines d’attaques de drones et d’artillerie",
+     "outlet": "The Japan Times",
+     "title": "U.S. raises tariff on Canadian autos, intensifying trade war",
+     "url": "https://www.japantimes.co.jp/business/2027/01/01/economy/us-raises-tariff-canadian-cars/",
+     "published": "2026-12-31T23:43:00Z",
      "official": false
     },
     {
-     "outlet": "Ukrainska Pravda (Ukraine)",
-     "title": "Fourth stage of major prisoner exchange: another 350 Ukrainian defenders return home",
-     "url": "https://www.pravda.com.ua/eng/news/2026/12/31/8070223/",
-     "published": "2026-12-31T10:22:00Z",
+     "outlet": "RTÉ News (Ireland)",
+     "title": "US to further raise tariffs on Canadian vehicles to 35%",
+     "url": "https://www.rte.ie/news/2027/0101/1604444-canadian-vehicles/",
+     "published": "2027-01-01T00:58:54Z",
      "official": false
     },
     {
-     "outlet": "The Kyiv Independent (Ukraine)",
-     "title": "Ukraine returns 350 POWs from Russian captivity in 2nd stage of New Year's exchange",
-     "url": "https://kyivindependent.com/ukraine-returns-350-pows-from-russian-captivity-in-2nd-stage-of-new-years-exchange/",
-     "published": "2026-12-31T10:27:42Z",
+     "outlet": "KBS World",
+     "title": "Trump Hikes Tariffs on Canadian Cars, Auto Parts to 35%",
+     "url": "https://world.kbs.co.kr/service/news_view.htm?lang=e&Seq_Code=206494",
+     "published": "2027-01-01T03:58:37Z",
      "official": false
     },
     {
-     "outlet": "franceinfo (France)",
-     "title": "Russia says it again exchanged 350 prisoners of war with Ukraine from each side",
-     "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/la-russie-dit-avoir-de-nouveau-echange-avec-l-ukraine-350-prisonniers-de-guerre-de-chaque-camp_8351165.html#xtor=RSS-3-[lestitres]",
-     "published": "2026-12-31T10:32:36Z",
-     "translated_from": "fr",
-     "original_title": "La Russie dit avoir de nouveau échangé avec l'Ukraine 350 prisonniers de guerre de chaque camp",
+     "outlet": "BBC News",
+     "title": "Trump raises US auto tariffs on Canada in trade war escalation",
+     "url": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
+     "published": "2027-01-01T04:10:27Z",
      "official": false
     },
     {
-     "outlet": "The Straits Times",
-     "title": "Russia accuses Ukraine of violating New Year truce as 700 POWs are exchanged",
-     "url": "https://www.straitstimes.com/world/europe/russia-accuses-ukraine-of-violating-new-year-truce-as-700-pows-are-exchanged",
-     "published": "2026-12-31T10:37:55Z",
-     "official": false
-    }
-   ]
-  },
-  {
-   "id": "836cb32594e4",
-   "title": "US Agencies Warn Legacy Encryption Protocols Are Vulnerable to AI-Assisted Attacks",
-   "summary": "Five US intelligence and cybersecurity agencies, including the NSA, CISA, and NIST, issued guidance warning that DSA, deprecated Diffie-Hellman groups, and elliptic curve algorithms like P-256 and Ed25519 are at heightened risk from AI-driven discovery methods. Officials urged organizations to accelerate migration toward post-quantum cryptography standards.",
-   "importance": 4,
-   "label": "REPORTED",
-   "category": "Tech",
-   "published": "2026-12-31T10:42:58Z",
-   "outlet_count": 4,
-   "sources": [
-    {
-     "outlet": "Reuters via Techmeme",
-     "title": "The NSA names cryptographic algorithms vulnerable to AI-assisted discoveries, including P-256-based ones and Ed25519, and urges a faster shift to PQC standards",
-     "url": "https://www.reuters.com/business/finance/after-weeks-speculation-nsa-identifies-vulnerable-cryptographic-algorithms-2026-12-30/",
-     "published": "2026-12-30T22:30:00Z",
+     "outlet": "Sky News",
+     "title": "Trump reignites trade war by raising tariffs on Canadian cars and auto parts",
+     "url": "https://news.sky.com/story/donald-trump-reignites-trade-war-by-raising-tariffs-on-canadian-cars-and-auto-parts-13629038",
+     "published": "2027-01-01T07:28:00Z",
      "official": false
     },
-    {
-     "outlet": "Hacker News (100+ points)",
-     "title": "Cryptographic Algorithm Transitions",
-     "url": "https://csrc.nist.gov/projects/crypto-transitions",
-     "published": "2026-12-30T22:47:32Z",
-     "official": false
-    },
-    {
-     "outlet": "FCW via Techmeme",
-     "title": "US agencies call DSA, deprecated Diffie-Hellman groups, and pairing-based cryptography the most vulnerable to AI labs' findings and urge immediate mitigation",
-     "url": "https://www.nextgov.com/cybersecurity/2026/12/us-officials-detail-cryptography-most-risk-recent-ai-labs-discoveries/418028/",
-     "published": "2026-12-31T00:35:02Z",
-     "official": false
-    },
-    {
-     "outlet": "The Decoder",
-     "title": "Washington's latest encryption warning names the algorithms companies should replace first",
-     "url": "https://the-decoder.com/washingtons-latest-encryption-warning-names-the-algorithms-companies-should-replace-first/",
-     "published": "2026-12-31T09:55:57Z",
-     "official": false
-    },
-    {
-     "outlet": "Engadget",
-     "title": "US lists which cybersecurity standards are most at risk from AI cracking",
-     "url": "https://www.engadget.com/2360813/us-lists-cybersecurity-standards-ai-risk/",
-     "published": "2026-12-31T10:42:58Z",
-     "official": false
-    }
-   ]
-  },
-  {
-   "id": "81de6a99029b",
-   "title": "Oil Surges as US Weighs Strikes on Iran While Tehran Warns It Is Ready for War",
-   "summary": "Crude oil prices spiked following reports that the Trump administration is considering resuming major military strikes against Iran. Iranian Foreign Minister Abbas Araghchi responded that Tehran is prepared for any conflict and warned that renewed US strikes would destabilize the entire region.",
-   "importance": 4,
-   "label": "REPORTED",
-   "category": "World",
-   "published": "2026-12-31T10:52:19Z",
-   "outlet_count": 8,
-   "sources": [
     {
      "outlet": "TheJournal.ie (Ireland)",
-     "title": "Trump reportedly considering new strikes against Iran",
-     "url": "https://www.thejournal.ie/trump-considering-iran-strikes-7271816-Dec2026/",
-     "published": "2026-12-31T07:31:50Z",
-     "official": false
-    },
-    {
-     "outlet": "New York Times",
-     "title": "Iran ‘Ready for War,’ Foreign Minister Says, as U.S. Considers Strikes",
-     "url": "https://www.nytimes.com/2026/12/31/world/middleeast/iran-reaction-united-states-strikes.html",
-     "published": "2026-12-31T10:23:26Z",
-     "official": false,
-     "also": [
-      {
-       "title": "Trump Weighs New Round of Major Strikes Against Iran",
-       "url": "https://www.nytimes.com/2026/12/30/us/politics/trump-iran-strikes.html",
-       "published": "2026-12-31T03:13:00Z"
-      }
-     ]
-    },
-    {
-     "outlet": "The Hill",
-     "title": "Trump weighing resumption of major military strikes on Iran: Report",
-     "url": "https://thehill.com/homenews/administration/6309246-trump-weighing-iran-strikes/",
-     "published": "2026-12-31T03:36:32Z",
-     "official": false
-    },
-    {
-     "outlet": "Al Jazeera",
-     "title": "Oil prices spike after reports Trump considering new strikes on Iran",
-     "url": "https://www.aljazeera.com/economy/2026/12/31/oil-prices-spike-after-reports-trump-considering-new-strikes-on-iran?traffic_source=rss",
-     "published": "2026-12-31T08:39:21Z",
-     "official": false
-    },
-    {
-     "outlet": "New York Post",
-     "title": "Iran says new US attack would threaten whole region",
-     "url": "https://nypost.com/2026/12/31/world-news/iran-says-new-us-attack-would-threaten-whole-region/",
-     "published": "2026-12-31T09:06:19Z",
-     "official": false
-    },
-    {
-     "outlet": "Euronews",
-     "title": "Trump reportedly considering fresh wave of military strikes on Iran, US media say",
-     "url": "https://www.euronews.com/2026/12/31/trump-reportedly-considering-fresh-wave-of-military-strikes-on-iran-us-media-say",
-     "published": "2026-12-31T09:38:04Z",
+     "title": "Trump hikes tariffs on Canadian vehicles and parts to 35% in trade war escalation",
+     "url": "https://www.thejournal.ie/trump-hikes-tariffs-canada-vehicles-auto-parts-trade-war-7272261-Jan2027/",
+     "published": "2027-01-01T08:28:29Z",
      "official": false
     },
     {
      "outlet": "Deutsche Welle (Germany)",
-     "title": "Iran 'loaded, locked' against any renewed US strikes: foreign minister",
-     "url": "https://www.dw.com/en/iran-loaded-locked-against-any-renewed-us-strikes-foreign-minister/a-80324554?maca=en-rss-en-all-1573-rdf",
-     "published": "2026-12-31T10:23:00Z",
+     "title": "US raises tariffs on Canadian vehicles, auto parts",
+     "url": "https://www.dw.com/en/us-raises-tariffs-on-canadian-vehicles-auto-parts/a-80329986?maca=en-rss-en-all-1573-rdf",
+     "published": "2027-01-01T08:37:00Z",
      "official": false
     },
     {
-     "outlet": "CNA (Singapore)",
-     "title": "Iran says new US attack would threaten the whole region",
-     "url": "https://www.channelnewsasia.com/world/iran-says-new-us-attack-would-threaten-whole-region-6744566",
-     "published": "2026-12-31T10:52:19Z",
+     "outlet": "Der Spiegel (Germany)",
+     "title": "USA: Donald Trump raises tariffs on cars to 35 percent",
+     "url": "https://www.spiegel.de/ausland/usa-donald-trump-erhoeht-zoelle-auf-autos-auf-35-prozent-kanada-spricht-von-wortbruch-a-9c0d52e9-ecc8-40f6-9f8e-1bb029ddfcef#ref=rss",
+     "published": "2027-01-01T10:29:00Z",
+     "translated_from": "de",
+     "original_title": "USA: Donald Trump erhöht Zölle auf Autos auf 35 Prozent",
+     "official": false
+    }
+   ]
+  },
+  {
+   "id": "3c9b54ac0118",
+   "title": "SpaceX and xAI Launch Grok 5 Beta Targeting Complex Coding and Engineering",
+   "summary": "Grok 5 has rolled out in beta to Ultra tier subscribers and invited developers, with API access offered at a 50 percent preview discount. Early benchmark evaluations place the model among top frontier systems, trailing Claude Opus 5.6 and GPT-6.3 Astra while outperforming Gemini 4 Neon.",
+   "importance": 4,
+   "label": "CONFIRMED",
+   "category": "AI",
+   "published": "2026-12-31T21:40:01Z",
+   "outlet_count": 3,
+   "sources": [
+    {
+     "outlet": "9to5Mac",
+     "title": "SpaceX launches Grok 5 beta, here’s who can try it now",
+     "url": "https://9to5mac.com/2026/12/31/grok-5-beta-access/",
+     "published": "2026-12-31T20:58:52Z",
+     "official": false
+    },
+    {
+     "outlet": "Hacker News (100+ points)",
+     "title": "Grok 5",
+     "url": "https://spacexsi.com/news/grok-5",
+     "published": "2026-12-31T20:43:39Z",
+     "official": false
+    },
+    {
+     "outlet": "Artificial Analysis via Techmeme",
+     "title": "Artificial Analysis says Grok 5 ranks fourth on its Intelligence Index, behind Claude Opus 5.6, Fable 5.2, and GPT-6.3 Astra, and just ahead of Gemini 4 Neon",
+     "url": "https://artificialanalysis.ai/articles/grok-5",
+     "published": "2026-12-31T21:40:01Z",
+     "official": false
+    }
+   ]
+  },
+  {
+   "id": "0af64e4236a6",
+   "title": "Russia-Ukraine New Year Truce Marred by Thousands of Violations Despite Major POW Swap",
+   "summary": "A 48-hour holiday ceasefire facilitated the mutual release of 700 prisoners of war between Russia and Ukraine. However, Ukrainian officials reported thousands of Russian truce breaches that killed at least six civilians across the country.",
+   "importance": 4,
+   "label": "REPORTED",
+   "category": "Europe",
+   "published": "2027-01-01T10:23:13Z",
+   "outlet_count": 13,
+   "sources": [
+    {
+     "outlet": "PBS NewsHour",
+     "title": "Russia and Ukraine enter 48-hour New Year's ceasefire, swap hundreds more prisoners",
+     "url": "https://www.pbs.org/newshour/world/russia-and-ukraine-enter-48-hour-new-years-ceasefire-swap-hundreds-more-prisoners",
+     "published": "2027-01-01T00:22:07Z",
+     "official": false
+    },
+    {
+     "outlet": "CBC News",
+     "title": "Russia and Ukraine enter 2-day New Year's ceasefire, swap hundreds more prisoners",
+     "url": "https://www.cbc.ca/news/world/russia-ukraine-war-new-year-ceasefire-prisoner-swap-9.7477906?cmp=rss",
+     "published": "2026-12-31T12:35:42Z",
+     "official": false
+    },
+    {
+     "outlet": "BBC News",
+     "title": "Russia and Ukraine exchange more prisoners as new year ceasefire holds despite claims of violations",
+     "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
+     "published": "2026-12-31T20:15:31Z",
+     "official": false
+    },
+    {
+     "outlet": "France 24",
+     "title": "Live: Russia and Ukraine mark New Year as truce appears to hold",
+     "url": "https://www.france24.com/en/europe/20270101-live-russia-and-ukraine-mark-new-year-as-truce-appears-to-hold",
+     "published": "2027-01-01T06:10:28Z",
+     "official": false,
+     "also": [
+      {
+       "title": "Russia and Ukraine swap hundreds more prisoners on first day of New Year ceasefire",
+       "url": "https://www.france24.com/en/europe/20261231-russia-and-ukraine-swap-hundreds-more-prisoners-on-first-day-of-new-year-ceasefire",
+       "published": "2026-12-31T21:51:20Z"
+      }
+     ]
+    },
+    {
+     "outlet": "The Japan Times",
+     "title": "Russia and Ukraine mark the New Year after trading accusations of breaking truce",
+     "url": "https://www.japantimes.co.jp/news/2027/01/01/world/russia-ukraine-new-year-truce/",
+     "published": "2027-01-01T01:01:00Z",
+     "official": false
+    },
+    {
+     "outlet": "Ukrainska Pravda (Ukraine)",
+     "title": "Russia violates New Year ceasefire over 5,700 times, killing 6 civilians and injuring 15",
+     "url": "https://www.pravda.com.ua/eng/news/2027/01/01/8070315/",
+     "published": "2027-01-01T06:07:00Z",
+     "official": false
+    },
+    {
+     "outlet": "The Straits Times",
+     "title": "Russia kills six in violation of ceasefire, Ukraine says",
+     "url": "https://www.straitstimes.com/world/europe/russia-kills-six-in-violation-of-ceasefire-ukraine-says",
+     "published": "2027-01-01T07:50:13Z",
+     "official": false
+    },
+    {
+     "outlet": "SRF News (Switzerland)",
+     "title": "War in Ukraine – Ukraine Reports Multiple Deaths Despite New Year's Truce",
+     "url": "https://www.srf.ch/news/international/ukraine/krieg-in-der-ukraine-ukraine-meldet-mehrere-tote-trotz-neujahrs-waffenruhe",
+     "published": "2027-01-01T08:11:34Z",
+     "translated_from": "de",
+     "original_title": "Krieg in der Ukraine – Ukraine meldet mehrere Tote – trotz Neujahrs-Waffenruhe",
+     "official": false
+    },
+    {
+     "outlet": "RTÉ News (Ireland)",
+     "title": "Russia-Ukraine New Year truce appears to hold",
+     "url": "https://www.rte.ie/news/2027/0101/1604451-ukraine-russia/",
+     "published": "2027-01-01T08:49:25Z",
+     "official": false
+    },
+    {
+     "outlet": "Euronews",
+     "title": "Russia and Ukraine exchange 700 prisoners of war in New Year truce",
+     "url": "https://www.euronews.com/video/2027/01/01/russia-and-ukraine-exchange-700-prisoners-of-war-in-new-year-truce",
+     "published": "2027-01-01T09:27:06Z",
+     "official": false
+    },
+    {
+     "outlet": "The Kyiv Independent (Ukraine)",
+     "title": "Moscow violates New Year ceasefire over 5,000 times as Russian attacks kill at least 6, injure 15 across Ukraine over past day",
+     "url": "https://kyivindependent.com/moscow-violates-new-year-ceasefire-over-5-000-times-as-russian-attacks-kill-at-least-6-injure-15-across-ukraine-over-past-day/",
+     "published": "2027-01-01T09:48:54Z",
+     "official": false
+    },
+    {
+     "outlet": "Le Monde (France)",
+     "title": "LIVE, war in Ukraine: Drone attacks and bombardments despite New Year truce established with Russia",
+     "url": "https://www.lemonde.fr/international/live/2027/01/01/en-direct-guerre-en-ukraine-des-attaques-de-drones-et-des-bombardements-malgre-la-treve-du-nouvel-an-instauree-avec-la-russie_6825724_3210.html",
+     "published": "2027-01-01T10:19:12Z",
+     "translated_from": "fr",
+     "original_title": "EN DIRECT, guerre en Ukraine : des attaques de drones et des bombardements malgré la trêve du Nouvel An instaurée avec la Russie",
+     "official": false
+    },
+    {
+     "outlet": "franceinfo (France)",
+     "title": "In Ukraine, at least six people killed during Moscow's violations of New Year truce, army denounces",
+     "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/au-moins-trois-personnes-tuees-lors-de-violations-par-moscou-de-la-treve-de-nouvel-an-selon-kiev_8352242.html#xtor=RSS-3-[lestitres]",
+     "published": "2027-01-01T10:23:13Z",
+     "translated_from": "fr",
+     "original_title": "En Ukraine, au moins six personnes ont été tuées lors de violations par Moscou de la trêve de Nouvel An, dénonce l'armée",
+     "official": false
+    }
+   ]
+  },
+  {
+   "id": "df3912e51710",
+   "title": "Anthropic Faces Multiple Privacy Inquiries and Class Action Over Claude Telemetry and Sift Vendor Leak",
+   "summary": "Anthropic engineering leadership apologized for two separate privacy disclosures, including a newly revealed breach involving fraud vendor Sift and unauthorized telemetry collection in Claude Desktop that prompted a consumer class action lawsuit. CEO Dario Amodei announced that security and defensive auditing will become the lab's primary priority in 2027.",
+   "importance": 4,
+   "label": "REPORTED",
+   "category": "AI",
+   "published": "2027-01-01T08:01:11Z",
+   "outlet_count": 6,
+   "sources": [
+    {
+     "outlet": "The Decoder",
+     "title": "Anthropic fends off hackers as CEO Dario Amodei pledges to make security its \"top priority\"",
+     "url": "https://the-decoder.com/anthropic-fends-off-hackers-as-ceo-dario-amodei-pledges-to-make-security-its-top-priority/",
+     "published": "2026-12-31T11:07:55Z",
+     "official": false,
+     "also": [
+      {
+       "title": "Anthropic discloses a second Claude data leak involving fraud detection vendor Sift",
+       "url": "https://the-decoder.com/anthropic-discloses-a-second-claude-data-leak-involving-fraud-detection-vendor-sift/",
+       "published": "2027-01-01T08:01:11Z"
+      }
+     ]
+    },
+    {
+     "outlet": "AppleInsider",
+     "title": "First Claude Desktop data stealer deletion opened the door for a second",
+     "url": "https://appleinsider.com/articles/26/12/31/first-claude-desktop-data-stealer-deletion-opened-the-door-for-a-second?utm_source=rss",
+     "published": "2026-12-31T15:25:58Z",
+     "official": false
+    },
+    {
+     "outlet": "HN",
+     "title": "Claude Sift Beacon Evidence",
+     "url": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
+     "published": "2026-12-31T16:22:24Z",
+     "official": false
+    },
+    {
+     "outlet": "CBC News",
+     "title": "Anthropic's New Year's resolution: Slow down AI if needed to stop hackers",
+     "url": "https://www.cbc.ca/news/business/anthropic-dario-amodei-9.7478194?cmp=rss",
+     "published": "2026-12-31T17:26:18Z",
+     "official": false
+    },
+    {
+     "outlet": "The Daily Caller",
+     "title": "Anthropic Slapped With Class Action Lawsuit After It Allegedly Installed Unauthorized Program On Users’ Computers",
+     "url": "https://dailycaller.com/2026/12/31/anthropic-class-action-lawsuit-desktop-privacy-claude-artificial-intelligence",
+     "published": "2026-12-31T19:50:44Z",
+     "official": false
+    },
+    {
+     "outlet": "@anthropicai via Techmeme",
+     "title": "Anthropic's Rahul Patil apologizes for \"two privacy incidents\" and lists privacy measures, including audits of vendors and Anthropic's data collection practices",
+     "url": "https://x.com/anthropicai/status/2138823724597948788",
+     "published": "2027-01-01T04:15:02Z",
      "official": false
     }
    ]
@@ -461,160 +349,122 @@
    "name": "AI",
    "stories": [
     {
-     "id": "c9157e914163",
-     "title": "Anthropic Under Fire Over Embedded Sift Tracker in Claude Apps",
-     "summary": "Security researchers discovered Claude desktop and mobile clients contained tracking code from fraud-prevention service Sift Science routed through Anthropic domains, prompting privacy complaints and a class action suit. Users were urged to update their client applications to remove the data collection telemetry.",
+     "id": "0b639b575a44",
+     "title": "OpenAI Desktop Application Found Transmitting Local Code Changes Despite Disabled Analytics",
+     "summary": "Security analysis revealed that the ChatGPT and Codex desktop applications continued uploading unredacted file modifications and git diffs to analytics infrastructure even when users opted out of telemetry. The uploads occurred automatically per conversation turn without clear disclosure.",
      "importance": 4,
      "label": "REPORTED",
      "category": "AI",
-     "published": "2026-12-31T10:45:01Z",
-     "outlet_count": 3,
+     "published": "2027-01-01T09:01:47Z",
+     "outlet_count": 2,
      "sources": [
       {
-       "outlet": "AppleInsider",
-       "title": "Update your Claude install to kill Anthropic's data theft",
-       "url": "https://appleinsider.com/articles/26/12/30/update-your-claude-install-to-kill-anthropics-data-theft?utm_source=rss",
-       "published": "2026-12-30T18:49:05Z",
+       "outlet": "The Decoder",
+       "title": "OpenAI's desktop app kept sending local code to its servers despite privacy opt-outs",
+       "url": "https://the-decoder.com/openais-desktop-app-kept-sending-local-code-to-its-servers-despite-privacy-opt-outs/",
+       "published": "2027-01-01T09:01:47Z",
        "official": false
       },
       {
        "outlet": "Hacker News (100+ points)",
-       "title": "Claude Sift Beacon Evidence",
-       "url": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
-       "published": "2026-12-31T08:50:46Z",
-       "official": false,
-       "also": [
-        {
-         "title": "Anthropic Claude Desktop Privacy Class Action Complaint",
-         "url": "https://www.hallattorneys.com/dockets/anthropic",
-         "published": "2026-12-31T05:56:02Z"
-        },
-        {
-         "title": "Request Your Claude Data",
-         "url": "https://declauding.org/",
-         "published": "2026-12-31T04:22:03Z"
-        },
-        {
-         "title": "Anthropic replaced the spyware Umber Finch with another: Glistening Summit",
-         "url": "https://www.reddit.com/r/Anthropic/comments/1yxbzbi/they_just_replaced_the_spyware_with_another/",
-         "published": "2026-12-31T01:14:32Z"
-        }
-       ]
-      },
-      {
-       "outlet": "@davidrbellamy via Techmeme",
-       "title": "Researcher says he found a third-party Sift Science fraud tracker installed by Claude under an Anthropic domain, sending plaintext titles of private chats, more",
-       "url": "https://x.com/davidrbellamy/status/2138458339247833340",
-       "published": "2026-12-31T10:45:01Z",
+       "title": "Codex Desktop sends raw Git diffs to analytics with analytics disabled",
+       "url": "https://github.com/openai/codex/issues/71902",
+       "published": "2027-01-01T07:21:10Z",
        "official": false
       }
      ]
     },
     {
-     "id": "4461e9b986dd",
-     "title": "Anthropic Repels Cyberattack Following Google AI Security Incident",
-     "summary": "Anthropic disclosed it successfully thwarted targeted intrusion attempts around the same time an attacker stole code from Google's AI systems. CEO Dario Amodei announced Anthropic is prioritizing infrastructure security for 2027 and shifting top capabilities talent to defensive operations.",
-     "importance": 4,
-     "label": "REPORTED",
+     "id": "bf02c6b498e6",
+     "title": "Major AI Labs Retain External Auditors Under White House Safety Accord",
+     "summary": "Signatories to the White House AI agreement, including OpenAI, Anthropic, and Meta, have hired independent auditing firms and staffed internal verification teams to review frontier deployment safety. The initiative aims to standardize risk assessments and third-party validation for foundation models.",
+     "importance": 3,
+     "label": "CONFIRMED",
      "category": "AI",
-     "published": "2026-12-31T08:58:53Z",
-     "outlet_count": 3,
+     "published": "2027-01-01T01:35:01Z",
+     "outlet_count": 2,
      "sources": [
       {
-       "outlet": "@darioamodei via Techmeme",
-       "title": "Dario Amodei says Anthropic is \"making security its top priority in the new year\" and supports legislation tying AI labs' R&D compute to security milestones",
-       "url": "https://x.com/darioamodei/status/2138418069097906601",
-       "published": "2026-12-31T02:35:01Z",
-       "official": false
-      },
-      {
-       "outlet": "The Hindu",
-       "title": "Anthropic saw unsuccessful hacking attempts around same time as Google AI breach, source says",
-       "url": "https://www.thehindu.com/sci-tech/technology/anthropic-saw-unsuccessful-hacking-attempts-around-same-time-as-google-ai-breach-person-says/article71875665.ece",
-       "published": "2026-12-31T08:06:12Z",
-       "official": false
-      },
-      {
-       "outlet": "Euronews",
-       "title": "Anthropic blocks attempted cyberattack following Google AI code theft",
-       "url": "https://www.euronews.com/2026/12/31/anthropic-blocks-attempted-cyberattack-following-google-ai-code-theft",
-       "published": "2026-12-31T08:58:53Z",
+       "outlet": "Semafor",
+       "title": "AI labs hire outside safety auditors under White House accord",
+       "url": "https://www.semafor.com/article/12/31/2026/ai-labs-hire-outside-safety-auditors-under-white-house-accord",
+       "published": "2026-12-31T22:19:49Z",
        "official": false
       }
      ]
     },
     {
-     "id": "124e8a9ddc1d",
-     "title": "Anthropic Restricts Zero Data Retention Policy for Claude Opus 5.6",
-     "summary": "Anthropic updated enterprise terms to retain Claude Opus 5.6 prompts and completions for 30 days by default, overriding standard Zero Data Retention agreements. The company stated the data buffer is necessary to monitor and protect against sophisticated jailbreak attempts.",
+     "id": "1796a374e8d6",
+     "title": "Apple Opposes OpenAI Extension Request in Legal Dispute Over Document Disclosures",
+     "summary": "Apple filed court documents contesting OpenAI's request for additional time to turn over discovery material in ongoing litigation. Apple argued that OpenAI is failing to perform previously agreed search obligations mandated by the judge.",
      "importance": 3,
      "label": "REPORTED",
      "category": "AI",
-     "published": "2026-12-30T11:21:33Z",
+     "published": "2026-12-31T20:27:31Z",
+     "outlet_count": 1,
+     "sources": [
+      {
+       "outlet": "9to5Mac",
+       "title": "Apple pushes back as OpenAI seeks more time to turn over documents",
+       "url": "https://9to5mac.com/2026/12/31/apple-pushes-back-as-openai-seeks-more-time-to-turn-over-documents/",
+       "published": "2026-12-31T20:27:31Z",
+       "official": false
+      }
+     ]
+    },
+    {
+     "id": "d281249b8abb",
+     "title": "Google Labs Pushes Small-Team Rapid Prototyping Strategy for Consumer AI Hits",
+     "summary": "An inside look into Google Labs details how the unit relies on agile engineering pods to quickly test experimental tools like Gemini Notebook, Flow, and assistant agent CC. Leadership is prioritizing rapid market tests over drawn-out development cycles to catch emerging user workflows.",
+     "importance": 2,
+     "label": "REPORTED",
+     "category": "AI",
+     "published": "2026-12-31T23:50:01Z",
+     "outlet_count": 1,
+     "sources": [
+      {
+       "outlet": "Bloomberg via Techmeme",
+       "title": "How Google Labs, the experimental unit behind Gemini Notebook, Flow, and household AI agent CC, uses small teams and quick pivots to seek its next AI hit",
+       "url": "https://www.bloomberg.com/news/articles/2026-12-29/google-labs-team-tries-to-turn-gemini-into-hit-ai-products?accessToken=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzb3VyY2UiOiJTdWJzY3JpYmVyR2lmdGVkQXJ0aWNsZSIsImlhdCI6MTc5ODYwMzkxNiwiZXhwIjoxNzk5MjA4NzE2LCJhcnRpY2xlSWQiOiJUUTk5Qk5UOTZPU0gwMCIsImJjb25uZWN0SWQiOiIwNEFGQkMxQkYyMTA0NUVEODg3MzQxQkQwQzIyNzRBMCJ9.s3AusnrytU9BcC_AMErN0dhde1NtAYwgB5TYiaJBJj0",
+       "published": "2026-12-31T23:50:01Z",
+       "official": false
+      }
+     ]
+    },
+    {
+     "id": "a30f5604b063",
+     "title": "Researchers Question Biological Validity of Automated Hypotheses Generated by Claude",
+     "summary": "Domain experts have raised doubts regarding a biology hypothesis produced under Anthropic's $100 million research grant initiative. Critics assert the model overlooked basic spatial and biological constraints, casting doubt on entirely unsupervised scientific discovery.",
+     "importance": 2,
+     "label": "REPORTED",
+     "category": "AI",
+     "published": "2026-12-31T13:31:12Z",
      "outlet_count": 1,
      "sources": [
       {
        "outlet": "The Decoder",
-       "title": "Anthropic limits Zero Data Retention for businesses using Claude Opus 5.6",
-       "url": "https://the-decoder.com/anthropic-limits-zero-data-retention-for-businesses-using-claude-opus-5-6/",
-       "published": "2026-12-30T11:21:33Z",
+       "title": "Claude made a biology problem more complicated than it needed to be, critics say",
+       "url": "https://the-decoder.com/claude-made-a-biology-problem-more-complicated-than-it-needed-to-be-critics-say/",
+       "published": "2026-12-31T13:31:12Z",
        "official": false
       }
      ]
     },
     {
-     "id": "31b9323df0ae",
-     "title": "Tech Giants and Startups Prepare Wave of AI Hardware for 2027",
-     "summary": "OpenAI, Apple, and consumer hardware startups are preparing dedicated AI-powered devices slated for unveilings beginning at CES 2027. The upcoming push aims to transition generative AI software assistants into physical, ambient consumer form factors.",
-     "importance": 3,
+     "id": "7aae03dd6078",
+     "title": "OpenAI Explores Automated Discovery Frameworks in Advanced Mathematics",
+     "summary": "OpenAI researchers are applying specialized agent reasoning workflows to long-standing conjectures in mathematics and computer science. Skeptics and mathematicians are evaluating whether these automated formulations constitute genuinely novel conceptual breakthroughs.",
+     "importance": 2,
      "label": "REPORTED",
      "category": "AI",
-     "published": "2026-12-31T07:35:01Z",
+     "published": "2027-01-01T07:30:01Z",
      "outlet_count": 1,
      "sources": [
       {
-       "outlet": "Financial Times via Techmeme",
-       "title": "OpenAI, Apple, and others are set to launch new AI-powered devices in 2027, with AI gadgets expected to feature prominently at CES 2027",
-       "url": "https://www.ft.com/content/49558a5c-5e99-41f9-9659-f0907cbcdb0f?accessToken=zwAAAaLK0uF5kc9JVYpcXplB-dOWWfCQfLzbDw.MEQCIDzPfXbNZ2techOYkG81LSsMj2m6CPhGgHOKuT793MZkAiAQAImFYclwIX1IiuChRY8WFGNjRgOIOCkJFKuVRFVZcQ&sharetype=gift&token=235bf89c-8a3a-462e-8bb7-da41d48acf31",
-       "published": "2026-12-31T07:35:01Z",
-       "official": false
-      }
-     ]
-    },
-    {
-     "id": "677072b70fbe",
-     "title": "Spotify Listeners for Top AI Artists Plunge 66% in Second Half of 2026",
-     "summary": "A streaming analytics report revealed the monthly audience for the 18 largest AI music creators dropped from 14.3 million in June to 4.9 million by late December. Listenership for AI-generated country music proved relatively resilient compared to other genres.",
-     "importance": 3,
-     "label": "REPORTED",
-     "category": "AI",
-     "published": "2026-12-31T06:45:01Z",
-     "outlet_count": 1,
-     "sources": [
-      {
-       "outlet": "Soulless via Techmeme",
-       "title": "Analysis: Spotify's top 18 AI artists had a 66% fall in total monthly listeners from 14.3M on June 29 to 4.9M on December 30; AI country acts held up better",
-       "url": "https://soullessmusic.com/articles/biggest-ai-artists-december-2026",
-       "published": "2026-12-31T06:45:01Z",
-       "official": false
-      }
-     ]
-    },
-    {
-     "id": "59df7425f41e",
-     "title": "Hedge Funds Face Toughest Year Since 2022 as AI Trading Momentum Slows",
-     "summary": "Institutional funds are closing out 2026 with their steepest losses in four years following an unwind of high-multiple artificial intelligence equity trades. Profit-taking and valuation questions in late 2026 hampered returns across major technology portfolios.",
-     "importance": 3,
-     "label": "REPORTED",
-     "category": "AI",
-     "published": "2026-12-31T06:30:00Z",
-     "outlet_count": 1,
-     "sources": [
-      {
-       "outlet": "Financial Times via Techmeme",
-       "title": "Hedge funds are on track for their worst year since the 2022 tech stock slump, after the AI trade began to unwind in the second half of 2026",
-       "url": "https://www.ft.com/content/90747535-c5b4-4a80-871f-792f4df55066?accessToken=zwAAAaLK16Q8kdOQdHU1xbRKgNOHH3kvTfVQZg.MEQCIDk-tyuZvvVsx_dUgEMMGepXei5iPxlI_8y-_trzQjKvAiB2eGquNgaYXANeCvWYs_Ng_8lB4seHdpq1YBK1qTAHRg&sharetype=gift&token=b358e486-2da8-4069-a3b0-47524225da53",
-       "published": "2026-12-31T06:30:00Z",
+       "outlet": "New York Times via Techmeme",
+       "title": "Many longtime skeptics now say AI can create new ideas, like \"tensor geometry\", which OpenAI's agents used to solve the Riemann hypothesis and other problems",
+       "url": "https://www.nytimes.com/2026/12/31/science/ai-new-ideas-revisited.html?unlocked_article_code=1.cFE.sxWO.6w4GGQEpfD34&smid=url-share",
+       "published": "2027-01-01T07:30:01Z",
        "official": false
       }
      ]
@@ -625,219 +475,226 @@
    "name": "Tech",
    "stories": [
     {
-     "id": "897d55917c86",
-     "title": "Federal Judge Upholds California Youth Social Media Protection Law",
-     "summary": "A US district judge rejected requests by Google, Meta, and TikTok to halt California's incoming regulation restricting algorithmic recommendation features for users under 16. The law goes into effect January 1 to curb addictive feed mechanics.",
+     "id": "cc0783c051bd",
+     "title": "Tesla Showcases Optimus Gen 3 Performing Autonomous Everyday Tasks",
+     "summary": "Tesla published footage of its Optimus Gen 3 humanoid robot sorting groceries, moving furniture, and playing soccer with another unit. The company stated the demonstrations were executed autonomously without human teleoperation.",
      "importance": 4,
-     "label": "REPORTED",
+     "label": "CONFIRMED",
      "category": "Tech",
-     "published": "2026-12-31T03:49:39Z",
+     "published": "2026-12-31T23:00:45Z",
      "outlet_count": 2,
      "sources": [
       {
-       "outlet": "RTÉ News (Ireland)",
-       "title": "US judge rejects bid to block youth social media law",
-       "url": "https://www.rte.ie/news/2026/1231/1604377-us-social-media-law/",
-       "published": "2026-12-31T03:49:39Z",
+       "outlet": "Forbes via Techmeme",
+       "title": "Tesla shows videos of Optimus Gen 3 humanoid robots playing soccer, moving a sofa, and sorting groceries, and says they ran autonomously, without teleoperation",
+       "url": "https://www.forbes.com/sites/johnkoetsier/2026/12/31/tesla-finally-shows-optimus-gen-3-soccer-sofas-and-sorting-groceries/",
+       "published": "2026-12-31T23:00:45Z",
        "official": false
       },
       {
-       "outlet": "Reuters via Techmeme",
-       "title": "A US federal judge rejects Google, Meta, and TikTok's bid to block a California law limiting addictive features for under-16s set to take effect on January 1",
-       "url": "https://www.reuters.com/world/judge-rejects-google-meta-tiktok-bid-block-california-youth-social-media-law-2026-12-30/",
-       "published": "2026-12-30T23:50:00Z",
+       "outlet": "Hacker News (100+ points)",
+       "title": "Optimus Gen 3 plays soccer [video]",
+       "url": "https://www.youtube.com/watch?v=QdqXwaX1sqg",
+       "published": "2026-12-31T19:00:02Z",
        "official": false
       }
      ]
     },
     {
-     "id": "e3385a37effb",
-     "title": "Coinbase Loses $87.5 Million in Christmas Day Solana Exploit",
-     "summary": "Coinbase revealed an attacker exploited an internal accounting flaw in how it validates and credits Solana deposits to drain $87.5 million of corporate funds. Customer funds were unaffected, and the exploit was patched following the incident.",
+     "id": "ecab6ceb4912",
+     "title": "Federal Court Rejects Tech Giants' Attempt to Block California Minor Protection Law",
+     "summary": "A federal judge denied preliminary injunction requests from Meta, Google, and TikTok challenging California legislation restricting addictive algorithmic features for users under 16. The ruling keeps strict state requirements on platform design on track for enforcement.",
      "importance": 4,
      "label": "REPORTED",
      "category": "Tech",
-     "published": "2026-12-30T23:30:01Z",
+     "published": "2026-12-31T23:34:00Z",
+     "outlet_count": 2,
+     "sources": [
+      {
+       "outlet": "The Wall Street Journal",
+       "title": "Meta, Google, TikTok Lose Bid to Block California’s Child Social-Media Law",
+       "url": "https://www.wsj.com/tech/meta-google-tiktok-lose-bid-to-block-californias-child-social-media-law-4b373edd?mod=rss_usnews",
+       "published": "2026-12-31T23:34:00Z",
+       "official": false
+      },
+      {
+       "outlet": "Engadget",
+       "title": "Google, Meta and TikTok fail to block California social media law intended to protect kids",
+       "url": "https://www.engadget.com/2360828/google-meta-and-tiktok-fail-to-block-california-social-media-law-intended-to-protect-kids/",
+       "published": "2026-12-31T11:38:47Z",
+       "official": false
+      }
+     ]
+    },
+    {
+     "id": "219885d07a30",
+     "title": "Meta Agrees to $150 Million Settlement With Texas Over Cambridge Analytica Scandal",
+     "summary": "Meta concluded a settlement with the state of Texas requiring $150 million paid over eight years to resolve privacy claims stemming from Cambridge Analytica data harvesting. The initial annual installment is due in January.",
+     "importance": 3,
+     "label": "REPORTED",
+     "category": "Tech",
+     "published": "2027-01-01T05:35:05Z",
      "outlet_count": 1,
      "sources": [
       {
-       "outlet": "CoinDesk via Techmeme",
-       "title": "Coinbase says an attacker stole ~$87.5M of its corporate funds on December 25 via a flaw in how it credits Solana deposits after testing the method for months",
-       "url": "https://www.coindesk.com/business/2026/12/30/coinbase-says-solana-deposit-bug-behind-usd87-5-million-hack-of-corporate-funds",
-       "published": "2026-12-30T23:30:01Z",
+       "outlet": "Bloomberg Law via Techmeme",
+       "title": "Meta agrees to pay Texas $150M over eight years to settle claims tied to the Cambridge Analytica privacy scandal, with the first annual payment due in January",
+       "url": "https://news.bloomberglaw.com/tech-and-telecom-law/meta-texas-reach-150-million-deal-in-cambridge-analytica-saga",
+       "published": "2027-01-01T05:35:05Z",
        "official": false
       }
      ]
     },
     {
-     "id": "87256dda9bd1",
-     "title": "Snap Agrees to Multimillion-Dollar Settlement Over Teen App Addiction",
-     "summary": "Snap settled lawsuits accusing Snapchat of fueling minor social media addiction, agreeing to pay up to $500 million and implement protective product changes. Adjustments include defaulting teen user messaging history to a seven-day retention limit.",
+     "id": "aaf0c4475106",
+     "title": "FCC Authorizes Nvidia-Backed Starcloud to Launch 88,000 Space Data Center Satellites",
+     "summary": "Federal regulators granted Starcloud approval to deploy an orbital constellation of up to 88,000 satellites for space-based computing operations. The authorization follows a similar massive constellation license awarded to SpaceX late last year.",
+     "importance": 3,
+     "label": "CONFIRMED",
+     "category": "Tech",
+     "published": "2026-12-31T20:10:01Z",
+     "outlet_count": 1,
+     "sources": [
+      {
+       "outlet": "Bloomberg via Techmeme",
+       "title": "The FCC authorizes Nvidia-backed Starcloud to deploy up to 88K satellites for orbital data centers, after approving up to 1M satellites for SpaceX in November",
+       "url": "https://www.bloomberg.com/news/articles/2026-12-31/nvidia-backed-startup-wins-fcc-approval-for-orbital-data-centers",
+       "published": "2026-12-31T20:10:01Z",
+       "official": false
+      }
+     ]
+    },
+    {
+     "id": "1715e6211151",
+     "title": "Cybersecurity Researchers Warn of Active Exploitation Attempts on Recent iOS Flaws",
+     "summary": "Security researchers observed threat actors racing to weaponize newly patched iOS vulnerabilities capable of intercepting web traffic. If successfully chained, the exploits could allow attackers to hijack session credentials without triggering multi-factor prompts.",
      "importance": 4,
      "label": "REPORTED",
      "category": "Tech",
-     "published": "2026-12-30T17:24:54Z",
-     "outlet_count": 2,
+     "published": "2027-01-01T06:30:00Z",
+     "outlet_count": 1,
      "sources": [
       {
-       "outlet": "Engadget",
-       "title": "Snap has agreed to pay $350 million to settle suit involving underage social media addiction",
-       "url": "https://www.engadget.com/2360127/snap-has-agreed-to-pay-350-million-to-settle-suit-involving-underage-social-media-addiction/",
-       "published": "2026-12-30T17:24:54Z",
-       "official": false
-      },
-      {
-       "outlet": "The Daily Wire",
-       "title": "Social Media Giant Agrees To Pay Up To $500M To Settle Teen Addiction Lawsuits",
-       "url": "https://www.dailywire.com/news/social-media-giant-agrees-to-pay-up-to-500m-to-settle-teen-addiction-lawsuits",
-       "published": "2026-12-30T15:14:50Z",
+       "outlet": "The Japan Times",
+       "title": "Hackers race to weaponize recently discovered iOS vulnerabilities, researchers say",
+       "url": "https://www.japantimes.co.jp/business/2027/01/01/tech/hackers-ios-vulnerabilities/",
+       "published": "2027-01-01T06:30:00Z",
        "official": false
       }
      ]
     },
     {
-     "id": "4c95348e7518",
-     "title": "Leaks Hint at Titanium Chassis and Redesigned MagSafe for iPhone 20 Pro",
-     "summary": "Supply chain component leaks indicate Apple's upcoming iPhone 20 Pro may return to a more compact titanium body design alongside an overhauled MagSafe array. The anniversary refresh is anticipated to trim bezel dimensions further.",
+     "id": "6835f230f5f7",
+     "title": "iPhone 20 Pro Leaks Detail All-Glass Chassis and Redesigned MagSafe Module",
+     "summary": "Recent hardware leaks claim the upcoming iPhone 20 Pro will introduce a unibody glass industrial design alongside a restructured internal MagSafe wireless charging coil. The design overhaul would represent the first full aesthetic transformation of the Pro line in several cycles.",
      "importance": 3,
-     "label": "RUMOR-UNVERIFIED",
+     "label": "RUMOR-CREDIBLE",
      "category": "Tech",
-     "published": "2026-12-31T10:33:46Z",
+     "published": "2026-12-31T15:25:28Z",
      "outlet_count": 2,
      "sources": [
       {
+       "outlet": "9to5Mac",
+       "title": "iPhone 20 Pro’s new leaks cover all-glass design, MagSafe change",
+       "url": "https://9to5mac.com/2026/12/31/iphone-20-pros-new-leaks-cover-all-glass-design-magsafe-change/",
+       "published": "2026-12-31T15:25:28Z",
+       "official": false
+      },
+      {
        "outlet": "AppleInsider",
-       "title": "Titanium iPhone 20 Pro might be a hair smaller than iPhone 18 Pro",
-       "url": "https://appleinsider.com/articles/26/12/30/titanium-iphone-20-pro-might-be-a-hair-smaller-than-iphone-18-pro?utm_source=rss",
-       "published": "2026-12-30T14:25:25Z",
+       "title": "Leak shows off iPhone 20 Pro's revamped MagSafe charging coil",
+       "url": "https://appleinsider.com/articles/26/12/31/leak-shows-off-iphone-20-pros-revamped-magsafe-charging-coil?utm_source=rss",
+       "published": "2026-12-31T12:24:55Z",
+       "official": false
+      }
+     ]
+    },
+    {
+     "id": "f29e193794ac",
+     "title": "Apple Formally Designates Last 15-Inch Touch Bar MacBook Pro as Obsolete",
+     "summary": "Apple updated its legacy hardware list to classify the 2019 15-inch MacBook Pro as obsolete worldwide, ending all official hardware repair support. The move completes the retirement cycle for the classic 15-inch laptop form factor with the Touch Bar.",
+     "importance": 2,
+     "label": "CONFIRMED",
+     "category": "Tech",
+     "published": "2026-12-31T21:25:30Z",
+     "outlet_count": 2,
+     "sources": [
+      {
+       "outlet": "9to5Mac",
+       "title": "Every 15-inch MacBook Pro with a Touch Bar is now obsolete",
+       "url": "https://9to5mac.com/2026/12/31/every-15-inch-macbook-pro-with-a-touch-bar-is-now-obsolete/",
+       "published": "2026-12-31T21:25:30Z",
        "official": false
       },
       {
        "outlet": "MacRumors",
-       "title": "iPhone 20 Pro's Rumored MagSafe Redesign May Have Just Leaked",
-       "url": "https://www.macrumors.com/2026/12/31/iphone-20-pro-rumored-magsafe-redesign-leaked/",
-       "published": "2026-12-31T10:33:46Z",
-       "official": false,
-       "also": [
-        {
-         "title": "Titanium iPhone 20 Pro Could Be 'Slightly Smaller' Than iPhone 18 Pro",
-         "url": "https://www.macrumors.com/2026/12/30/titanium-iphone-20-pro-could-be-slightly-smaller/",
-         "published": "2026-12-30T11:24:19Z"
-        }
-       ]
-      }
-     ]
-    },
-    {
-     "id": "65229dad2465",
-     "title": "iOS 27.4 Beta Points to Upcoming Hardware Button Revisions on Future iPhones",
-     "summary": "References discovered within the iOS 27.4 developer beta suggest Apple is preparing UI adjustments to support a revamped physical button configuration on next-generation handsets.",
-     "importance": 3,
-     "label": "REPORTED",
-     "category": "Tech",
-     "published": "2026-12-30T15:20:41Z",
-     "outlet_count": 1,
-     "sources": [
-      {
-       "outlet": "9to5Mac",
-       "title": "iOS 27.4 hints at button change on future iPhone models",
-       "url": "https://9to5mac.com/2026/12/30/ios-27-4-hints-at-button-change-on-future-iphone-models/",
-       "published": "2026-12-30T15:20:41Z",
+       "title": "Apple Declares the Last 15-Inch MacBook Pro Obsolete",
+       "url": "https://www.macrumors.com/2026/12/31/apple-declares-last-15-inch-macbook-pro-obsolete/",
+       "published": "2026-12-31T16:29:48Z",
        "official": false
       }
      ]
     },
     {
-     "id": "39917838b717",
-     "title": "Chinese Semiconductor Makers Still Hampered by Foreign Lithography Reliance",
-     "summary": "Industry analysis indicates domestic Chinese foundries remain vulnerable due to dependence on imported equipment and maintenance, having manufactured only five immersion deep ultraviolet (DUV) lithography machines in 2026.",
-     "importance": 3,
-     "label": "REPORTED",
-     "category": "Tech",
-     "published": "2026-12-31T06:15:03Z",
-     "outlet_count": 1,
-     "sources": [
-      {
-       "outlet": "Reuters via Techmeme",
-       "title": "Documents show Chinese chipmakers rely heavily on foreign machinery and expertise; SemiAnalysis says China produced just five immersion DUV machines in 2026",
-       "url": "https://www.reuters.com/world/china/china-reliant-foreign-chipmaking-gear-us-curbs-loom-records-show-2026-12-31/",
-       "published": "2026-12-31T06:15:03Z",
-       "official": false
-      }
-     ]
-    },
-    {
-     "id": "b5729aa18e15",
-     "title": "Chinese Smartphone Share Contracts in Europe as Memory Component Prices Climb",
-     "summary": "Rising memory costs forced Chinese handset vendors to scale back low-margin European shipments, dropping their market share to 19% in continental Europe and 12% in the UK across 2026.",
-     "importance": 3,
-     "label": "REPORTED",
-     "category": "Tech",
-     "published": "2026-12-31T05:50:01Z",
-     "outlet_count": 1,
-     "sources": [
-      {
-       "outlet": "Financial Times via Techmeme",
-       "title": "FDM CCS Insight: Chinese manufacturers accounted for just 19% of smartphones in Europe and 12% in the UK in 2026, down from 25% and 16%, respectively, in 2025",
-       "url": "https://www.ft.com/content/13b6b0ec-b710-4040-9116-434d3a7fc440",
-       "published": "2026-12-31T05:50:01Z",
-       "official": false
-      }
-     ]
-    },
-    {
-     "id": "7a651f648db9",
-     "title": "Australian Retailer Woolworths Suffers $1 Billion Sales Blow from Cyberattacks",
-     "summary": "Woolworths announced two major December cyber intrusions disrupted warehouse and payment operations, leading to an estimated AU$1 billion in lost grocery revenue across Australia and New Zealand.",
-     "importance": 3,
-     "label": "REPORTED",
-     "category": "Tech",
-     "published": "2026-12-31T04:15:01Z",
-     "outlet_count": 1,
-     "sources": [
-      {
-       "outlet": "The Guardian via Techmeme",
-       "title": "Australian grocer Woolworths says it lost ~AU$1B in sales after two December cyberattacks, including AU$860M in Australian food and NZ$90M in New Zealand food",
-       "url": "https://www.theguardian.com/technology/2026/dec/31/woolworths-announces-1bn-in-lost-sales-from-cyber-attacks",
-       "published": "2026-12-31T04:15:01Z",
-       "official": false
-      }
-     ]
-    },
-    {
-     "id": "b612e2aaf432",
-     "title": "Independent Browser Ladybird Debuts Initial Build for Windows",
-     "summary": "The non-profit Ladybird browser project has expanded beyond Unix environments, publishing its first downloadable binaries compatible with Windows.",
+     "id": "20b188b97180",
+     "title": "Claimants Receive Second Distribution From $95 Million Apple Siri Privacy Settlement",
+     "summary": "Eligible iPhone users enrolled in the class action settlement over unauthorized Siri audio recording have begun receiving secondary cash payouts. Settlement administrators confirmed distributions are processing on a rolling schedule.",
      "importance": 2,
      "label": "REPORTED",
      "category": "Tech",
-     "published": "2026-12-30T16:50:14Z",
+     "published": "2026-12-31T15:04:13Z",
+     "outlet_count": 2,
+     "sources": [
+      {
+       "outlet": "MacRumors",
+       "title": "Second Payouts Begin From Apple's $95 Million Siri Privacy Settlement",
+       "url": "https://www.macrumors.com/2026/12/31/second-payouts-begin-apple-siri-privacy-settlement/",
+       "published": "2026-12-31T15:04:13Z",
+       "official": false
+      },
+      {
+       "outlet": "9to5Mac",
+       "title": "iPhone users now getting new payout from $95 million Siri settlement",
+       "url": "https://9to5mac.com/2026/12/31/iphone-users-begin-receiving-new-payout-from-95-million-siri-settlement/",
+       "published": "2026-12-31T14:25:16Z",
+       "official": false
+      }
+     ]
+    },
+    {
+     "id": "5247934e1698",
+     "title": "Apple Concludes 2026 Without Flagship iPhone Refresh, Breaking 19-Year Cadence",
+     "summary": "With the start of 2027, Apple officially broke its unbroken 19-year streak of introducing an annual standard flagship iPhone generation. The unprecedented schedule shift moves the consumer flagship release window into the coming calendar year.",
+     "importance": 3,
+     "label": "REPORTED",
+     "category": "Tech",
+     "published": "2027-01-01T08:01:11Z",
      "outlet_count": 1,
      "sources": [
       {
-       "outlet": "Hacker News (100+ points)",
-       "title": "Ladybird is now available for Windows",
-       "url": "https://ladybird.org/posts/windows-alpha/",
-       "published": "2026-12-30T16:50:14Z",
+       "outlet": "MacRumors",
+       "title": "Apple Just Broke a Tradition It Held for 19 Years",
+       "url": "https://www.macrumors.com/2027/01/01/apple-just-broke-a-tradition-of-19-years/",
+       "published": "2027-01-01T08:01:11Z",
        "official": false
       }
      ]
     },
     {
      "id": "f847ca2923b3",
-     "title": "Analysis Highlights WhatsApp Metadata Collection Risks Despite E2EE",
-     "summary": "Privacy researchers raised concerns over WhatsApp's extensive generation of communication and interaction metadata, noting it can reveal social network graphs regardless of end-to-end encryption.",
+     "title": "Reverse Engineering Uncovers Extensive Relationship Metadata Logging in WhatsApp for Mac",
+     "summary": "Security analysis of WhatsApp desktop build 27.1.19 indicates the client logs nearly 200 interaction metadata fields per user conversation. While end-to-end encryption protects message text, the diagnostic logs create detailed relational histories on local machines.",
      "importance": 2,
      "label": "REPORTED",
      "category": "Tech",
-     "published": "2026-12-31T06:05:35Z",
+     "published": "2027-01-01T03:55:00Z",
      "outlet_count": 1,
      "sources": [
       {
-       "outlet": "Hacker News (100+ points)",
-       "title": "WhatsApp's metadata collection undermines end-to-end encryption",
+       "outlet": "Symbolic Software via Techmeme",
+       "title": "Analysis: WhatsApp for Mac can compile a history of a user's relationships with others without reading messages; one analytics record has 198 fields per chat",
        "url": "https://symbolic.software/blog/2026-12-30-whatsapp/",
-       "published": "2026-12-31T06:05:35Z",
+       "published": "2027-01-01T03:55:00Z",
        "official": false
       }
      ]
@@ -848,152 +705,129 @@
    "name": "Gaming",
    "stories": [
     {
-     "id": "c973b691250e",
-     "title": "PlayStation Plus Adds Ghost of Yōtei Legends Standalone for January 2027",
-     "summary": "Sony announced its January 2027 PlayStation Plus Essential lineup, headlined by a standalone release of Sucker Punch's cooperative multiplayer mode Ghost of Yōtei Legends. The monthly drop also features Kena: Bridge of Spirits, Party Animals, and Tails of Iron 2.",
+     "id": "32f61f0e8f83",
+     "title": "Sony Files Suit Against US Government to Recover Tariff Payments in Full",
+     "summary": "Sony initiated legal proceedings against federal authorities demanding a full refund of import duties paid under disputed tariff schedules. The litigation highlights growing pushback from consumer electronics manufacturers against recent trade levies.",
      "importance": 4,
      "label": "CONFIRMED",
      "category": "Gaming",
-     "published": "2026-12-31T00:00:00Z",
-     "outlet_count": 5,
-     "sources": [
-      {
-       "outlet": "PlayStation Blog",
-       "title": "PlayStation Plus Monthly Games for January: Ghost of Yōtei Legends, Kena: Bridge of Spirits, Party Animals, Tails of Iron 2: Whiskers of Winter",
-       "url": "https://blog.playstation.com/2026/12/30/playstation-plus-monthly-games-for-january-ghost-of-yotei-legends-kena-bridge-of-spirits-party-animals-tails-of-iron-2-whiskers-of-winter/",
-       "published": "2026-12-30T16:30:05Z",
-       "official": true
-      },
-      {
-       "outlet": "Push Square",
-       "title": "Ghost of Yotei Legends Getting Standalone PS5 Release for PS Plus",
-       "url": "https://www.pushsquare.com/news/2026/12/ghost-of-yotei-legends-getting-standalone-ps5-release-for-ps-plus",
-       "published": "2026-12-31T00:00:00Z",
-       "official": false,
-       "also": [
-        {
-         "title": "PS Plus Essential Games for January 2027 Announced",
-         "url": "https://www.pushsquare.com/news/2026/12/ps-plus-essential-games-for-january-2027-announced",
-         "published": "2026-12-30T16:30:00Z"
-        }
-       ]
-      },
-      {
-       "outlet": "Gematsu",
-       "title": "PlayStation Plus Monthly Games lineup for January 2027 announced",
-       "url": "https://www.gematsu.com/2026/12/playstation-plus-monthly-games-lineup-for-january-2027-announced",
-       "published": "2026-12-30T16:42:10Z",
-       "official": false
-      },
-      {
-       "outlet": "IGN",
-       "title": "First PlayStation Plus Games for 2027 Confirmed",
-       "url": "https://www.ign.com/articles/first-playstation-plus-games-for-2027-confirmed",
-       "published": "2026-12-30T18:22:09Z",
-       "official": false
-      },
-      {
-       "outlet": "Kotaku",
-       "title": "PS Plus Free Monthly Games For January 2027 Include A Standalone Version Of Ghost Of Yōtei’s Excellent Multiplayer Mode",
-       "url": "https://kotaku.com/ps-plus-free-monthly-games-for-january-2027-include-a-standalone-version-of-ghost-of-yoteis-excellent-multiplayer-mode-2001014938",
-       "published": "2026-12-30T22:04:28Z",
-       "official": false
-      }
-     ]
-    },
-    {
-     "id": "a9f6fe18fc47",
-     "title": "Tomodachi Life Tops Japan's Physical Software Sales in 2026",
-     "summary": "Year-end Famitsu retail data crowned Tomodachi Life as the highest-selling physical game in Japan for 2026, underlining ongoing domestic enthusiasm for social simulation titles.",
-     "importance": 3,
-     "label": "REPORTED",
-     "category": "Gaming",
-     "published": "2026-12-31T00:00:00Z",
+     "published": "2026-12-31T17:46:48Z",
      "outlet_count": 2,
      "sources": [
       {
-       "outlet": "Nintendo Life",
-       "title": "Here Are Japan's Best-Selling Physical Games Of 2026",
-       "url": "https://www.nintendolife.com/news/2026/12/here-are-japans-best-selling-physical-games-of-2026",
-       "published": "2026-12-31T00:00:00Z",
+       "outlet": "IGN",
+       "title": "Sony Sues US Government to Get Full Tariff Refund Back",
+       "url": "https://www.ign.com/articles/sony-sues-us-government-to-get-full-tariff-refund-back",
+       "published": "2026-12-31T17:46:48Z",
        "official": false
       },
       {
-       "outlet": "GoNintendo",
-       "title": "Japan's best-selling physical games of 2026 revealed",
-       "url": "https://gonintendo.com/contents/68597-japan-s-best-selling-physical-games-of-2026-revealed",
-       "published": "2026-12-30T18:17:00Z",
+       "outlet": "Kotaku",
+       "title": "Sony Sues Trump Government To Get Its Full Tariff Refund Back",
+       "url": "https://kotaku.com/sony-sues-trump-government-to-get-its-tariff-refund-back-2001015285",
+       "published": "2026-12-31T15:15:46Z",
        "official": false
       }
      ]
     },
     {
-     "id": "55f9993a725a",
-     "title": "GTA 6 Background Patches Adjust Relationship Mechanics as Dataminers Find UI Toggles",
-     "summary": "Rockstar deployed subtle server-side updates increasing the difficulty of maintaining character relationships between protagonists Jason and Lucia in GTA 6. Dataminers also uncovered unannounced visual settings designed to modify the game's top vignette bar.",
+     "id": "4cecb05df529",
+     "title": "Grand Theft Auto 6 Surpasses 65 Million Units in Total Sales",
+     "summary": "Industry market analysis indicates Rockstar Games' Grand Theft Auto 6 has crossed 65 million copies sold globally across supported consoles. The figure solidifies the title as one of the fastest-selling entertainment releases in history.",
+     "importance": 4,
+     "label": "REPORTED",
+     "category": "Gaming",
+     "published": "2026-12-31T17:24:40Z",
+     "outlet_count": 1,
+     "sources": [
+      {
+       "outlet": "Eurogamer",
+       "title": "GTA 6 has sold over 65 million copies, according to new analyst estimates",
+       "url": "https://www.eurogamer.net/gta-6-sales-estimate-65-million-alinea",
+       "published": "2026-12-31T17:24:40Z",
+       "official": false
+      }
+     ]
+    },
+    {
+     "id": "dcaa769a4d43",
+     "title": "Taiwan Ratings Board Registers Nintendo Switch 2 Editions of Slitterhead and Dead Island 2",
+     "summary": "Official classification listings in Taiwan revealed impending Switch 2 editions for Keiichiro Toyama's body-swapping horror title Slitterhead as well as Dead Island 2. The ratings confirm third-party publishers are continuing to back Nintendo's next-generation hardware.",
      "importance": 3,
      "label": "REPORTED",
      "category": "Gaming",
-     "published": "2026-12-30T15:31:07Z",
-     "outlet_count": 3,
+     "published": "2026-12-31T15:00:00Z",
+     "outlet_count": 1,
      "sources": [
       {
-       "outlet": "Kotaku",
-       "title": "GTA 6 Dataminers Claim To Have Discovered An Unused Setting That Addresses One Of The Game’s Most Debated Features",
-       "url": "https://kotaku.com/gta-6-dataminers-claim-theyve-found-a-currently-unused-setting-to-reduce-the-vignette-2001014820",
-       "published": "2026-12-30T15:31:07Z",
-       "official": false
-      },
-      {
-       "outlet": "Pure Xbox",
-       "title": "GTA 6 Update Quietly Makes It Harder To Maintain Your Relationship",
-       "url": "https://www.purexbox.com/news/2026/12/gta-6-update-quietly-makes-it-harder-to-maintain-your-relationship",
-       "published": "2026-12-30T11:31:00Z",
-       "official": false
-      },
-      {
-       "outlet": "Push Square",
-       "title": "GTA 6's Relationship Now Much More Difficult to Maintain in Secret Rockstar Tweak",
-       "url": "https://www.pushsquare.com/news/2026/12/gta-6s-relationship-now-much-more-difficult-to-maintain-in-secret-rockstar-tweak",
-       "published": "2026-12-30T12:30:00Z",
+       "outlet": "Nintendo Life",
+       "title": "Silent Hill Creator's Body-Swapping Horror Has Been Rated For Switch 2",
+       "url": "https://www.nintendolife.com/news/2026/12/silent-hill-creators-body-swapping-horror-has-been-rated-for-switch-2",
+       "published": "2026-12-31T15:00:00Z",
        "official": false
       }
      ]
     },
     {
-     "id": "0a8ba1a67145",
-     "title": "Pragmata Director Clarifies Narrative Stance on Android Co-Star Diana",
-     "summary": "Capcom's creative team explained that upcoming sci-fi adventure Pragmata is structured to let players form their own moral conclusions regarding whether to treat android companion Diana as human or software.",
+     "id": "86d01cb50c78",
+     "title": "Grand Theft Auto 6 Update Expected to Add Toggle for Controversial Screen Vignette",
+     "summary": "Dataminers examining recent patch assets found references to a user toggle that will reduce or disable the aggressive screen-edge vignette post-processing effect. The visual filter had sparked widespread complaints among players since launch.",
      "importance": 2,
      "label": "REPORTED",
      "category": "Gaming",
-     "published": "2026-12-31T10:46:16Z",
+     "published": "2026-12-31T15:39:26Z",
      "outlet_count": 1,
      "sources": [
       {
-       "outlet": "Steam News",
-       "title": "Pragmata Director Says It's Up to the Player to Decide Whether to Accept Diana as a Real Person, Reveals His Stance",
-       "url": "https://store.steampowered.com/news/group/9869/view/431946223142833852",
-       "published": "2026-12-31T10:46:16Z",
+       "outlet": "IGN",
+       "title": "Why GTA 6 Players Believe Rockstar Will Soon Add an Options Toggle to Reduce the Vignette Effect",
+       "url": "https://www.ign.com/articles/toggle-reduce-gta-6-vignette-effect",
+       "published": "2026-12-31T15:39:26Z",
        "official": false
       }
      ]
     },
     {
-     "id": "ceb440f3d96f",
-     "title": "NCSoft Initiates Broad Ban Wave in AION 2 Against Rule Violators",
-     "summary": "NCSoft issued substantial account bans across AION 2 following an audit of exploitative behavior and automated gameplay tools to stabilize the game's economy.",
+     "id": "079204c8b8c9",
+     "title": "The Twilight Zone: Tales Between Light and Shadow Slated for February Release",
+     "summary": "Steam listings confirm an episodic narrative adventure inspired by Rod Serling's classic anthology series will launch in February 2027. The title promises anthology storytelling exploring speculative sci-fi and psychological suspense.",
      "importance": 2,
-     "label": "REPORTED",
+     "label": "CONFIRMED",
      "category": "Gaming",
-     "published": "2026-12-31T10:31:10Z",
+     "published": "2027-01-01T10:03:48Z",
      "outlet_count": 1,
      "sources": [
       {
        "outlet": "Steam News",
-       "title": "Account Restrictions",
-       "url": "https://store.steampowered.com/news/app/3393110/view/478108116433506186",
-       "published": "2026-12-31T10:31:10Z",
+       "title": "IDW's The Twilight Zone: Tales Between Light And Shadow Arrives February 2027",
+       "url": "https://store.steampowered.com/news/group/38666666/view/759584472516526103",
+       "published": "2027-01-01T10:03:48Z",
+       "official": false
+      }
+     ]
+    },
+    {
+     "id": "303647a56924",
+     "title": "Queen's Domain Studio Pivots to Standalone Survival Action Project",
+     "summary": "The creators of Queen's Domain confirmed they are bypassing a direct sequel in favor of a standalone survival action game heavily inspired by early Resident Evil titles. The upcoming project will be set within the same shared narrative universe.",
+     "importance": 2,
+     "label": "CONFIRMED",
+     "category": "Gaming",
+     "published": "2026-12-31T20:43:37Z",
+     "outlet_count": 2,
+     "sources": [
+      {
+       "outlet": "PC Gamer",
+       "title": "Queen's Domain devs agreed on no sequels, but want to make a Resident Evil-style game next",
+       "url": "https://www.pcgamer.com/games/rpg/queens-domain-devs-agreed-on-no-sequels-but-want-to-make-a-resident-evil-style-game-next/",
+       "published": "2026-12-31T20:43:37Z",
+       "official": false
+      },
+      {
+       "outlet": "Nintendo Life",
+       "title": "Queen's Domain Sequel Is Unlikely, But Next Game Will Take Place In \"Connected Universe\"",
+       "url": "https://www.nintendolife.com/news/2026/12/queens-domain-sequel-is-unlikely-but-next-game-will-take-place-in-connected-universe",
+       "published": "2026-12-31T13:30:00Z",
        "official": false
       }
      ]
@@ -1004,130 +838,296 @@
    "name": "US",
    "stories": [
     {
-     "id": "bf8fe3618398",
-     "title": "Historic California Storm Forces First Postponement in Rose Parade History",
-     "summary": "Severe torrential rainfall and flooding across Southern California forced officials to delay the annual Rose Parade in Pasadena, marking the first weather-related postponement in the event's history.",
+     "id": "4d22ed9a039f",
+     "title": "Chief Justice Roberts Warns Against Threats to Judiciary and Pleads for Institutional Respect",
+     "summary": "In his annual year-end state of the judiciary report, Chief Justice John Roberts cautioned that verbal threats and political intimidation against judges undermine constitutional stability. Roberts appealed for mutual restraint across branches as a divided Congress convenes.",
      "importance": 4,
      "label": "REPORTED",
      "category": "US",
-     "published": "2026-12-31T08:40:57Z",
-     "outlet_count": 7,
+     "published": "2027-01-01T01:20:39Z",
+     "outlet_count": 4,
      "sources": [
       {
-       "outlet": "Deutsche Welle (Germany)",
-       "title": "California storm forces historic Rose Parade postponement",
-       "url": "https://www.dw.com/en/california-storm-forces-historic-rose-parade-postponement/a-80323754?maca=en-rss-en-all-1573-rdf",
-       "published": "2026-12-31T06:20:00Z",
+       "outlet": "The Hill",
+       "title": "Chief justice urges mutual respect among branches heading into 2027",
+       "url": "https://thehill.com/regulation/court-battles/6310444-john-roberts-supreme-court-2026-report/",
+       "published": "2026-12-31T23:00:00Z",
        "official": false
       },
       {
-       "outlet": "The Guardian",
-       "title": "Rose Parade postponed as potentially ‘life-threatening’ storm to hit southern California",
-       "url": "https://www.theguardian.com/us-news/2026/dec/30/rose-parade-california-storm",
-       "published": "2026-12-31T00:11:28Z",
+       "outlet": "The Wall Street Journal",
+       "title": "Chief Justice Urges ‘Mutual Respect’ Between Political Branches and Courts",
+       "url": "https://www.wsj.com/us-news/law/chief-justice-urges-mutual-respect-between-political-branches-and-courts-8afb5453?mod=rss_usnews",
+       "published": "2026-12-31T23:00:00Z",
        "official": false
       },
       {
-       "outlet": "PBS NewsHour",
-       "title": "Powerful California storm forces unprecedented delay of New Year's Day Rose Parade",
-       "url": "https://www.pbs.org/newshour/nation/powerful-california-storm-forces-unprecedented-delay-of-new-years-day-rose-parade",
-       "published": "2026-12-31T00:31:26Z",
+       "outlet": "NBC News",
+       "title": "Chief Justice John Roberts calls for ‘mutual respect’ in divided Washington",
+       "url": "https://www.nbcnews.com/politics/supreme-court/chief-justice-john-roberts-calls-mutual-respect-divided-washington-rcna617257",
+       "published": "2026-12-31T23:00:39Z",
        "official": false
       },
       {
-       "outlet": "BBC News",
-       "title": "California's Rose Parade postponed for first time ever over relentless storm",
-       "url": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&at_campaign=rss",
-       "published": "2026-12-31T02:19:56Z",
-       "official": false
-      },
-      {
-       "outlet": "Washington Examiner",
-       "title": "Powerful storm forces first weather postponement of Rose Parade in event’s history",
-       "url": "https://www.washingtonexaminer.com/news/entertainment/4848551/storm-weather-postponement-rose-parade/",
-       "published": "2026-12-31T03:30:11Z",
-       "official": false
-      },
-      {
-       "outlet": "CBS News",
-       "title": "Rose Parade postponed amid storm, new date to be confirmed",
-       "url": "https://www.cbsnews.com/news/rose-parade-postponed-2027-new-years-day-southern-california-storm/",
-       "published": "2026-12-31T06:42:37Z",
-       "official": false
-      },
-      {
-       "outlet": "ORF News (Austria)",
-       "title": "Storm in California: Famous Rose Parade Canceled",
-       "url": "https://orf.at/stories/3452467/",
-       "published": "2026-12-31T08:40:57Z",
-       "translated_from": "de",
-       "original_title": "Sturm in Kalifornien: Berühmte Rosenparade abgesagt",
+       "outlet": "ABC News",
+       "title": "Chief justice urges 'mutual respect' as Democrats prepare to take control of Congress",
+       "url": "https://abcnews.com/Politics/chief-justice-urges-mutual-respect-close-collaboration-democrats/story?id=139289414",
+       "published": "2027-01-01T01:20:39Z",
        "official": false
       }
      ]
     },
     {
-     "id": "67353bd5b6e1",
-     "title": "Trump Enacts 15% Tariff on Refined Copper Starting New Year's Day",
-     "summary": "The White House announced a 15% tariff on imported refined copper effective January 1, 2027, triggering immediate price spikes across global metal commodity exchanges.",
-     "importance": 4,
-     "label": "REPORTED",
+     "id": "d68e31f22772",
+     "title": "Trump Appoints EPA Administrator Lee Zeldin as Acting UN Ambassador",
+     "summary": "Donald Trump designated current Environmental Protection Agency Administrator Lee Zeldin to concurrently serve as the acting US ambassador to the United Nations. The appointment extends the administration's practice of consolidating cabinet responsibilities among key loyalists.",
+     "importance": 3,
+     "label": "CONFIRMED",
      "category": "US",
-     "published": "2026-12-31T10:31:51Z",
-     "outlet_count": 5,
+     "published": "2027-01-01T09:16:06Z",
+     "outlet_count": 8,
      "sources": [
       {
-       "outlet": "CNA (Singapore)",
-       "title": "Trump hits refined copper imports with 15% tariff",
-       "url": "https://www.channelnewsasia.com/world/trump-15-cent-import-duty-refined-copper-jan-1-6744571",
-       "published": "2026-12-31T10:28:00Z",
+       "outlet": "The Guardian",
+       "title": "Trump names EPA chief Lee Zeldin as acting US ambassador to UN",
+       "url": "https://www.theguardian.com/us-news/2026/dec/31/trump-lee-zeldin-united-nations",
+       "published": "2026-12-31T22:48:10Z",
        "official": false
       },
       {
-       "outlet": "The Straits Times",
-       "title": "Trump hits refined copper imports with 15% import tariff",
-       "url": "https://www.straitstimes.com/world/trump-imposes-15-import-duty-on-refined-copper-from-january-1",
-       "published": "2026-12-31T08:58:48Z",
+       "outlet": "Fox News",
+       "title": "Trump names Lee Zeldin acting UN ambassador as Mike Waltz moves to White House press secretary",
+       "url": "https://www.foxnews.com/politics/trump-names-lee-zeldin-acting-un-ambassador-mike-waltz-moves-white-house-press-secretary",
+       "published": "2026-12-31T21:28:10Z",
+       "official": false
+      },
+      {
+       "outlet": "The Daily Caller",
+       "title": "Trump Announces EPA Administrator Lee Zeldin Will Serve As Acting UN Ambassador",
+       "url": "https://dailycaller.com/2026/12/31/trump-announces-epa-administrator-as-acting-un-ambassador-lee-zeldin",
+       "published": "2026-12-31T21:53:33Z",
+       "official": false
+      },
+      {
+       "outlet": "Axios",
+       "title": "Trump names Lee Zeldin as new UN ambassador",
+       "url": "https://www.axios.com/2026/12/31/trump-zeldin-un-ambassador",
+       "published": "2026-12-31T22:25:50Z",
+       "official": false
+      },
+      {
+       "outlet": "The Washington Post",
+       "title": "Trump names Lee Zeldin acting United Nations ambassador",
+       "url": "https://www.washingtonpost.com/politics/2026/12/31/trump-names-lee-zeldin-acting-united-nations-ambassador/",
+       "published": "2026-12-31T22:38:20Z",
+       "official": false
+      },
+      {
+       "outlet": "The American Conservative",
+       "title": "Zeldin Named Acting UN Ambassador",
+       "url": "https://www.theamericanconservative.com/zeldin-named-acting-un-ambassador/",
+       "published": "2027-01-01T03:20:00Z",
+       "official": false
+      },
+      {
+       "outlet": "New York Times",
+       "title": "Trump Chooses E.P.A. Administrator Lee Zeldin as Acting Ambassador to the U.N.",
+       "url": "https://www.nytimes.com/2026/12/31/us/politics/epa-lee-zeldin-acting-un-ambassador.html",
+       "published": "2027-01-01T03:51:20Z",
+       "official": false
+      },
+      {
+       "outlet": "NPR Politics",
+       "title": "EPA head to serve as acting U.S. ambassador to the U.N.",
+       "url": "https://www.npr.org/2027/01/01/nx-s1-6098034/epa-head-to-serve-as-acting-u-s-ambassador-to-the-u-n",
+       "published": "2027-01-01T09:16:06Z",
+       "official": false
+      }
+     ]
+    },
+    {
+     "id": "7c745e8a055d",
+     "title": "Trump States No Military Strikes on Iran Are Imminent as Tehran Seeks Regional Dialogue",
+     "summary": "President Trump stated that while Iran continues to act provocatively, the United States has no immediate military strikes planned. Tehran announced plans to convene a regional diplomatic conference amid lingering threats of renewed confrontation.",
+     "importance": 4,
+     "label": "REPORTED",
+     "category": "US",
+     "published": "2027-01-01T10:20:00Z",
+     "outlet_count": 9,
+     "sources": [
+      {
+       "outlet": "The Hindu",
+       "title": "Trump says 'nothing imminent' on Iran strikes as Tehran seeks regional talks",
+       "url": "https://www.thehindu.com/news/international/trump-says-nothing-imminent-on-iran-strikes-as-tehran-seeks-regional-talks/article71878970.ece",
+       "published": "2027-01-01T05:29:17Z",
+       "official": false,
+       "also": [
+        {
+         "title": "Iran to host regional summit as U.S. weighs new attacks",
+         "url": "https://www.thehindu.com/news/international/iran-to-host-regional-summit-as-us-weighs-new-attacks/article71879716.ece",
+         "published": "2027-01-01T09:54:04Z"
+        }
+       ]
+      },
+      {
+       "outlet": "Bloomberg",
+       "title": "Trump Says Nothing Imminent on Iran Amid Worries of New Strikes",
+       "url": "https://www.bloomberg.com/news/articles/2027-01-01/trump-says-nothing-imminent-iran-worries-new-strikes-middle-east",
+       "published": "2027-01-01T02:21:49Z",
+       "official": false
+      },
+      {
+       "outlet": "ABC News",
+       "title": "Iran live updates: Trump says 'nothing imminent' on Iran",
+       "url": "https://abcnews.com/International/live-updates/iran-live-updates-bulk-carrier-hit-projectile-strait/?id=139085063",
+       "published": "2027-01-01T02:49:48Z",
+       "official": false
+      },
+      {
+       "outlet": "Yahoo News",
+       "title": "Trump says 'nothing imminent' on Iran strikes as Tehran seeks regional talks",
+       "url": "https://www.yahoo.com/news/politics/articles/trump-says-nothing-imminent-iran-025808782.html",
+       "published": "2027-01-01T02:58:08Z",
        "official": false
       },
       {
        "outlet": "The Japan Times",
-       "title": "Trump hits refined copper imports with 15% import tariff",
-       "url": "https://www.japantimes.co.jp/business/2026/12/31/trump-refined-copper-imports-tariff/",
-       "published": "2026-12-31T10:13:00Z",
+       "title": "Trump says ‘nothing imminent’ on Iran strikes as Tehran seeks regional talks",
+       "url": "https://www.japantimes.co.jp/news/2027/01/01/world/politics/trump-iran-strikes-talks/",
+       "published": "2027-01-01T03:22:00Z",
        "official": false
       },
       {
-       "outlet": "Euronews",
-       "title": "Copper prices surge worldwide as Trump imposes 15% import tariff, raising fears of supply shortages",
-       "url": "https://www.euronews.com/2026/12/31/copper-prices-surge-worldwide-as-trump-imposes-15-import-tariff-raising-fears-of-supply-sh",
-       "published": "2026-12-31T10:30:36Z",
+       "outlet": "The Hill",
+       "title": "Trump says 'nothing imminent' planned for Iran, but they're 'misbehaving'",
+       "url": "https://thehill.com/homenews/administration/6311298-trump-iran-misbehaving-nothing-imminent/",
+       "published": "2027-01-01T03:48:24Z",
        "official": false
       },
       {
-       "outlet": "South China Morning Post",
-       "title": "Trump slaps 15% tariff on copper imports",
-       "url": "https://www.scmp.com/news/world/united-states-canada/article/3379962/trump-slaps-15-tariff-copper-imports",
-       "published": "2026-12-31T10:31:51Z",
+       "outlet": "BBC News",
+       "title": "'Nothing imminent' planned against Iran, Trump says after reports he was weighing strikes",
+       "url": "https://www.bbc.co.uk/news/articles/ckeqqr4qwpv7o?at_medium=RSS&at_campaign=rss",
+       "published": "2027-01-01T06:13:43Z",
+       "official": false
+      },
+      {
+       "outlet": "El País (Spain)",
+       "title": "Trump Assures There Is \"Nothing Imminent\" Against Iran but Says They Are \"Behaving Badly\"",
+       "url": "https://elpais.com/internacional/2027-01-01/trump-asegura-que-no-hay-nada-inminente-contra-iran-pero-que-se-estan-portando-mal.html",
+       "published": "2027-01-01T08:54:35Z",
+       "translated_from": "es",
+       "original_title": "Trump asegura que no hay “nada inminente” contra Irán pero que se están ”portando mal\"",
+       "official": false
+      },
+      {
+       "outlet": "The Straits Times",
+       "title": "Iran to host regional summit as US weighs new attacks",
+       "url": "https://www.straitstimes.com/world/middle-east/iran-to-host-regional-summit-as-us-weighs-new-attacks",
+       "published": "2027-01-01T10:20:00Z",
        "official": false
       }
      ]
     },
     {
-     "id": "7eaa223517ff",
-     "title": "CFTC Chairman Pushes Agency Oversight Over State Prediction Market Rules",
-     "summary": "CFTC head Michael Selig continues expanding federal jurisdiction over political and economic prediction exchanges, contesting state regulatory authorities attempting to restrict platforms like Kalshi.",
+     "id": "04c794900f13",
+     "title": "California High Court Denies Governor Newsom's Clemency Request for Death Row Inmates",
+     "summary": "The California Supreme Court rejected Governor Gavin Newsom's administrative petition to commute sentences for hundreds of death row inmates to life without parole. The decision legally halts the governor's sweeping executive clemency initiative.",
      "importance": 3,
      "label": "REPORTED",
      "category": "US",
-     "published": "2026-12-31T03:55:00Z",
-     "outlet_count": 1,
+     "published": "2027-01-01T09:34:32Z",
+     "outlet_count": 7,
      "sources": [
       {
-       "outlet": "Bloomberg via Techmeme",
-       "title": "A profile of CFTC Chairman Michael Selig, who has focused on asserting the agency's authority over prediction markets and on challenging US state regulations",
-       "url": "https://www.bloomberg.com/news/features/2026-12-29/trump-s-cftc-chairman-serves-as-prediction-markets-chief-cheerleader?accessToken=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzb3VyY2UiOiJTdWJzY3JpYmVyR2lmdGVkQXJ0aWNsZSIsImlhdCI6MTc5ODU4MjAzNSwiZXhwIjoxNzk5MTg2ODM1LCJhcnRpY2xlSWQiOiJUUVRVR1FSS1YyVFgwMCIsImJjb25uZWN0SWQiOiJBOTI0NjhGNTJFMkE0NDI3ODg1RUIzRTVDNkFCNzMxRSJ9.r2zyDQMFIRXtT1NcLIKkzJ4ICpU0YyviOq_EXVmbgtU&leadSource=article-gifting",
-       "published": "2026-12-31T03:55:00Z",
+       "outlet": "NBC News",
+       "title": "California Supreme Court rejects Newsom’s request to commute all death sentences",
+       "url": "https://www.nbcnews.com/news/us-news/newsoms-bid-commute-death-sentences-fails-california-supreme-court-rcna617317",
+       "published": "2027-01-01T03:06:15Z",
+       "official": false
+      },
+      {
+       "outlet": "Yahoo News",
+       "title": "California Supreme Court blocks Newsom's bid to commute hundreds of death sentences",
+       "url": "https://www.cbs8.com/article/news/politics/california-supreme-court-blocks-newsoms-commute-hundreds-death-sentences/509-ab0cf8f5-3010-43bc-a447-9bd42443da3f",
+       "published": "2027-01-01T02:21:04Z",
+       "official": false
+      },
+      {
+       "outlet": "CBC News",
+       "title": "California court rejects Gov. Gavin Newsom's bid to commute every death sentence in the state",
+       "url": "https://www.cbc.ca/news/world/newsom-death-sentences-court-rejects-9.7478834?cmp=rss",
+       "published": "2027-01-01T03:26:50Z",
+       "official": false
+      },
+      {
+       "outlet": "CBS News",
+       "title": "California high court rejects Newsom's request on death row commutations",
+       "url": "https://www.cbsnews.com/news/california-supreme-court-newsom-death-row-commutations/",
+       "published": "2027-01-01T03:50:41Z",
+       "official": false
+      },
+      {
+       "outlet": "Fox News",
+       "title": "California Supreme Court blocks Newsom's death row clemency push",
+       "url": "https://www.foxnews.com/politics/california-supreme-court-blocks-newsoms-death-row-clemency-push",
+       "published": "2027-01-01T03:54:38Z",
+       "official": false
+      },
+      {
+       "outlet": "NPR News",
+       "title": "California high court rejects governor's request to commute hundreds of death row sentences",
+       "url": "https://www.npr.org/2027/01/01/nx-s1-6098528/california-high-court-rejects-governors-request-commute-hundreds-death-row-sentences",
+       "published": "2027-01-01T05:22:10Z",
+       "official": false
+      },
+      {
+       "outlet": "ORF News (Austria)",
+       "title": "California: Overturning of commutation of death sentences blocked",
+       "url": "https://orf.at/stories/3452537/",
+       "published": "2027-01-01T09:34:32Z",
+       "translated_from": "de",
+       "original_title": "Kalifornien: Umwandlung Todesurteile in Haft gekippt",
+       "official": false
+      }
+     ]
+    },
+    {
+     "id": "44fd6079be94",
+     "title": "DC Commission Rushes Approval for Trump National Mall Golf Course Before New Congress",
+     "summary": "The National Capital Planning Commission approved plans for a Trump-affiliated golf course and commemorative alterations at East Potomac Park during a New Year's Eve meeting. The move advanced the contested capital developments days before the incoming congressional session.",
+     "importance": 2,
+     "label": "REPORTED",
+     "category": "US",
+     "published": "2027-01-01T10:07:38Z",
+     "outlet_count": 4,
+     "sources": [
+      {
+       "outlet": "ABC News",
+       "title": "Planning commission approves Trump's DC golf course project despite public opposition",
+       "url": "https://abcnews.com/Politics/wireStory/planning-commission-approves-trumps-dc-golf-project-despite-139291120",
+       "published": "2027-01-01T06:58:36Z",
+       "official": false
+      },
+      {
+       "outlet": "The Hill",
+       "title": "DC planning commission advances Trump's plans for East Potomac Park golf course, Lincoln Memorial",
+       "url": "https://thehill.com/homenews/administration/6311193-ncpc-approves-trump-golf-course-plans/",
+       "published": "2027-01-01T00:31:16Z",
+       "official": false
+      },
+      {
+       "outlet": "Euronews",
+       "title": "US planning commission approves Trump's DC golf course project despite public opposition",
+       "url": "https://www.euronews.com/2027/01/01/us-planning-commission-approves-trumps-dc-golf-course-project-despite-public-opposition",
+       "published": "2027-01-01T07:13:41Z",
+       "official": false
+      },
+      {
+       "outlet": "New York Times",
+       "title": "Planning Board Approves Trump Golf Course and Advances Other Prized Projects",
+       "url": "https://www.nytimes.com/2026/12/31/us/politics/trump-dc-construction-projects-planning-board.html",
+       "published": "2027-01-01T10:07:38Z",
        "official": false
       }
      ]
@@ -1138,355 +1138,311 @@
    "name": "World",
    "stories": [
     {
-     "id": "285f24bf7385",
-     "title": "Kashmir Avalanche Buries Mountain Village, Leaving Dozens Dead and Missing",
-     "summary": "A massive snow avalanche swept through a remote village in Kashmir, killing at least 28 residents and leaving more than 60 missing as search-and-rescue teams combat harsh conditions.",
+     "id": "2cba48a6b47a",
+     "title": "Raúl Castro Defies US Pressure as Trump Invokes Cold War Anti-Communist Legislation",
+     "summary": "Former Cuban leader Raúl Castro issued his first public remarks following US military strikes on the island, insisting Cuba will overcome all hardships. Meanwhile, Donald Trump invoked the 1954 Communist Control Act to justify escalated operations and pressure on Havana's leadership.",
      "importance": 4,
      "label": "REPORTED",
      "category": "World",
-     "published": "2026-12-31T10:56:55Z",
-     "outlet_count": 14,
+     "published": "2027-01-01T10:41:37Z",
+     "outlet_count": 10,
      "sources": [
       {
-       "outlet": "CBC News",
-       "title": "At least 28 people killed, dozens feared dead after avalanche in Himalayan village in Kashmir",
-       "url": "https://www.cbc.ca/news/world/kashmir-avalanche-snow-people-killed-9.7477876?cmp=rss",
-       "published": "2026-12-31T10:43:02Z",
+       "outlet": "franceinfo (France)",
+       "title": "Cuba can \"overcome all obstacles,\" says Raul Castro in his first statement since the US attack",
+       "url": "https://www.franceinfo.fr/monde/cuba/frappes-americaines-sur-cuba/cuba-peut-surmonter-tous-les-obstacles-affirme-raul-castro-dans-sa-premiere-declaration-depuis-l-attaque-americaine_8352269.html#xtor=RSS-3-[lestitres]",
+       "published": "2027-01-01T10:06:33Z",
+       "translated_from": "fr",
+       "original_title": "Cuba peut \"surmonter tous les obstacles\", affirme Raul Castro dans sa première déclaration depuis l'attaque américaine",
        "official": false
       },
       {
-       "outlet": "SVT Nyheter (Sweden)",
-       "title": "At Least 60 Feared Dead After Avalanche in India",
-       "url": "https://www.svt.se/nyheter/utrikes/minst-60-befaras-doda-efter-lavin-i-indien",
-       "published": "2026-12-31T08:29:12Z",
-       "translated_from": "sv",
-       "original_title": "Minst 60 befaras döda efter lavin i Indien",
-       "official": false
-      },
-      {
-       "outlet": "The Japan Times",
-       "title": "Around 60 feared killed in avalanche in Indian Kashmir, official says",
-       "url": "https://www.japantimes.co.jp/news/2026/12/31/asia-pacific/india-kashmir-avalanche/",
-       "published": "2026-12-31T08:36:00Z",
-       "official": false
-      },
-      {
-       "outlet": "Euronews",
-       "title": "At least 60 feared killed by avalanche in Indian Kashmir, chief minister says",
-       "url": "https://www.euronews.com/2026/12/31/at-least-60-feared-killed-by-avalanche-in-indian-kashmir-chief-minister-says",
-       "published": "2026-12-31T08:37:20Z",
-       "official": false
-      },
-      {
-       "outlet": "Al Jazeera",
-       "title": "LIVE: At least 28 people dead as avalanche hits India-administered Kashmir",
-       "url": "https://www.aljazeera.com/news/liveblog/2026/12/31/live-about-60-feared-dead-as-avalanche-hits-india-administered-kashmir?traffic_source=rss",
-       "published": "2026-12-31T09:03:59Z",
-       "official": false
-      },
-      {
-       "outlet": "The Guardian",
-       "title": "About 60 feared dead in Kashmir avalanche amid heaviest snowfall in decades",
-       "url": "https://www.theguardian.com/world/2026/dec/31/people-dead-in-kashmir-avalanche-gg-sheikh-heaviest-snowfall-in-decades",
-       "published": "2026-12-31T09:08:50Z",
-       "official": false
-      },
-      {
-       "outlet": "ORF News (Austria)",
-       "title": "Avalanches Bury Village in Kashmir: At Least 28 Dead",
-       "url": "https://orf.at/stories/3452469/",
-       "published": "2026-12-31T09:30:32Z",
-       "translated_from": "de",
-       "original_title": "Lawinen verschüttet Dorf in Kaschmir: Mindestens 28 Tote",
+       "outlet": "PBS NewsHour",
+       "title": "Trump invokes 1950s anti-communist law after U.S. strikes on Cuba draw criticism",
+       "url": "https://www.pbs.org/newshour/politics/trump-invokes-1950s-anti-communist-law-after-u-s-strikes-on-cuba-draw-criticism",
+       "published": "2027-01-01T01:48:42Z",
        "official": false
       },
       {
        "outlet": "Deutsche Welle (Germany)",
-       "title": "India news: Scores feared dead after avalanche buries Kashmir village",
-       "url": "https://www.dw.com/en/india-news-scores-feared-dead-after-avalanche-buries-kashmir-village/live-80323748?maca=en-rss-en-all-1573-rdf",
-       "published": "2026-12-31T09:38:00Z",
+       "title": "Trump revives anti-communist Cold War law",
+       "url": "https://www.dw.com/en/trump-revives-anti-communist-cold-war-law/a-80329581?maca=en-rss-en-all-1573-rdf",
+       "published": "2027-01-01T06:10:00Z",
        "official": false
       },
       {
-       "outlet": "Der Spiegel (Germany)",
-       "title": "India: Authorities expect dozens of dead in avalanche disaster",
-       "url": "https://www.spiegel.de/panorama/indien-behoerden-rechnen-mit-dutzenden-toten-bei-lawinenunglueck-a-7a31c11c-ec08-418a-8075-0b8af1bf48a1#ref=rss",
-       "published": "2026-12-31T09:53:00Z",
-       "translated_from": "de",
-       "original_title": "Indien: Behörden rechnen mit Dutzenden Toten bei Lawinenunglück",
-       "official": false
-      },
-      {
-       "outlet": "South China Morning Post",
-       "title": "More than 60 feared killed by avalanche in Indian Kashmir",
-       "url": "https://www.scmp.com/news/asia/south-asia/article/3379961/more-60-feared-killed-avalanche-indian-kashmir",
-       "published": "2026-12-31T10:23:12Z",
-       "official": false
-      },
-      {
-       "outlet": "ABC News",
-       "title": "Dozens feared dead in 'massive avalanche' in Indian Kashmir after heavy snowfall",
-       "url": "https://abcnews.com/International/dozens-feared-dead-massive-avalanche-indian-kashmir-after/story?id=139277869",
-       "published": "2026-12-31T10:23:29Z",
-       "official": false
-      },
-      {
-       "outlet": "New York Post",
-       "title": "At least 28 killed by avalanche in Himalayan village in Kashmir: report",
-       "url": "https://nypost.com/2026/12/31/world-news/himalayan-avalanche-traps-at-least-60-people-in-kashmir-village/",
-       "published": "2026-12-31T10:25:06Z",
-       "official": false
-      },
-      {
-       "outlet": "El País (Spain)",
-       "title": "At Least 65 Dead in Kashmir Avalanche",
-       "url": "https://elpais.com/internacional/2026-12-31/una-avalancha-causa-decenas-de-muertos-en-cachemira.html",
-       "published": "2026-12-31T10:45:05Z",
-       "translated_from": "es",
-       "original_title": "Al menos 65 muertos en una avalancha de nieve en Cachemira",
-       "official": false
-      },
-      {
-       "outlet": "BBC News",
-       "title": "At least 28 dead and dozens missing after avalanche buries Kashmir village",
-       "url": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o?at_medium=RSS&at_campaign=rss",
-       "published": "2026-12-31T10:56:55Z",
-       "official": false
-      }
-     ]
-    },
-    {
-     "id": "dc84fdd39d34",
-     "title": "Tour Bus Plunges into Ravine in Eastern Turkey, Killing 23",
-     "summary": "A passenger bus traveling from Diyarbakir toward Georgia skidded off an icy highway and plunged down a ravine, killing at least 23 people and injuring dozens more.",
-     "importance": 4,
-     "label": "REPORTED",
-     "category": "World",
-     "published": "2026-12-31T10:36:21Z",
-     "outlet_count": 14,
-     "sources": [
-      {
-       "outlet": "New York Times",
-       "title": "Tour Bus Crash in Turkey Kills at Least 23",
-       "url": "https://www.nytimes.com/2026/12/31/world/europe/turkey-bus-crash.html",
-       "published": "2026-12-31T09:13:16Z",
-       "official": false
-      },
-      {
-       "outlet": "BBC News",
-       "title": "Tour bus crashes in Turkey, killing 23 and injuring 25",
-       "url": "https://www.bbc.co.uk/news/articles/cxg55q0zp831o?at_medium=RSS&at_campaign=rss",
-       "published": "2026-12-31T06:09:41Z",
-       "official": false
-      },
-      {
-       "outlet": "The Guardian",
-       "title": "Tour bus cliff crash kills 23 tourists in eastern Turkey",
-       "url": "https://www.theguardian.com/food/2026/dec/31/turkey-bus-crash-tourists-killed",
-       "published": "2026-12-31T06:57:46Z",
-       "official": false
-      },
-      {
-       "outlet": "Euronews",
-       "title": "At least 23 killed as tour bus en route to Tbilisi skids off icy road in eastern Turkey",
-       "url": "https://www.euronews.com/2026/12/31/at-least-23-killed-as-tour-bus-en-route-to-tbilisi-skids-off-icy-road-in-eastern-turkey",
-       "published": "2026-12-31T07:02:15Z",
-       "official": false
-      },
-      {
-       "outlet": "RTÉ News (Ireland)",
-       "title": "23 dead as tour bus plunges off road in Turkey",
-       "url": "https://www.rte.ie/news/2026/1231/1604381-tour-bus-turkey/",
-       "published": "2026-12-31T07:43:18Z",
+       "outlet": "Asahi Shimbun (Japanese)",
+       "title": "\"Next is Shock and Awe, But Overthrowing Cuba is Impossible,\" Says Former Senior CIA Analyst",
+       "url": "http://www.asahi.com/articles/ASVD00664VD0UHBI00LM.html?ref=rss",
+       "published": "2027-01-01T08:00:00Z",
+       "translated_from": "ja",
+       "original_title": "「次は衝撃と畏怖攻撃だが、キューバ打倒は無理」元CIA上級分析官",
        "official": false
       },
       {
        "outlet": "Le Monde (France)",
-       "title": "Turkey: Tour Bus Plunges into Ravine, Leaving 23 Dead and 25 Injured",
-       "url": "https://www.lemonde.fr/international/article/2026/12/31/en-turquie-la-chute-d-un-autocar-de-tourisme-dans-un-ravin-fait-23-morts-et-25-blesses_6826954_3210.html",
-       "published": "2026-12-31T07:47:45Z",
+       "title": "Cuba Can \"Overcome All Obstacles,\" Says Raúl Castro in First Statement Since US Attack",
+       "url": "https://www.lemonde.fr/international/article/2027/01/01/cuba-peut-surmonter-tous-les-obstacles-affirme-raul-castro-dans-sa-premiere-declaration-depuis-l-attaque-americaine_6827288_3210.html",
+       "published": "2027-01-01T08:58:32Z",
        "translated_from": "fr",
-       "original_title": "En Turquie, la chute d’un autocar de tourisme dans un ravin fait 23 morts et 25 blessés",
+       "original_title": "Cuba peut « surmonter tous les obstacles », affirme Raul Castro dans sa première déclaration depuis l’attaque américaine",
        "official": false
       },
       {
        "outlet": "The Straits Times",
-       "title": "23 dead as New Year tour bus plunges off road in north-east Turkey",
-       "url": "https://www.straitstimes.com/world/europe/23-dead-as-new-year-tour-bus-plunges-off-road-in-north-east-turkey",
-       "published": "2026-12-31T07:59:00Z",
+       "title": "Castro says Cuba can ‘overcome all obstacles’ in first message since US strike",
+       "url": "https://www.straitstimes.com/world/raul-castro-says-cuba-can-overcome-all-obstacles-in-first-remarks-since-us-attack",
+       "published": "2027-01-01T09:03:00Z",
        "official": false
       },
       {
-       "outlet": "New York Post",
-       "title": "Tour bus crash on Turkish highway kills 23 people, injures 26",
-       "url": "https://nypost.com/2026/12/31/world-news/turkey-tour-bus-crash-leaves-23-dead-26-injured/",
-       "published": "2026-12-31T08:22:32Z",
+       "outlet": "Euronews",
+       "title": "Raúl Castro says Cuba can 'overcome all obstacles' in first remarks since US attack",
+       "url": "https://www.euronews.com/2027/01/01/raul-castro-says-cuba-can-overcome-all-obstacles-in-first-remarks-since-us-attack",
+       "published": "2027-01-01T09:03:58Z",
        "official": false
       },
       {
        "outlet": "Al Jazeera",
-       "title": "Dozens killed after tour bus plunges down slope in Turkiye",
-       "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/dozens-killed-after-tour-bus-plunges-down-slope-in-turkiye?traffic_source=rss",
-       "published": "2026-12-31T08:30:17Z",
-       "official": false
-      },
-      {
-       "outlet": "Deutsche Welle (Germany)",
-       "title": "Turkey bus crash kills more than 20 on New Year's tour to Georgia",
-       "url": "https://www.dw.com/en/turkey-bus-crash-kills-more-than-20-on-new-year-s-tour-to-georgia/a-80324203?maca=en-rss-en-all-1573-rdf",
-       "published": "2026-12-31T08:31:00Z",
-       "official": false
-      },
-      {
-       "outlet": "NBC News",
-       "title": "At least 23 killed after tourist bus plunges off cliff in Turkey",
-       "url": "https://www.nbcnews.com/world/middle-east/turkey-bus-plunges-cliff-dead-injured-georgia-tbilisi-rcna617200",
-       "published": "2026-12-31T09:10:06Z",
-       "official": false
-      },
-      {
-       "outlet": "Tagesschau (Germany)",
-       "title": "Tour bus plunges down a slope in Turkey",
-       "url": "https://www.tagesschau.de/video/video-1709006.html",
-       "published": "2026-12-31T09:37:02Z",
-       "translated_from": "de",
-       "original_title": "Reisebus stürzt in der Türkei Abhang hinunter",
-       "official": false
-      },
-      {
-       "outlet": "SRF News (Switzerland)",
-       "title": "Bus accident in Turkey - Black ice on road: Tour bus plunges down a slope",
-       "url": "https://www.srf.ch/news/international/busunglueck-in-der-tuerkei-glatteis-auf-strasse-reisebus-stuerzt-abhang-hinunter-23-tote",
-       "published": "2026-12-31T10:09:10Z",
-       "translated_from": "de",
-       "original_title": "Busunglück in der Türkei – Glatteis auf Strasse: Reisebus stürzt Abhang hinunter",
+       "title": "Why is Trump invoking a Cold War-era anti-communist law after Cuba attack?",
+       "url": "https://www.aljazeera.com/news/2027/1/1/why-is-trump-invoking-a-cold-war-era-anti-communist-law-after-cuba-attack?traffic_source=rss",
+       "published": "2027-01-01T10:31:00Z",
        "official": false
       },
       {
        "outlet": "TheJournal.ie (Ireland)",
-       "title": "More than 20 killed after tour bus plunges into ravine in Turkey",
-       "url": "https://www.thejournal.ie/turkey-bus-crash-2-7271933-Dec2026/",
-       "published": "2026-12-31T10:36:21Z",
-       "official": false
-      }
-     ]
-    },
-    {
-     "id": "a0e061bdaddc",
-     "title": "Al Jazeera Cameraman Killed in Drone Strike in Eastern Sudan",
-     "summary": "Al Jazeera camera operator Eltayib Hassan was killed during a drone strike that hit a hotel in Gedaref amid rising regional conflict across Sudan.",
-     "importance": 3,
-     "label": "REPORTED",
-     "category": "World",
-     "published": "2026-12-31T10:52:37Z",
-     "outlet_count": 2,
-     "sources": [
-      {
-       "outlet": "BBC News",
-       "title": "Al Jazeera cameraman killed in drone strike on hotel in Sudan",
-       "url": "https://www.bbc.co.uk/news/articles/cw0kkx3gdgz4o?at_medium=RSS&at_campaign=rss",
-       "published": "2026-12-31T10:52:37Z",
+       "title": "Raul Castro says Cuba can 'overcome all obstacles' in first message since US strike",
+       "url": "https://www.thejournal.ie/raul-castro-cuba-obstacles-us-strike-donald-trump-7272309-Jan2027/",
+       "published": "2027-01-01T10:37:08Z",
        "official": false
       },
       {
-       "outlet": "Al Jazeera",
-       "title": "Al Jazeera journalist killed in Sudan: Remembering 25 fallen colleagues",
-       "url": "https://www.aljazeera.com/news/2026/12/31/al-jazeera-journalist-killed-in-sudan-remembering-25-fallen-colleagues?traffic_source=rss",
-       "published": "2026-12-31T10:37:01Z",
-       "official": false,
-       "also": [
-        {
-         "title": "Al Jazeera mourns cameraman Eltayib Hassan killed in Sudan strike",
-         "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/al-jazeera-mourns-cameraman-eltayib-hassan-killed-in-sudan-strike?traffic_source=rss",
-         "published": "2026-12-31T08:06:57Z"
-        }
-       ]
+       "outlet": "BBC News",
+       "title": "Raúl Castro says Cuba will 'overcome obstacles' as Trump says Castros could leave country",
+       "url": "https://www.bbc.co.uk/news/articles/c6d99l5721g3o?at_medium=RSS&at_campaign=rss",
+       "published": "2027-01-01T10:41:37Z",
+       "official": false
       }
      ]
     },
     {
-     "id": "683d68dd4337",
-     "title": "Chinese Intelligence Leveraged Law Firm Attorney to Target US Diplomats",
-     "summary": "Investigations revealed Chinese intelligence operatives utilized a WilmerHale associate in Beijing to initiate relationships with American diplomats and attempt confidential data gathering.",
-     "importance": 3,
+     "id": "8060ca5d7646",
+     "title": "Massive Avalanche Buries Remote Kashmir Village, Killing More Than 40",
+     "summary": "A devastating avalanche struck a village in Indian-administered Kashmir's Gurez valley, engulfing residential structures under deep snow. Emergency rescue teams have recovered over 40 bodies, with dozens more individuals still unaccounted for.",
+     "importance": 4,
      "label": "REPORTED",
      "category": "World",
-     "published": "2026-12-31T09:36:00Z",
-     "outlet_count": 2,
+     "published": "2027-01-01T10:06:43Z",
+     "outlet_count": 3,
      "sources": [
       {
-       "outlet": "The Straits Times",
-       "title": "Chinese lawyer said to have used sex to spy on US diplomats in Beijing",
-       "url": "https://www.straitstimes.com/world/united-states/chinese-lawyer-said-to-have-used-sex-to-spy-on-us-diplomats-in-beijing",
-       "published": "2026-12-31T09:36:00Z",
+       "outlet": "BBC News",
+       "title": "More than 40 dead and dozens missing in Kashmir avalanche that buried village",
+       "url": "https://www.bbc.co.uk/news/articles/cw0778394981o?at_medium=RSS&at_campaign=rss",
+       "published": "2027-01-01T10:06:43Z",
+       "official": false
+      },
+      {
+       "outlet": "The Diplomat (Asia-Pacific)",
+       "title": "Deadly Avalanche Swallows an Entire Village in Indian Kashmir",
+       "url": "https://thediplomat.com/2027/01/deadly-avalanche-swallows-an-entire-village-in-indian-kashmir/",
+       "published": "2026-12-31T17:38:00Z",
        "official": false
       },
       {
        "outlet": "New York Times",
-       "title": "Chinese Intelligence Used WilmerHale Lawyer to Target U.S. Diplomats With Sex",
-       "url": "https://www.nytimes.com/2026/12/30/us/politics/china-spying-wilmerhale-lawyer.html",
-       "published": "2026-12-30T20:58:41Z",
+       "title": "Deadly Avalanche Smothers Village in Kashmir, With Scores Feared Dead",
+       "url": "https://www.nytimes.com/2026/12/31/world/asia/india-avalanche-kashmir.html",
+       "published": "2026-12-31T20:02:29Z",
        "official": false
       }
      ]
     },
     {
-     "id": "23fd2c385e52",
-     "title": "US Intelligence Conflicted Over Trump's Justification for Cuba Strike",
-     "summary": "Intelligence sources stated analysts have not identified evidence of the covert missile development program President Trump cited when notifying Congress of recent US strikes on Cuba.",
-     "importance": 3,
+     "id": "6f41d175fa9a",
+     "title": "Overnight Israeli Bombardments Across Gaza Leave At Least 14 Dead",
+     "summary": "Fresh Israeli airstrikes hit multiple areas across the Gaza Strip, including a residential home in Gaza City's Al-Tuffah district. Medical officials confirmed at least 14 fatalities, among them two young children and seven members of a single family.",
+     "importance": 4,
      "label": "REPORTED",
      "category": "World",
-     "published": "2026-12-31T10:42:17Z",
+     "published": "2027-01-01T10:54:22Z",
+     "outlet_count": 5,
+     "sources": [
+      {
+       "outlet": "Al Jazeera",
+       "title": "Israeli attacks in Gaza kill 14, including two children",
+       "url": "https://www.aljazeera.com/news/2027/1/1/israeli-attacks-in-gaza-kill-13-including-two-children?traffic_source=rss",
+       "published": "2027-01-01T08:36:29Z",
+       "official": false
+      },
+      {
+       "outlet": "Le Monde (France)",
+       "title": "In Gaza, 13 Dead, Including Two Children Aged 4 and 15, Following Israeli Bombardments and Fire",
+       "url": "https://www.lemonde.fr/international/article/2027/01/01/a-gaza-13-morts-dont-deux-enfants-de-4-et-15-ans-a-la-suite-de-bombardements-et-de-tirs-israeliens_6827287_3210.html",
+       "published": "2027-01-01T08:10:43Z",
+       "translated_from": "fr",
+       "original_title": "A Gaza, 13 morts, dont deux enfants de 4 et 15 ans, à la suite de bombardements et de tirs israéliens",
+       "official": false
+      },
+      {
+       "outlet": "The Hindu",
+       "title": "Israeli strikes in Gaza kill 13 including two children: rescue services",
+       "url": "https://www.thehindu.com/news/international/israeli-strikes-in-gaza-kill-13-including-two-children-rescue-services/article71879624.ece",
+       "published": "2027-01-01T08:55:01Z",
+       "official": false
+      },
+      {
+       "outlet": "El País (Spain)",
+       "title": "Israeli strikes kill at least 12 Gazans, including seven members of the same family",
+       "url": "https://elpais.com/internacional/2027-01-01/al-menos-nueve-gazaties-entre-ellos-un-nino-mueren-en-un-bombardeo-israeli.html",
+       "published": "2027-01-01T10:13:51Z",
+       "translated_from": "es",
+       "original_title": "Varios ataques de Israel matan al menos a 12 gazatíes, entre ellos siete miembros de una misma familia",
+       "official": false
+      },
+      {
+       "outlet": "CBC News",
+       "title": "7 members of the same family among 14 killed in Israeli strikes across Gaza: health officials",
+       "url": "https://www.cbc.ca/news/world/israeli-strikes-gaza-january-1-9.7478867?cmp=rss",
+       "published": "2027-01-01T10:54:22Z",
+       "official": false
+      }
+     ]
+    },
+    {
+     "id": "fada9e88edcd",
+     "title": "United Kingdom Phased Generational Tobacco Prohibition Formally Enters Force",
+     "summary": "A landmark British statute prohibiting tobacco sales to anyone born on or after January 1, 2009, took effect on New Year's Day. The law establishes a permanently rising legal purchase age aimed at eradicating cigarette use in subsequent generations.",
+     "importance": 3,
+     "label": "CONFIRMED",
+     "category": "World",
+     "published": "2027-01-01T09:41:06Z",
      "outlet_count": 2,
      "sources": [
       {
-       "outlet": "Mainichi Shimbun (Japanese)",
-       "title": "Trump Notifies Congress of Cuba Strike, Cuban President Defiant",
-       "url": "https://mainichi.jp/articles/20261231/k00/00m/030/105000c",
-       "published": "2026-12-31T10:42:17Z",
-       "translated_from": "ja",
-       "original_title": "トランプ氏、キューバ攻撃を議会に通知 キューバ大統領は屈せず",
+       "outlet": "Al Jazeera",
+       "title": "Groundbreaking law to create ‘smoke-free’ generation in the UK comes into force",
+       "url": "https://www.aljazeera.com/news/2027/1/1/groundbreaking-law-to-create-smoke-free-generation-in-the-uk-comes-into-force?traffic_source=rss",
+       "published": "2027-01-01T09:41:06Z",
        "official": false
       },
       {
-       "outlet": "The Japan Times",
-       "title": "U.S. intelligence has not found Cuba is developing missiles cited by Trump, sources say",
-       "url": "https://www.japantimes.co.jp/news/2026/12/31/world/us-intelligence-no-cuba-missiles/",
-       "published": "2026-12-31T08:10:00Z",
+       "outlet": "The Straits Times",
+       "title": "Law creating ‘smoke-free generation’ enters force in Britain",
+       "url": "https://www.straitstimes.com/world/europe/law-creating-smoke-free-generation-enters-force-in-britain",
+       "published": "2027-01-01T06:05:00Z",
        "official": false
       }
      ]
     },
     {
-     "id": "d18926657057",
-     "title": "Global Cities Ring in 2027 Amid Tightened Security and Fireworks Displays",
-     "summary": "Major urban centers across the Pacific, Asia, and the Middle East commenced New Year celebrations with midnight light shows, welcoming 2027 under heavy public safety measures.",
-     "importance": 2,
+     "id": "7ae2432c9a0e",
+     "title": "Pope Leo XIV Urges Rejection of 'Worship of Power' in New Year Papal Address",
+     "summary": "Pope Leo XIV marked the start of 2027 with a solemn homily at St. Peter's Basilica condemning authoritarian aggression and global conflicts. The pontiff warned that geopolitical obsessions with dominance threaten international peace and humanitarian survival.",
+     "importance": 3,
      "label": "REPORTED",
      "category": "World",
-     "published": "2026-12-31T10:38:07Z",
+     "published": "2027-01-01T10:44:07Z",
      "outlet_count": 3,
      "sources": [
       {
-       "outlet": "The Hindu",
-       "title": "New Year celebrations LIVE: World rings in 2027",
-       "url": "https://www.thehindu.com/news/international/new-year-celebrations-across-world-2027/article71876204.ece",
-       "published": "2026-12-31T10:35:04Z",
+       "outlet": "Newsweek",
+       "title": "Pope Leo Issues Warning About Power in New Year Message",
+       "url": "https://www.newsweek.com/pope-leo-warning-power-new-year-message-12908413",
+       "published": "2027-01-01T10:31:26Z",
        "official": false
       },
       {
-       "outlet": "Deutsche Welle (Germany)",
-       "title": "New Year's Eve live: World ushers in 2027",
-       "url": "https://www.dw.com/en/new-year-s-eve-live-world-ushers-in-2027/live-80324032?maca=en-rss-en-all-1573-rdf",
-       "published": "2026-12-31T07:40:00Z",
+       "outlet": "The Straits Times",
+       "title": "Pope warns against 'worship of power' in New Year homily",
+       "url": "https://www.straitstimes.com/world/europe/pope-warns-against-worship-of-power-in-new-year-homily",
+       "published": "2027-01-01T09:53:14Z",
        "official": false
       },
       {
-       "outlet": "Al Jazeera",
-       "title": "Photos: New Year 2027 celebrations around the world",
-       "url": "https://www.aljazeera.com/gallery/2026/12/31/photos-new-year-2027-celebrations-around-the-world?traffic_source=rss",
-       "published": "2026-12-31T10:38:07Z",
+       "outlet": "ABC News",
+       "title": "Pope in New Year's message urges peace for world dominated by 'worship of power'",
+       "url": "https://abcnews.com/International/wireStory/pope-new-years-message-urges-peace-salvation-world-139296418",
+       "published": "2027-01-01T10:44:07Z",
+       "official": false
+      }
+     ]
+    },
+    {
+     "id": "6a0d5d81c6ed",
+     "title": "Cities Across the Globe Welcome 2027 With Midnight Celebrations Under Tight Security",
+     "summary": "Metropolises from Sydney to Rio de Janeiro rang in 2027 with large-scale fireworks and public gatherings. Authorities deployed heavy municipal security cordons, with events transpiring largely peacefully alongside isolated localized disturbances.",
+     "importance": 2,
+     "label": "REPORTED",
+     "category": "World",
+     "published": "2027-01-01T10:52:49Z",
+     "outlet_count": 10,
+     "sources": [
+      {
+       "outlet": "New York Times",
+       "title": "New Year’s 2027: Celebrations Around the World",
+       "url": "https://www.nytimes.com/2026/12/31/world/new-years-2027-celebrations-photos.html",
+       "published": "2027-01-01T08:55:18Z",
+       "official": false
+      },
+      {
+       "outlet": "CNA (Singapore)",
+       "title": "World welcomes 2027 with fireworks and hopes for peace",
+       "url": "https://www.channelnewsasia.com/world/new-year-celebrations-2027-fireworks-sydney-6744736",
+       "published": "2026-12-31T11:39:00Z",
+       "official": false
+      },
+      {
+       "outlet": "The Guardian",
+       "title": "New year celebrations around the world",
+       "url": "https://www.theguardian.com/uk-news/gallery/2026/dec/31/new-year-celebrations-around-the-world-in-pictures",
+       "published": "2026-12-31T21:44:20Z",
+       "official": false
+      },
+      {
+       "outlet": "CBC News",
+       "title": "World welcomes 2027 with fireworks and celebration",
+       "url": "https://www.cbc.ca/news/world/new-years-celebrations-2027-9.7478548?cmp=rss",
+       "published": "2026-12-31T21:50:40Z",
+       "official": false
+      },
+      {
+       "outlet": "NBC News",
+       "title": "Watch New Year’s 2027 celebrations from around the world in 3 minutes",
+       "url": "https://www.nbcnews.com/video/watch-new-year-s-2027-celebrations-from-around-the-world-in-3-minutes-276160581656",
+       "published": "2027-01-01T00:42:49Z",
+       "official": false
+      },
+      {
+       "outlet": "TheJournal.ie (Ireland)",
+       "title": "World welcomes 2027 with spectacular fireworks displays",
+       "url": "https://www.thejournal.ie/world-welcomes-2027-fireworks-happy-new-year-7272239-Jan2027/",
+       "published": "2027-01-01T07:27:28Z",
+       "official": false
+      },
+      {
+       "outlet": "CBS News",
+       "title": "New Year's celebrations ring in 2027 around the world. See the photos.",
+       "url": "https://www.cbsnews.com/news/new-years-eve-2027-world-celebrations-photos/",
+       "published": "2027-01-01T08:22:17Z",
+       "official": false
+      },
+      {
+       "outlet": "Corriere della Sera (Italy)",
+       "title": "New Year 2027 around the world, from Sydney to Rio de Janeiro: The most beautiful images of the celebrations",
+       "url": "https://www.corriere.it/esteri/26_dicembre_31/capodanno-2027-nel-mondo-da-auckland-a-sydney-le-immagini-dei-primi-festeggiamenti-e01c0174-cb21-4b3a-a6dc-ff8d640f1xlk.shtml",
+       "published": "2027-01-01T10:31:21Z",
+       "translated_from": "it",
+       "original_title": "Capodanno 2027 nel mondo, da Sydney a Rio de Janeiro: le immagini più belle dei festeggiamenti",
+       "official": false
+      },
+      {
+       "outlet": "Tagesschau (Germany)",
+       "title": "New Year celebrations: Germany welcomes the new year",
+       "url": "https://www.tagesschau.de/inland/gesellschaft/neues-jahr-deutschland-2027-berlin-100.html",
+       "published": "2027-01-01T10:52:49Z",
+       "translated_from": "de",
+       "original_title": "Neujahrsfeiern: Deutschland begrüßt das neue Jahr",
        "official": false
       }
      ]
@@ -1497,116 +1453,163 @@
    "name": "Europe",
    "stories": [
     {
-     "id": "23f73e41330e",
-     "title": "Italian Police Seize Metric Tons of Dangerous Illegal New Year Fireworks",
-     "summary": "Law enforcement agencies across Italy confiscated multiple batches of uncertified explosives ahead of New Year's Eve, including powerful custom fireworks manufactured to mark Napoli soccer club's centenary.",
-     "importance": 3,
-     "label": "REPORTED",
+     "id": "2740526f0e3d",
+     "title": "Lithuania Assumes Rotating EU Council Presidency Centering European Defense and Ukraine Aid",
+     "summary": "Lithuania formally took over the six-month rotating presidency of the Council of the European Union from Ireland. The Baltic government announced that hardening European defense capabilities and securing robust long-term military assistance for Ukraine will top its executive agenda.",
+     "importance": 4,
+     "label": "CONFIRMED",
      "category": "Europe",
-     "published": "2026-12-31T10:54:23Z",
+     "published": "2027-01-01T10:01:02Z",
      "outlet_count": 2,
      "sources": [
       {
-       "outlet": "ANSA English (Italy)",
-       "title": "Illegal fireworks seized across Italy",
-       "url": "https://www.ansa.it/english/news/general_news/2026/12/31/illegal-fireworks-seized-across-italy_a46d1560-b945-42e2-b2bf-462b5881be22.html",
-       "published": "2026-12-31T10:54:23Z",
-       "official": false,
-       "also": [
-        {
-         "title": "Illegal fireworks seized across Italy",
-         "url": "https://www.ansa.it/english/news/2026/12/31/illegal-fireworks-seized-across-italy_71bdeeea-63e0-45c2-b56d-fe0cf3613214.html",
-         "published": "2026-12-31T10:54:23Z"
-        }
-       ]
+       "outlet": "RFI (France)",
+       "title": "Lithuania takes over EU presidency with defence and Ukraine high on agenda",
+       "url": "https://www.rfi.fr/en/international/20270101-lithuania-takes-the-helm-a-frontline-state-chairs-the-eu",
+       "published": "2027-01-01T10:01:02Z",
+       "official": false
       },
       {
-       "outlet": "The Guardian",
-       "title": "Italian police detonate several tonnes of illegal fireworks",
-       "url": "https://www.theguardian.com/world/video/2026/dec/30/italian-police-detonate-several-tonnes-of-fireworks-video",
-       "published": "2026-12-30T14:40:22Z",
+       "outlet": "LRT English (Lithuania)",
+       "title": "Results, not declarations: Lithuania takes on six-month EU presidency",
+       "url": "https://www.lrt.lt/en/news-in-english/19/3161137/results-not-declarations-lithuania-takes-on-six-month-eu-presidency",
+       "published": "2027-01-01T06:00:00Z",
        "official": false
       }
      ]
     },
     {
-     "id": "3daea7503725",
-     "title": "New Mexico Report Details Epstein Trafficking Operations Linking to the UK",
-     "summary": "State investigative records published fresh allegations that Jeffrey Epstein trafficked a woman from the United Kingdom to his Zorro Ranch in New Mexico in the early 2000s.",
+     "id": "58fbac861c70",
+     "title": "Dutch Lenders Rabobank and NIBC Restrict Online Savings Accounts Amid Cyber Threat Alert",
+     "summary": "Rabobank restricted digital actions on client savings accounts while investment bank NIBC pulled its portal offline as a protective safeguard against an active cyber threat. Financial authorities in the Netherlands are monitoring the incident to prevent disruption to core retail banking.",
      "importance": 3,
      "label": "REPORTED",
      "category": "Europe",
-     "published": "2026-12-31T10:47:07Z",
+     "published": "2027-01-01T10:15:00Z",
+     "outlet_count": 2,
+     "sources": [
+      {
+       "outlet": "NL Times (Netherlands)",
+       "title": "Rabobank limits savings services, NIBC takes platform offline amid cyber threat",
+       "url": "https://nltimes.nl/2027/01/01/rabobank-limits-savings-services-nibc-takes-platform-offline-amid-cyber-threat",
+       "published": "2027-01-01T10:15:00Z",
+       "official": false
+      },
+      {
+       "outlet": "DutchNews.nl (Netherlands)",
+       "title": "Rabobank halts new savings accounts as NIBC takes site offline",
+       "url": "https://www.dutchnews.nl/2027/01/rabobank-halts-new-savings-accounts-as-nibc-takes-site-offline/",
+       "published": "2027-01-01T09:56:46Z",
+       "official": false
+      }
+     ]
+    },
+    {
+     "id": "bfdecc2d923c",
+     "title": "Storm Eric Delivers Blizzard Conditions, Severe Winds, and Flooding to the British Isles",
+     "summary": "The UK Met Office issued widespread weather alerts as Storm Eric brought heavy snow to the Midlands and gale-force gusts across coastal England and Wales. The storm triggered severe transit disruptions and an avalanche incident in the Scottish Cairngorms.",
+     "importance": 3,
+     "label": "REPORTED",
+     "category": "Europe",
+     "published": "2027-01-01T10:18:09Z",
      "outlet_count": 2,
      "sources": [
       {
        "outlet": "The Guardian",
-       "title": "Epstein allegedly trafficked woman from UK to New Mexico ranch, report says",
-       "url": "https://www.theguardian.com/us-news/2026/dec/31/epstein-allegedly-trafficked-woman-from-uk-to-new-mexico-ranch-report-says",
-       "published": "2026-12-31T10:47:07Z",
+       "title": "Storm Eric ushers in UK new year with snow, ice and wind warnings",
+       "url": "https://www.theguardian.com/uk-news/2027/jan/01/storm-eric-ushers-in-uk-new-year-with-snow-ice-and-wind-warnings",
+       "published": "2027-01-01T10:18:09Z",
        "official": false
       },
       {
        "outlet": "BBC News",
-       "title": "UK woman trafficked to Epstein ranch, New Mexico investigation alleges",
-       "url": "https://www.bbc.co.uk/news/articles/c39ww88kpjpro?at_medium=RSS&at_campaign=rss",
-       "published": "2026-12-31T10:11:44Z",
+       "title": "Storm Eric brings snow and strong wind warnings for parts of UK",
+       "url": "https://www.bbc.co.uk/news/articles/c9vgg7l80jjdo?at_medium=RSS&at_campaign=rss",
+       "published": "2027-01-01T10:15:18Z",
        "official": false
       }
      ]
     },
     {
-     "id": "d6adb348f539",
-     "title": "French Driver's Licensing Portal Temporarily Taken Offline Over Cyber Incident",
-     "summary": "French administrative authorities suspended national driver's license processing services as a precautionary measure following suspected intrusion activity, confirming no civilian data was exfiltrated.",
+     "id": "b3ec472a14ca",
+     "title": "Explosions and Fireworks Disturbances Injure Dozens During New Year Festivities in France and Netherlands",
+     "summary": "A bonfire explosion in Montataire, France, left 23 people injured, including six with severe wounds, during midnight gatherings. In the Netherlands, widespread defiance of municipal consumer fireworks bans resulted in localized riots, injuries, and multiple arrests.",
      "importance": 3,
      "label": "REPORTED",
      "category": "Europe",
-     "published": "2026-12-31T10:38:12Z",
+     "published": "2027-01-01T10:48:10Z",
      "outlet_count": 2,
      "sources": [
       {
-       "outlet": "franceinfo (France)",
-       "title": "Driver's License Processing Site Temporarily Suspended Following Cyberattack Suspicions",
-       "url": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/le-site-de-traitement-des-permis-de-conduire-suspendu-apres-une-suspicion-de-cyberattaque_8351030.html#xtor=RSS-3-[lestitres]",
-       "published": "2026-12-31T10:38:12Z",
-       "translated_from": "fr",
-       "original_title": "Le site de traitement des permis de conduire temporairement suspendu après une suspicion de cyberattaque",
+       "outlet": "ERT News (Greece)",
+       "title": "France: 23 injured in explosion at New Year's bonfire – Disturbances in the Netherlands despite fireworks ban",
+       "url": "https://www.ertnews.gr/eidiseis/diethni/gallia-23-traymaties-apo-ekriksi-se-protoxroniatiki-fotia-epeisodia-stin-ollandia-para-tin-apagoreysi-ton-pyrotexnimaton/",
+       "published": "2027-01-01T10:48:10Z",
+       "translated_from": "el",
+       "original_title": "Γαλλία: 23 τραυματίες από έκρηξη σε πρωτοχρονιάτικη φωτιά – Επεισόδια στην Ολλανδία παρά την απαγόρευση των πυροτεχνημάτων",
        "official": false
       },
       {
-       "outlet": "Le Monde (France)",
-       "title": "Cyberattack: Driver's License Processing Site Suspended Preventively, Announces Laurent Nuñez",
-       "url": "https://www.lemonde.fr/pixels/article/2026/12/31/cyberattaque-le-site-de-traitement-des-permis-de-conduire-suspendu-preventivement-annonce-laurent-nunez_6826957_4408996.html",
-       "published": "2026-12-31T08:53:55Z",
-       "translated_from": "fr",
-       "original_title": "Cyberattaque : le site de traitement des permis de conduire suspendu préventivement, annonce Laurent Nuñez",
+       "outlet": "Tagesschau (Germany)",
+       "title": "Despite Ban, Dead and Injured from Fireworks in the Netherlands",
+       "url": "https://www.tagesschau.de/ausland/europa/niederlande-silvester-boellerverbot-toter-100.html",
+       "published": "2027-01-01T08:49:42Z",
+       "translated_from": "de",
+       "original_title": "Trotz Verbots - Toter und Verletzte bei Böllerei in den Niederlande",
        "official": false
       }
      ]
     },
     {
-     "id": "fbc5005ed77b",
-     "title": "Dutch ASN Bank Halts New Customer Onboarding Amid Cybercrime Threat",
-     "summary": "Netherlands-based ASN Bank temporarily ceased accepting new bank account applications, citing escalating automated fraud and cybercrime campaigns targeting its digital enrollment systems.",
-     "importance": 3,
+     "id": "584ea51cad9e",
+     "title": "Switzerland Commemorates Anniversary of Fatal Crans-Montana Ski Resort Bar Fire",
+     "summary": "Bereaved families and survivors gathered in the Alpine resort of Crans-Montana to mark one year since the Le Constellation bar blaze that claimed 41 lives and injured 115. Swiss officials reiterated ongoing commitments to enforce stricter fire safety and crowd regulations in Alpine venues.",
+     "importance": 2,
      "label": "REPORTED",
      "category": "Europe",
-     "published": "2026-12-31T10:04:04Z",
-     "outlet_count": 2,
+     "published": "2027-01-01T09:24:14Z",
+     "outlet_count": 6,
      "sources": [
       {
-       "outlet": "DutchNews.nl (Netherlands)",
-       "title": "ASN Bank shuts out new customers over cybercrime threat",
-       "url": "https://www.dutchnews.nl/2026/12/asn-bank-shuts-out-new-customers-over-cybercrime-threat/",
-       "published": "2026-12-31T10:04:04Z",
+       "outlet": "RTÉ News (Ireland)",
+       "title": "Survivors mark first anniversary of Swiss bar fire",
+       "url": "https://www.rte.ie/news/2027/0101/1604448-switzerland-fire/",
+       "published": "2027-01-01T07:02:04Z",
        "official": false
       },
       {
-       "outlet": "NL Times (Netherlands)",
-       "title": "ASN Bank suspends new account applications amid cybercrime threat",
-       "url": "https://nltimes.nl/2026/12/31/asn-bank-suspends-new-account-applications-amid-cybercrime-threat",
-       "published": "2026-12-31T09:00:00Z",
+       "outlet": "RFI (France)",
+       "title": "A year after Swiss bar fire, survivors rebuild their lives and await justice",
+       "url": "https://www.rfi.fr/en/international/20261231-a-year-after-swiss-bar-fire-survivors-rebuild-their-lives-and-await-justice-crans-montana-fire",
+       "published": "2026-12-31T17:05:44Z",
+       "official": false
+      },
+      {
+       "outlet": "France 24",
+       "title": "Survivors, bereaved mark anniversary of deadly Crans-Montana bar fire",
+       "url": "https://www.france24.com/en/europe/20270101-survivors-bereaved-mark-anniversary-of-deadly-crans-montana-bar-fire",
+       "published": "2027-01-01T03:16:07Z",
+       "official": false
+      },
+      {
+       "outlet": "CNA (Singapore)",
+       "title": "'Don't forget': Survivors, bereaved mark Swiss bar fire a year on",
+       "url": "https://www.channelnewsasia.com/world/switzerland-bar-fire-memorial-survivors-6745596",
+       "published": "2027-01-01T04:36:48Z",
+       "official": false
+      },
+      {
+       "outlet": "New York Post",
+       "title": "Mourners gather at Swiss Alpine ski resort to mark anniversary of nightclub fire that left 41 dead",
+       "url": "https://nypost.com/2027/01/01/world-news/mourners-mark-anniversary-of-deadly-swiss-new-years-fire-at-crans-montana-ski-resort/",
+       "published": "2027-01-01T09:23:08Z",
+       "official": false
+      },
+      {
+       "outlet": "TheJournal.ie (Ireland)",
+       "title": "Survivors mark first anniversary of deadly fire at Swiss ski resort bar",
+       "url": "https://www.thejournal.ie/survivors-mark-first-anniversary-swiss-bar-fire-crans-montana-7272286-Jan2027/",
+       "published": "2027-01-01T09:24:14Z",
        "official": false
       }
      ]
@@ -1617,135 +1620,192 @@
    "name": "Japan",
    "stories": [
     {
-     "id": "5ed07d795f21",
-     "title": "Fujitsu Commits $1.8 Billion to Expand Domestic Quantum Computing",
-     "summary": "Fujitsu outlined a multi-billion-dollar roadmap to build advanced quantum computing infrastructure across Japan to accelerate enterprise hardware adoption.",
+     "id": "f25b9dfc0c6e",
+     "title": "Winter Storms and Severe Blizzards Paralyze Transport and Cause Injuries Across Japan",
+     "summary": "Intense winter low-pressure systems brought heavy snow along the Sea of Japan coast and violent gusts to the Kanto region, causing railway suspensions across the Tokyo metropolitan area. Falling tree branches injured several New Year visitors at Meiji Jingu shrine, and high winds disrupted regional athletic events.",
      "importance": 4,
      "label": "REPORTED",
      "category": "Japan",
-     "published": "2026-12-31T11:00:52Z",
-     "outlet_count": 1,
+     "published": "2027-01-01T10:14:39Z",
+     "outlet_count": 2,
      "sources": [
-      {
-       "outlet": "Nikkei Asia",
-       "title": "Fujitsu plans $1.8bn quantum computing build-up in Japan",
-       "url": "https://asia.nikkei.com/business/technology/fujitsu-plans-1.8bn-quantum-computing-build-up-in-japan",
-       "published": "2026-12-31T11:00:52Z",
-       "official": false
-      }
-     ]
-    },
-    {
-     "id": "44bd4a0b30b3",
-     "title": "Fujifilm to Roll Out Real-Time AI Diagnostics Across Medical Imaging Fleet",
-     "summary": "Fujifilm announced the integration of real-time clinical AI diagnostics into its commercial imaging hardware, assisting radiologists in identifying acute conditions during live scans.",
-     "importance": 3,
-     "label": "REPORTED",
-     "category": "Japan",
-     "published": "2026-12-31T11:00:52Z",
-     "outlet_count": 1,
-     "sources": [
-      {
-       "outlet": "Nikkei Asia",
-       "title": "Fujifilm to deploy real-time AI diagnostics in medical imaging",
-       "url": "https://asia.nikkei.com/business/technology/artificial-intelligence/fujifilm-to-deploy-real-time-ai-diagnostics-in-medical-imaging",
-       "published": "2026-12-31T11:00:52Z",
-       "official": false
-      }
-     ]
-    },
-    {
-     "id": "f619649d9911",
-     "title": "Severe Blizzards and Heavy Snow Disrupt Holiday Travel Across Japan",
-     "summary": "A fierce winter pressure system brought heavy snow and high winds to coastal regions along the Sea of Japan, disrupting train schedules and domestic flights over the New Year holiday.",
-     "importance": 3,
-     "label": "REPORTED",
-     "category": "Japan",
-     "published": "2026-12-31T10:58:02Z",
-     "outlet_count": 3,
-     "sources": [
-      {
-       "outlet": "Mainichi Shimbun (Japanese)",
-       "title": "Heavy Snow Expected Around New Year's Day, Travelers Warned",
-       "url": "https://mainichi.jp/articles/20261231/k00/00m/040/080000c",
-       "published": "2026-12-31T10:58:02Z",
-       "translated_from": "ja",
-       "original_title": "元日から1週間ほど大雪の恐れ 「ドカ雪」も Uターン時注意を",
-       "official": false
-      },
-      {
-       "outlet": "The Japan Times",
-       "title": "Major winter storm to hit parts of Japan over New Year holidays",
-       "url": "https://www.japantimes.co.jp/news/2026/12/31/japan/japan-new-year-major-winter-storm/",
-       "published": "2026-12-31T09:03:00Z",
-       "official": false
-      },
       {
        "outlet": "NHK News (Japanese)",
-       "title": "Heavy snow and fierce blizzards from New Year's Day; caution advised for transport disruptions amid strong winter pressure pattern",
-       "url": "https://news.web.nhk/newsweb/na/nd-20261231de99563",
-       "published": "2026-12-31T10:03:00Z",
+       "title": "Live coverage across regions: Residents urged to be on alert for heavy snow and severe blizzards",
+       "url": "https://news.web.nhk/newsweb/na/nd-20261231de99714",
+       "published": "2027-01-01T10:14:39Z",
        "translated_from": "ja",
-       "original_title": "元日から大雪や猛吹雪 交通影響に警戒を 強い冬型の気圧配置",
+       "original_title": "【ライブ配信 各地の様子】大雪や非常に強い風 猛吹雪に警戒を",
+       "official": false,
+       "also": [
+        {
+         "title": "Heavy snow and blizzards hit Sea of Japan side from northern to western regions, raising concerns over traffic gridlock",
+         "url": "https://news.web.nhk/newsweb/na/nd-20261231de99806",
+         "published": "2027-01-01T10:12:00Z",
+         "translated_from": "ja",
+         "original_title": "北日本～西日本の日本海側中心に大雪 猛吹雪も 立往生など警戒"
+        },
+        {
+         "title": "Tree collapses at Meiji Jingu shrine, injuring multiple people amid apparent strong winds; debris also flies in Maebashi",
+         "url": "https://news.web.nhk/newsweb/na/nd-20270101de00045",
+         "published": "2027-01-01T09:45:00Z",
+         "translated_from": "ja",
+         "original_title": "明治神宮で倒木 複数人けが 強風の影響か 前橋では飛来物も"
+        },
+        {
+         "title": "Metropolitan Area Railways Suspend Operations Due to Strong Winds",
+         "url": "https://news.web.nhk/newsweb/na/nd-20270101de00041",
+         "published": "2027-01-01T09:15:43Z",
+         "translated_from": "ja",
+         "original_title": "首都圏の鉄道 強風の影響で運転見合わせ相次ぐ"
+        }
+       ]
+      },
+      {
+       "outlet": "Asahi Shimbun (Japanese)",
+       "title": "Strong Winds Hit Various Parts of Kanto Region Since New Year's Day, Several Injured by Fallen Trees at Meiji Jingu",
+       "url": "http://www.asahi.com/articles/ASW1124MWW11OXIE00CM.html?ref=rss",
+       "published": "2027-01-01T07:33:05Z",
+       "translated_from": "ja",
+       "original_title": "元日から関東各地で強風相次ぐ 明治神宮では倒木で複数のけが人",
        "official": false
       }
      ]
     },
     {
-     "id": "ce4966ba2410",
-     "title": "Japan's Entering Adult Cohort Reaches Fourth Lowest Level on Record",
-     "summary": "Government population estimates project approximately 1.1 million citizens will turn 18 in 2027, illustrating persistent demographic decline across the country.",
+     "id": "c1ce62100654",
+     "title": "Japanese Yen Closes 2026 at Historic 40-Year Low Against the US Dollar",
+     "summary": "The yen concluded the calendar year at its weakest closing level against the US dollar in four decades, driven by persistent interest rate differentials. Financial analysts note the prolonged weakness continues to pressure household import costs despite boosting exporter earnings.",
+     "importance": 4,
+     "label": "REPORTED",
+     "category": "Japan",
+     "published": "2027-01-01T11:00:46Z",
+     "outlet_count": 1,
+     "sources": [
+      {
+       "outlet": "Nikkei Asia",
+       "title": "Yen closes 2026 at 40-year-end low against dollar, but not weakest major currency",
+       "url": "https://asia.nikkei.com/business/markets/currencies/yen-closes-2026-at-40-year-end-low-against-dollar-but-not-weakest-major-currency",
+       "published": "2027-01-01T11:00:46Z",
+       "official": false
+      }
+     ]
+    },
+    {
+     "id": "b1af2d258a6e",
+     "title": "South Korea Eclipses Japan in Total Annual Export Volume for 2026",
+     "summary": "Annual trade data shows South Korea reached $1.193 trillion in total exports for 2026, officially surpassing Japan to become the world's fourth-largest exporter. Strong global demand for advanced semiconductors and automotive components powered the shift.",
      "importance": 3,
      "label": "REPORTED",
      "category": "Japan",
-     "published": "2026-12-31T09:38:52Z",
+     "published": "2027-01-01T09:43:42Z",
      "outlet_count": 1,
      "sources": [
       {
        "outlet": "Mainichi Shimbun (Japanese)",
-       "title": "Population estimates show 1.1 million new adults for 2027, the fourth lowest on record",
-       "url": "https://mainichi.jp/articles/20261231/k00/00m/040/077000c",
-       "published": "2026-12-31T09:38:52Z",
+       "title": "South Korea surpasses Japan in 2026 export volume, reaching $1.1931 trillion to rank 4th globally",
+       "url": "https://mainichi.jp/articles/20270101/k00/00m/030/123000c",
+       "published": "2027-01-01T09:43:42Z",
        "translated_from": "ja",
-       "original_title": "2027年の新成人は110万人 過去4番目の少なさ 人口推計",
+       "original_title": "韓国26年輸出額で日本超え 1兆1931億ドルで世界4位へ",
        "official": false
       }
      ]
     },
     {
-     "id": "a56bd91e8777",
-     "title": "Studio Toho Shares Outperform Tech Sector on Godzilla and Anime Momentum",
-     "summary": "Entertainment powerhouse Toho outperformed Japanese tech benchmarks through 2026 as international theatrical revenues and anime intellectual property drew institutional capital away from speculative AI bets.",
-     "importance": 2,
+     "id": "28cdd36fb099",
+     "title": "Prime Minister Takaichi Faces Critical Political Tests Ahead of Spring Local Elections",
+     "summary": "Prime Minister Sanae Takaichi begins the year managing a minority ruling coalition in the House of Councillors while bracing for April's nationwide local elections. The administration must negotiate key budget and policy measures with opposition parties amid voter concerns over living costs.",
+     "importance": 3,
      "label": "REPORTED",
      "category": "Japan",
-     "published": "2026-12-31T09:32:00Z",
-     "outlet_count": 1,
+     "published": "2027-01-01T10:37:50Z",
+     "outlet_count": 2,
      "sources": [
       {
+       "outlet": "NHK News (Japanese)",
+       "title": "[Political situation this year] Prime Minister Takaichi's re-election in leadership race is focus, cooperation is challenge for opposition",
+       "url": "https://news.web.nhk/newsweb/na/nd-20270101de00048",
+       "published": "2027-01-01T10:37:50Z",
+       "translated_from": "ja",
+       "original_title": "【ことしの政局】高市首相 総裁選で再選焦点 野党は連携が課題",
+       "official": false
+      },
+      {
        "outlet": "The Japan Times",
-       "title": "Toho tops tech stocks with a little help from anime hits and Godzilla",
-       "url": "https://www.japantimes.co.jp/business/2026/12/31/companies/yearender-toho-stock/",
-       "published": "2026-12-31T09:32:00Z",
+       "title": "April local elections to test resilience of Takaichi and ruling bloc",
+       "url": "https://www.japantimes.co.jp/news/2027/01/01/japan/politics/spring-local-elections/",
+       "published": "2027-01-01T08:08:00Z",
        "official": false
       }
      ]
     },
     {
-     "id": "8e7317989601",
-     "title": "Japan Prepares National Registry to Connect Urban Residents to Rural Towns",
-     "summary": "Municipalities across Japan are finalizing preparations for a March 2027 government program encouraging urban citizens to register and participate in local rural development and civic activities.",
+     "id": "0370ccd9fa2d",
+     "title": "Japan Expands Autonomous Robotaxi Framework to Assist Depopulated Aging Regions",
+     "summary": "Transport authorities have opened new regulatory pathways for autonomous commercial robotaxis to operate in rural prefectures facing public transit driver shortages. Municipalities are evaluating whether autonomous fleets can sustainably serve aging populations outside urban centers.",
      "importance": 2,
      "label": "REPORTED",
      "category": "Japan",
-     "published": "2026-12-31T09:18:00Z",
+     "published": "2027-01-01T11:00:46Z",
      "outlet_count": 1,
      "sources": [
       {
-       "outlet": "The Japan Times",
-       "title": "Municipalities prepare ahead of system to draw external participants to local events",
-       "url": "https://www.japantimes.co.jp/news/2026/12/31/japan/society/japan-local-govts-outsider-registration/",
-       "published": "2026-12-31T09:18:00Z",
+       "outlet": "Nikkei Asia",
+       "title": "Japan opens door to robotaxis, but can they save aging communities?",
+       "url": "https://asia.nikkei.com/business/automobiles/japan-opens-door-to-robotaxis-but-can-they-save-aging-communities",
+       "published": "2027-01-01T11:00:46Z",
+       "official": false
+      }
+     ]
+    },
+    {
+     "id": "bb7080cb1b85",
+     "title": "Japan Post Announces General Postage Rate Hike Planned for Autumn 2027",
+     "summary": "Japan Post outlined plans to raise standard postcard fees to 120 yen and letter post to 140 yen starting in October. The increases reflect declining physical mail volumes and rising transportation and labor expenses.",
+     "importance": 2,
+     "label": "REPORTED",
+     "category": "Japan",
+     "published": "2027-01-01T09:36:22Z",
+     "outlet_count": 1,
+     "sources": [
+      {
+       "outlet": "Asahi Shimbun (Japanese)",
+       "title": "Postcards to 120 yen, letters to 140 yen: Postal rates expected to rise in October",
+       "url": "http://www.asahi.com/articles/ASW1131X9W11ULFA004M.html?ref=rss",
+       "published": "2027-01-01T09:36:22Z",
+       "translated_from": "ja",
+       "original_title": "はがき120円、封書140円に 郵便料金、10月に値上げへ",
+       "official": false
+      }
+     ]
+    },
+    {
+     "id": "385654dad433",
+     "title": "Five Family Members Confirmed Dead in Hokkaido Newspaper Delivery Office Blaze",
+     "summary": "Police in Hokkaido identified five bodies recovered from a New Year fire that consumed a local newspaper delivery agency and residence. The victims, members of a single family, ranged in age from six to 74 years old.",
+     "importance": 2,
+     "label": "REPORTED",
+     "category": "Japan",
+     "published": "2027-01-01T09:47:00Z",
+     "outlet_count": 2,
+     "sources": [
+      {
+       "outlet": "Mainichi Shimbun (Japanese)",
+       "title": "Bodies identified as five people ranging from ages 6 to 74 in Hokkaido newspaper delivery shop fire",
+       "url": "https://mainichi.jp/articles/20270101/k00/00m/040/128000c",
+       "published": "2027-01-01T09:47:00Z",
+       "translated_from": "ja",
+       "original_title": "遺体は6歳～74歳の5人 身元判明 北海道の新聞販売店火災",
+       "official": false
+      },
+      {
+       "outlet": "Asahi Shimbun (Japanese)",
+       "title": "Flames strike \"close-knit family\": Five victims identified in Hokkaido newspaper agency fire",
+       "url": "http://www.asahi.com/articles/ASW112R26W11IIPE001M.html?ref=rss",
+       "published": "2027-01-01T09:44:21Z",
+       "translated_from": "ja",
+       "original_title": "「仲良し家族」襲った火の手 新聞販売所火災、5人身元判明 北海道",
        "official": false
       }
      ]
@@ -1756,204 +1816,184 @@
    "name": "Korea",
    "stories": [
     {
-     "id": "84c04bb8d3f8",
-     "title": "South Korean Student Coalition Vows Rallies Over Chief Justice Impeachment",
-     "summary": "University student groups in Seoul announced plans for coordinated protests next week demanding the National Assembly rescind its impeachment of the Supreme Court Chief Justice.",
+     "id": "ec36600f152c",
+     "title": "Kim Jong-un Outlines Military Readiness Goals and Claims Air Defense Missile Milestone",
+     "summary": "In New Year remarks, North Korean leader Kim Jong-un called for intensified military production and touted a technological breakthrough in anti-air missile interception systems. Yonhap noted Kim made 172 public appearances in 2026, his highest recorded annual total in 12 years.",
      "importance": 4,
      "label": "REPORTED",
      "category": "Korea",
-     "published": "2026-12-31T11:00:52Z",
-     "outlet_count": 4,
+     "published": "2027-01-01T10:08:06Z",
+     "outlet_count": 2,
      "sources": [
       {
        "outlet": "Yonhap News",
-       "title": "University student coalition threatens to hold another rally next week over chief justice impeachment",
-       "url": "https://en.yna.co.kr/view/AEN20261231006300315",
-       "published": "2026-12-31T07:41:58Z",
-       "official": false
-      },
-      {
-       "outlet": "KBS World",
-       "title": "Student Coalition Plans Another Rally Next Week to Protest Jo’s Impeachment",
-       "url": "https://world.kbs.co.kr/service/news_view.htm?lang=e&Seq_Code=206488",
-       "published": "2026-12-31T08:59:43Z",
-       "official": false
-      },
-      {
-       "outlet": "Chosun Ilbo (Korean)",
-       "title": "Kim Min-seok: \"The Impeachment Battle Has Already Begun, Let's Put Everything on the Line\"",
-       "url": "https://www.chosun.com/politics/assembly/2026/12/31/T77ERICIEFAGZFOS22IRPD7L7A/",
-       "published": "2026-12-31T10:47:19Z",
-       "translated_from": "ko",
-       "original_title": "김민석 “이미 시작된 탄핵 싸움, 모든 걸 다 걸자”",
-       "official": false
-      },
-      {
-       "outlet": "The Korea Times",
-       "title": "University student coalition threatens to hold another rally next week over chief justice impeachment",
-       "url": "https://www.koreatimes.co.kr/southkorea/20261231/university-student-coalition-threatens-to-hold-another-rally-next-week-over-chief-justice-impeachment?utm_source=rss",
-       "published": "2026-12-31T11:00:52Z",
-       "official": false
-      }
-     ]
-    },
-    {
-     "id": "87846d2e3d4a",
-     "title": "Remains of Two South Korean Workers Recovered Following Nepal Floods",
-     "summary": "South Korea's foreign ministry confirmed the identification of two corporate employees recovered from flood zones in Nepal four months after disaster struck, with seven others still unaccounted for.",
-     "importance": 3,
-     "label": "REPORTED",
-     "category": "Korea",
-     "published": "2026-12-31T10:40:56Z",
-     "outlet_count": 3,
-     "sources": [
-      {
-       "outlet": "KBS World",
-       "title": "2 Bodies Recovered from Nepal Floods Identified as Missing South Koreans",
-       "url": "https://world.kbs.co.kr/service/news_view.htm?lang=e&Seq_Code=206483",
-       "published": "2026-12-31T06:09:02Z",
+       "title": "N.K. leader calls for more 'vigorous struggle' at New Year's celebrations",
+       "url": "https://en.yna.co.kr/view/AEN20270101002651315",
+       "published": "2027-01-01T10:08:06Z",
        "official": false,
        "also": [
         {
-         "title": "Remains of 2 Missing S. Koreans from Nepal Flash Floods Identified",
-         "url": "https://world.kbs.co.kr/service/news_view.htm?lang=e&Seq_Code=206484",
-         "published": "2026-12-31T07:30:50Z"
-        }
-       ]
-      },
-      {
-       "outlet": "Yonhap News",
-       "title": "Bodies of 2 S. Koreans missing in Nepal floods identified 4 months after disaster",
-       "url": "https://en.yna.co.kr/view/AEN20261231005051315",
-       "published": "2026-12-31T07:10:49Z",
-       "official": false,
-       "also": [
+         "title": "N. Korean leader touts 'pivotal breakthrough' in anti-missile defense",
+         "url": "https://en.yna.co.kr/view/AEN20270101001751315",
+         "published": "2027-01-01T07:46:11Z"
+        },
         {
-         "title": "Bodies of 2 S. Koreans missing in Nepal floods identified: foreign ministry",
-         "url": "https://en.yna.co.kr/view/AEN20261231005000315",
-         "published": "2026-12-31T05:51:18Z"
+         "title": "N.K. leader calls for more 'vigorous struggle' at New Year's celebrations",
+         "url": "https://en.yna.co.kr/view/AEN20270101002600315",
+         "published": "2027-01-01T05:54:13Z"
+        },
+        {
+         "title": "N. Korean leader makes most public appearances in 12 years in 2026",
+         "url": "https://en.yna.co.kr/view/AEN20270101002400315",
+         "published": "2027-01-01T04:03:57Z"
+        },
+        {
+         "title": "N. Korean leader touts 'pivotal breakthrough' in anti-missile defense",
+         "url": "https://en.yna.co.kr/view/AEN20270101001700315",
+         "published": "2027-01-01T02:01:23Z"
         }
        ]
       },
       {
        "outlet": "The Korea Herald",
-       "title": "Two South Koreans identified among bodies recovered after Nepal floods",
-       "url": "https://www.koreaherald.com/article/10985739",
-       "published": "2026-12-31T10:40:56Z",
-       "official": false
+       "title": "N. Korea's Kim calls for more 'vigorous struggle' at New Year's celebrations",
+       "url": "https://www.koreaherald.com/article/10986002",
+       "published": "2027-01-01T06:06:45Z",
+       "official": false,
+       "also": [
+        {
+         "title": "N. Korean leader makes most public appearances in 12 years in 2026",
+         "url": "https://www.koreaherald.com/article/10985990",
+         "published": "2027-01-01T05:35:55Z"
+        },
+        {
+         "title": "N. Korean leader touts 'pivotal breakthrough' in anti-air missile interception",
+         "url": "https://www.koreaherald.com/article/10985967",
+         "published": "2027-01-01T03:56:28Z"
+        }
+       ]
       }
      ]
     },
     {
-     "id": "08b1dc024667",
-     "title": "President Lee Jae Myung Urges 'Universal Basic Society' to Offset AI Impact",
-     "summary": "President Lee called for concrete legislative planning around a basic social safety net, arguing state welfare models must adapt as artificial intelligence automation disrupts conventional labor markets.",
-     "importance": 3,
-     "label": "REPORTED",
+     "id": "4514325d8a10",
+     "title": "President Lee Jae-myung Pledges Sweeping Policy Campaign Against Polarization and AI Disruption",
+     "summary": "South Korean President Lee Jae-myung used his New Year address to commit state resources toward tackling widening socioeconomic inequality. Lee emphasized that the government will establish regulatory cushions to prevent rapid AI adoption from exacerbating workforce and wealth polarization.",
+     "importance": 4,
+     "label": "CONFIRMED",
      "category": "Korea",
-     "published": "2026-12-31T11:00:52Z",
+     "published": "2027-01-01T11:00:46Z",
      "outlet_count": 1,
      "sources": [
       {
        "outlet": "The Korea Times",
-       "title": "President stresses need for 'universal basic society'",
-       "url": "https://www.koreatimes.co.kr/southkorea/politics/20261231/president-stresses-need-for-universal-basic-society?utm_source=rss",
-       "published": "2026-12-31T11:00:52Z",
-       "official": false
+       "title": "Lee vows to tackle polarization in New Year address",
+       "url": "https://www.koreatimes.co.kr/southkorea/20270101/lee-vows-to-tackle-polarization-in-new-year-address?utm_source=rss",
+       "published": "2027-01-01T11:00:46Z",
+       "official": false,
+       "also": [
+        {
+         "title": "Thousands brave cold to ring in 2027 in Seoul",
+         "url": "https://www.koreatimes.co.kr/southkorea/20270101/thousands-brave-cold-to-ring-in-2027-in-seoul?utm_source=rss",
+         "published": "2027-01-01T11:00:46Z"
+        }
+       ]
       }
      ]
     },
     {
-     "id": "74db9f8d941a",
-     "title": "South Korea Appoints First Female Army Infantry Division Commander",
-     "summary": "Brigadier General Kim Jin-hee was named commander of the 35th Infantry Division, becoming the first woman to lead an Army combat division since the service was established.",
+     "id": "6e0adf76a355",
+     "title": "Seoul National University Confirms Data Breach Compromising Campus Email Accounts",
+     "summary": "Seoul National University acknowledged a severe cyberattack that exposed personal information belonging to faculty, students, and administrative staff using school email domains. The incident comes only weeks after the university's central library portal was compromised.",
      "importance": 3,
-     "label": "REPORTED",
+     "label": "CONFIRMED",
      "category": "Korea",
-     "published": "2026-12-31T11:00:52Z",
-     "outlet_count": 1,
-     "sources": [
-      {
-       "outlet": "The Korea Times",
-       "title": "Female officer named commander to lead Army infantry division for 1st time",
-       "url": "https://www.koreatimes.co.kr/southkorea/defense/20261231/female-officer-named-commander-to-lead-army-infantry-division-for-1st-time?utm_source=rss",
-       "published": "2026-12-31T11:00:52Z",
-       "official": false
-      }
-     ]
-    },
-    {
-     "id": "51c37b1214ea",
-     "title": "South Korean Marine Corps Restores Operational Command Over Frontline Unit",
-     "summary": "The Marine Corps formally reassumed direct command of a key unit from the Army as part of military restructuring to elevate the independent status of the naval infantry branch.",
-     "importance": 3,
-     "label": "REPORTED",
-     "category": "Korea",
-     "published": "2026-12-31T11:00:52Z",
-     "outlet_count": 1,
-     "sources": [
-      {
-       "outlet": "The Korea Times",
-       "title": "Marine Corps retakes operational control of key unit from Army in push to restore its standing",
-       "url": "https://www.koreatimes.co.kr/southkorea/defense/20261231/marine-corps-retakes-operational-control-of-key-unit-from-army-in-push-to-restore-its-standing?utm_source=rss",
-       "published": "2026-12-31T11:00:52Z",
-       "official": false
-      }
-     ]
-    },
-    {
-     "id": "6d2b317c722b",
-     "title": "Bank of Korea Purchased Record $18 Billion in Q3 FX Interventions",
-     "summary": "Central bank disclosure filings showed the Bank of Korea net purchased $18 billion during third-quarter currency smoothing operations to temper exchange rate volatility.",
-     "importance": 3,
-     "label": "REPORTED",
-     "category": "Korea",
-     "published": "2026-12-31T10:06:27Z",
-     "outlet_count": 1,
+     "published": "2027-01-01T11:00:46Z",
+     "outlet_count": 2,
      "sources": [
       {
        "outlet": "Yonhap News",
-       "title": "BOK buys record US$18 bln in market-smoothing operations in Q3",
-       "url": "https://en.yna.co.kr/view/AEN20261231007900320",
-       "published": "2026-12-31T10:06:27Z",
+       "title": "Personal info of SNU students, faculties, staff leaked in cyberattack",
+       "url": "https://en.yna.co.kr/view/AEN20270101002500320",
+       "published": "2027-01-01T04:53:14Z",
+       "official": false
+      },
+      {
+       "outlet": "The Korea Times",
+       "title": "Personal info of SNU students, faculty, staff leaked in cyberattack",
+       "url": "https://www.koreatimes.co.kr/southkorea/society/20270101/personal-info-of-snu-students-faculty-staff-leaked-in-cyberattack?utm_source=rss",
+       "published": "2027-01-01T11:00:46Z",
        "official": false
       }
      ]
     },
     {
-     "id": "2cfa78bef3d3",
-     "title": "South Korea Commissions Four Fast Patrol Boats for Northern Sea Border",
-     "summary": "Defense authorities inducted four newly constructed fast-attack patrol boats into the Navy to patrol disputed coastal waters adjacent to North Korea.",
+     "id": "496b948ba1f7",
+     "title": "Volvo Car Korea Investigates Potential Customer Data Theft Following Server Intrusion",
+     "summary": "Volvo Car Korea announced an ongoing investigation into a security breach on its local servers that may have compromised customer personal data. The automaker is coordinating with domestic cyber authorities to determine the extent of the exfiltrated records.",
      "importance": 3,
      "label": "REPORTED",
      "category": "Korea",
-     "published": "2026-12-31T09:52:07Z",
-     "outlet_count": 1,
+     "published": "2027-01-01T11:00:46Z",
+     "outlet_count": 2,
      "sources": [
       {
-       "outlet": "NK News (North Korea)",
-       "title": "4 patrol boats delivered to ROK military to defend coasts near North Korea",
-       "url": "https://www.nknews.org/2026/12/4-patrol-boats-delivered-to-rok-military-to-defend-coasts-near-north-korea/",
-       "published": "2026-12-31T09:52:07Z",
+       "outlet": "Yonhap News",
+       "title": "Volvo Car Korea says clients' personal data possibly leaked in hacking attack",
+       "url": "https://en.yna.co.kr/view/AEN20270101003900315",
+       "published": "2027-01-01T10:46:04Z",
+       "official": false
+      },
+      {
+       "outlet": "The Korea Times",
+       "title": "Volvo Car Korea says clients' personal data possibly leaked in hacking attack",
+       "url": "https://www.koreatimes.co.kr/southkorea/society/20270101/volvo-car-korea-says-clients-personal-data-possibly-leaked-in-hacking-attack?utm_source=rss",
+       "published": "2027-01-01T11:00:46Z",
        "official": false
       }
      ]
     },
     {
-     "id": "c77b6a74b047",
-     "title": "South Korea to Lift National Gasoline Price Ceiling in January",
-     "summary": "The Ministry of Economy and Finance will remove statutory retail caps on domestic gasoline starting in January 2027, letting local fuel prices float with crude market conditions.",
+     "id": "1d5a54f11a36",
+     "title": "Debate Over Extending Korea's Legal Retirement Age Triggers Generational Workplace Tension",
+     "summary": "A legislative push to raise South Korea's statutory retirement age from 60 to 65 has sparked sharp debate between older workers seeking income security and younger job seekers who fear hiring will freeze. The dispute highlights worsening friction over stable corporate employment in an aging society.",
+     "importance": 3,
+     "label": "REPORTED",
+     "category": "Korea",
+     "published": "2027-01-01T11:00:46Z",
+     "outlet_count": 1,
+     "sources": [
+      {
+       "outlet": "The Korea Times",
+       "title": "[New Year Special] Korea's push to extend retirement age drives generational conflict over shrinking job market",
+       "url": "https://www.koreatimes.co.kr/southkorea/society/20270101/new-year-special-koreas-push-to-extend-retirement-age-drives-generational-conflict-over-shrinking-job-market?utm_source=rss",
+       "published": "2027-01-01T11:00:46Z",
+       "official": false
+      }
+     ]
+    },
+    {
+     "id": "a72755235466",
+     "title": "Survey Finds 70 Percent of South Korean PhD Graduates in US Choose Not to Return Home",
+     "summary": "A newly published study indicates that seven out of ten South Korean nationals who earn doctorates at American universities prefer to remain in the United States. The persistent brain drain raises concerns among Seoul policymakers seeking to retain elite technical talent.",
      "importance": 2,
      "label": "REPORTED",
      "category": "Korea",
-     "published": "2026-12-31T09:00:04Z",
-     "outlet_count": 1,
+     "published": "2027-01-01T11:00:46Z",
+     "outlet_count": 2,
      "sources": [
       {
        "outlet": "Yonhap News",
-       "title": "Seoul to lift gasoline price cap from January",
-       "url": "https://en.yna.co.kr/view/AEN20261231004700320",
-       "published": "2026-12-31T09:00:04Z",
+       "title": "Seven out of 10 S. Korean Ph.D. holders in U.S. unwilling to return home: survey",
+       "url": "https://en.yna.co.kr/view/AEN20270101001600320",
+       "published": "2027-01-01T01:21:31Z",
+       "official": false
+      },
+      {
+       "outlet": "The Korea Times",
+       "title": "Seven out of 10 Korean Ph.D. holders in US unwilling to return home: survey",
+       "url": "https://www.koreatimes.co.kr/southkorea/society/20270101/seven-out-of-10-korean-phd-holders-in-us-unwilling-to-return-home-survey?utm_source=rss",
+       "published": "2027-01-01T11:00:46Z",
        "official": false
       }
      ]
@@ -1964,39 +2004,20 @@
    "name": "Deals",
    "stories": [
     {
-     "id": "4d2c982cd2ba",
-     "title": "The Eminence in Shadow Phantom Echoes Deluxe Edition Available for Preorder at $55.51",
-     "summary": "Video Games Plus opened preorders for The Eminence in Shadow Phantom Echoes Deluxe Edition on Nintendo Switch 2 and PS5 at $55.51.",
+     "id": "826605d5205c",
+     "title": "Refurbished Logitech C270 HD Webcam Discounted to $12 on Woot",
+     "summary": "Woot has discounted the refurbished Logitech C270 720p HD webcam to $11.99. The compact USB camera features built-in noise-canceling mic hardware and offers verified compatibility with the upcoming Nintendo Switch 2.",
      "importance": 2,
      "label": "DEAL",
      "category": "Deals",
-     "published": "2026-12-30T21:59:48Z",
+     "published": "2026-12-31T21:37:30Z",
      "outlet_count": 1,
      "sources": [
       {
        "outlet": "Wario64",
-       "title": "The Eminence in Shadow Phantom Echoes Deluxe Edition (Switch 2 KC/PS5) up for preorder at VGP ($55.51 US Dollars)",
-       "url": "https://buff.ly/KytuOX8",
-       "published": "2026-12-30T21:59:48Z",
-       "official": false
-      }
-     ]
-    },
-    {
-     "id": "e20e37c7045e",
-     "title": "Steam Discounts Kalypso Tycoons: Tropico 6 Complete & Friends Bundle",
-     "summary": "Steam launched a steep promotional bundle discount on Kalypso's Tropico 6 Complete collection including all major DLC packs and companion builder titles.",
-     "importance": 2,
-     "label": "DEAL",
-     "category": "Deals",
-     "published": "2026-12-31T10:38:00Z",
-     "outlet_count": 1,
-     "sources": [
-      {
-       "outlet": "Steam News",
-       "title": "Get plenty of sims in the Kalypso Tycoons: Tropico 6 Complete & Friends Bundle",
-       "url": "https://store.steampowered.com/news/group/4218320/view/448834719639932592",
-       "published": "2026-12-31T10:38:00Z",
+       "title": "Logitech HD Webcam C270 (Refurbished) is $11.99 on Woot (Switch 2 compatible)",
+       "url": "https://buff.ly/f054oS0",
+       "published": "2026-12-31T21:37:30Z",
        "official": false
       }
      ]
@@ -2004,15 +2025,15 @@
    ]
   }
  ],
- "date": "2026-12-31",
- "generated_at": "2026-12-31T11:00:52Z",
+ "date": "2027-01-01",
+ "generated_at": "2027-01-01T11:00:46Z",
  "timezone": "America/New_York",
  "window_hours": 26,
  "mode": "ai",
  "model": "gemini-3.8-flash",
  "stats": {
-  "items": 1059,
-  "clusters": 903,
+  "items": 987,
+  "clusters": 837,
   "feeds_ok": 173,
   "feeds_failed": 3
  },
@@ -2022,6 +2043,18 @@
    "title": "Meta AI (mirror)",
    "status": "stale",
    "detail": "no new items since 2026-07-27 (unofficial mirror; it may have broken)"
+  },
+  {
+   "key": "nvidia",
+   "title": "NVIDIA Blog",
+   "status": "stale",
+   "detail": "no new items since 2026-12-17"
+  },
+  {
+   "key": "gamebusiness",
+   "title": "The Game Business (Christopher Dring)",
+   "status": "stale",
+   "detail": "no new items since 2026-12-17"
   },
   {
    "key": "san",
